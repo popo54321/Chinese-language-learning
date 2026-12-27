@@ -1,51 +1,51 @@
-number,group,chinese,pinyin,thai_sound,thai,english
-1,Family,家,jiā,เจีย,"บ้าน, ครอบครัว","home, family"
-2,Family,爸爸,bàba,ป้าปะ,พ่อ,dad
-3,Family,妈妈,māma,มามะ,แม่,mum
-4,Family,哥哥,gēge,เกอเกอะ,พี่ชาย,older brother
-5,Family,姐姐,jiějie,เจี่ยเจียะ,พี่สาว,older sister
-6,Family,弟弟,dìdi,ตี้ติ,น้องชาย,younger brother
-7,Family,妹妹,mèimei,เม่ยเมย,น้องสาว,younger sister
-8,Family,爷爷,yéye,เหยียเยีย,ปู่,"grandfather, father's side"
-9,Family,奶奶,nǎinai,ไหน่ไน,ย่า,"grandmother, father's side"
-10,Family,外公,wàigōng,ไว่กง,ตา,"grandfather, mother's side"
-11,Family,外婆,wàipó,ไว่ผอ,ยาย,"grandmother, mother's side"
-12,Family,叔叔,shūshu,ซูซุ,"อา, ลุง","uncle, or a man your parents' age"
-13,Family,阿姨,āyí,อาอี๋,"น้า, ป้า","aunt, or a woman your parents' age"
-14,Family,孩子,háizi,ไหจือ,"ลูก, เด็ก",child
-15,Family,老公,lǎogōng,เหล่ากง,สามี,husband
-16,Family,老婆,lǎopó,เหล่าผอ,ภรรยา,wife
-17,Family,朋友,péngyou,เผิงโยว,เพื่อน,friend
-18,Together,我们,wǒmen,หว่อเมิน,พวกเรา,"we, us"
-19,Together,你们,nǐmen,หนี่เมิน,พวกคุณ,you (more than one)
-20,Together,他们,tāmen,ทาเมิน,พวกเขา,"they, them"
-21,Together,大家,dàjiā,ต้าเจีย,ทุกคน,everyone
-22,Together,一起,yìqǐ,อี้ฉี่,ด้วยกัน,together
-23,Meeting,叫,jiào,เจี้ยว,ชื่อ,to be called
-24,Meeting,名字,míngzi,หมิงจือ,ชื่อ,name
-25,Meeting,很高兴认识你,hěn gāoxìng rènshi nǐ,เหิ่นเกาซิ่ง เริ่นซึหนี่,ยินดีที่ได้รู้จัก,nice to meet you
-26,Meeting,住,zhù,จู้,"อยู่, พัก","live, stay"
-27,Meeting,多大,duō dà,ตัวต้า,อายุเท่าไหร่,how old
-28,Being a guest,欢迎,huānyíng,ฮวนอิ๋ง,ยินดีต้อนรับ,welcome
-29,Being a guest,请进,qǐng jìn,ฉิ่งจิ้น,เชิญเข้ามา,please come in
-30,Being a guest,请坐,qǐng zuò,ฉิ่งจั้ว,เชิญนั่ง,please sit down
-31,Being a guest,不客气,bú kèqi,ปู๋เค่อชิ,ไม่ต้องเกรงใจ,you're welcome
-32,Being a guest,礼物,lǐwù,หลี่อู้,ของขวัญ,present
-33,Being a guest,送给你,sòng gěi nǐ,ซ่งเก๋ยหนี่,ให้คุณนะ,this is for you
-34,Being a guest,帮忙,bāngmáng,ปังหมาง,ช่วย,help out
-35,At the table,好吃,hǎochī,ห่าวชือ,อร่อย,tasty (food)
-36,At the table,好喝,hǎohē,ห่าวเฮอ,อร่อย,tasty (drink)
-37,At the table,多吃点,duō chī diǎn,ตัวชือเตี่ยน,กินเยอะๆ นะ,eat some more
-38,At the table,吃饱了,chī bǎo le,ชือเป่าเลอะ,อิ่มแล้ว,I'm full
-39,At the table,够了,gòu le,โก้วเลอะ,พอแล้ว,that's enough
-40,At the table,干杯,gānbēi,กานเปย,ชนแก้ว,cheers
-41,Feelings,爱,ài,อ้าย,รัก,love
-42,Feelings,高兴,gāoxìng,เกาซิ่ง,ดีใจ,happy
-43,Feelings,累,lèi,เล่ย,เหนื่อย,tired
-44,Feelings,漂亮,piàoliang,เพี่ยวเลียง,สวย,beautiful
-45,Feelings,可爱,kě'ài,เข่ออ้าย,น่ารัก,cute
-46,Coming and going,早,zǎo,เจ่า,อรุณสวัสดิ์,good morning
-47,Coming and going,晚安,wǎn'ān,หว่านอาน,ราตรีสวัสดิ์,good night
-48,Coming and going,休息,xiūxi,ซิวซิ,พักผ่อน,rest
-49,Coming and going,回家,huí jiā,หุยเจีย,กลับบ้าน,go home
-50,Coming and going,慢走,màn zǒu,ม่านโจ่ว,เดินทางดีๆ นะ,take care (said to someone leaving)
+number,group,chinese,pinyin,thai,english
+1,Family,家,jiā,"บ้าน, ครอบครัว","home, family"
+2,Family,爸爸,bàba,พ่อ,dad
+3,Family,妈妈,māma,แม่,mum
+4,Family,哥哥,gēge,พี่ชาย,older brother
+5,Family,姐姐,jiějie,พี่สาว,older sister
+6,Family,弟弟,dìdi,น้องชาย,younger brother
+7,Family,妹妹,mèimei,น้องสาว,younger sister
+8,Family,爷爷,yéye,ปู่,"grandfather, father's side"
+9,Family,奶奶,nǎinai,ย่า,"grandmother, father's side"
+10,Family,外公,wàigōng,ตา,"grandfather, mother's side"
+11,Family,外婆,wàipó,ยาย,"grandmother, mother's side"
+12,Family,叔叔,shūshu,"อา, ลุง","uncle, or a man your parents' age"
+13,Family,阿姨,āyí,"น้า, ป้า","aunt, or a woman your parents' age"
+14,Family,孩子,háizi,"ลูก, เด็ก",child
+15,Family,老公,lǎogōng,สามี,husband
+16,Family,老婆,lǎopó,ภรรยา,wife
+17,Family,朋友,péngyou,เพื่อน,friend
+18,Together,我们,wǒmen,พวกเรา,"we, us"
+19,Together,你们,nǐmen,พวกคุณ,you (more than one)
+20,Together,他们,tāmen,พวกเขา,"they, them"
+21,Together,大家,dàjiā,ทุกคน,everyone
+22,Together,一起,yìqǐ,ด้วยกัน,together
+23,Meeting,叫,jiào,ชื่อ,to be called
+24,Meeting,名字,míngzi,ชื่อ,name
+25,Meeting,很高兴认识你,hěn gāoxìng rènshi nǐ,ยินดีที่ได้รู้จัก,nice to meet you
+26,Meeting,住,zhù,"อยู่, พัก","live, stay"
+27,Meeting,多大,duō dà,อายุเท่าไหร่,how old
+28,Being a guest,欢迎,huānyíng,ยินดีต้อนรับ,welcome
+29,Being a guest,请进,qǐng jìn,เชิญเข้ามา,please come in
+30,Being a guest,请坐,qǐng zuò,เชิญนั่ง,please sit down
+31,Being a guest,不客气,bú kèqi,ไม่ต้องเกรงใจ,you're welcome
+32,Being a guest,礼物,lǐwù,ของขวัญ,present
+33,Being a guest,送给你,sòng gěi nǐ,ให้คุณนะ,this is for you
+34,Being a guest,帮忙,bāngmáng,ช่วย,help out
+35,At the table,好吃,hǎochī,อร่อย,tasty (food)
+36,At the table,好喝,hǎohē,อร่อย,tasty (drink)
+37,At the table,多吃点,duō chī diǎn,กินเยอะๆ นะ,eat some more
+38,At the table,吃饱了,chī bǎo le,อิ่มแล้ว,I'm full
+39,At the table,够了,gòu le,พอแล้ว,that's enough
+40,At the table,干杯,gānbēi,ชนแก้ว,cheers
+41,Feelings,爱,ài,รัก,love
+42,Feelings,高兴,gāoxìng,ดีใจ,happy
+43,Feelings,累,lèi,เหนื่อย,tired
+44,Feelings,漂亮,piàoliang,สวย,beautiful
+45,Feelings,可爱,kě'ài,น่ารัก,cute
+46,Coming and going,早,zǎo,อรุณสวัสดิ์,good morning
+47,Coming and going,晚安,wǎn'ān,ราตรีสวัสดิ์,good night
+48,Coming and going,休息,xiūxi,พักผ่อน,rest
+49,Coming and going,回家,huí jiā,กลับบ้าน,go home
+50,Coming and going,慢走,màn zǒu,เดินทางดีๆ นะ,take care (said to someone leaving)

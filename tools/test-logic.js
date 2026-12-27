@@ -96,9 +96,9 @@ test('after a break: just ten, and the rest are kept', () => {
 });
 test('two open tabs do not undo each other', () => {
   const t = setup(), other = new Store(t.box, LESSONS, () => t.clock.now);
-  t.store.flip('w1', 'say'); other.flip('w2', 'say'); t.store.set('hint', false); other.flip('w3', 'used');
+  t.store.flip('w1', 'say'); other.flip('w2', 'say'); t.store.set('read', true); other.flip('w3', 'used');
   const d = t.store.read();
-  assert.ok(d.words.w1.say && d.words.w2.say && d.words.w3.used && d.set.hint === false);
+  assert.ok(d.words.w1.say && d.words.w2.say && d.words.w3.used && d.set.read === true);
 });
 test('fields this version does not know are kept', () => {
   const { store } = setup({ [KEY]: JSON.stringify({ v: 9, future: 1, words: { w1: { say: 1, star: 2 } }, set: { colour: 'x' } }) });
@@ -138,6 +138,23 @@ test('days follow the local clock', () => {
   assert.equal(today(new Date(2026, 1, 1, 0, 1)) - today(new Date(2026, 0, 31, 23, 59)), 1);
 });
 
+/* ---- the sound in Thai letters ---- */
+const { thaiSound, syllables } = require('../docs/thai-sound.js');
+const SOUNDS = { 'nǐ hǎo': 'หนี ห่าว', wǒ: 'หว่อ', xièxie: 'เซี่ย-เซียะ', 'qù huǒchēzhàn': 'ชวี่ หั่ว-เชอ-จ้าน', 'yǒu càidān ma': 'โหย่ว ไช่-ตาน มะ', shì: 'ซื่อ', chī: 'ชือ', lái: 'ไหล',
+  māma: 'มา-มะ', bàba: 'ป้า-ปะ', xué: 'เสวีย', "nǚ'ér": 'หนวี่-เอ๋อร์', nǎr: 'หน่าร์', xīnán: 'ซี-หนาน', dàngāo: 'ต้าน-เกา', fāngàn: 'ฟาน-ก้าน', "kě'ài": 'เข่อ-อ้าย', Kgē: 'K-เกอ', 'hǎo, wǒ': 'ห่าว, หว่อ', xx: '' };
+for (const [py, want] of Object.entries(SOUNDS)) test('Thai sound: ' + py, () => assert.equal(thaiSound(py), want));
+test('every word, phrase and dictionary entry has its sound in Thai letters', () => {
+  for (const c of words.cards) for (const py of [c.py, ...(c.ex ? [c.ex[1]] : [])]) assert.match(thaiSound(py), /^[\u0e01-\u0e4e ,-]+$/, py);
+  let missing = 0, odd = 0;
+  for (const line of fs.readFileSync(path.join(DATA, 'dictionary.txt'), 'utf8').split('\n')) {
+    const [zh, py] = line.split('\t');
+    if (!py || py === 'xx') continue; // xx: the dictionary itself gives no sound
+    if (!thaiSound(py)) missing++;
+    if (/^[\u3400-\u9fff]+$/.test(zh) && !zh.endsWith('儿') && syllables(py).length !== zh.length) odd++;
+  }
+  assert.ok(missing <= 20 && odd <= 20, missing + ' missing, ' + odd + ' with the wrong number of syllables');
+});
+
 /* ---- the words themselves ---- */
 const sound = JSON.parse(fs.readFileSync(path.join(DATA, 'sound.json'), 'utf8'));
 test('every card and example has a recording', () => {
@@ -150,7 +167,7 @@ test('every card and example has a recording', () => {
 test('every card is complete', () => {
   for (const c of words.cards) {
     for (const k of ['zh', 'py', 'th', 'en']) assert.ok(c[k] && c[k].trim() === c[k], JSON.stringify(c));
-    if (c.level) assert.ok(c.hint && c.ex && c.group, c.zh);
+    if (c.level) assert.ok(c.ex && c.group, c.zh);
     assert.match(c.th, /^[\u0e00-\u0e7f ,()?!.\d/-]+$/, c.zh);
     assert.doesNotMatch(c.py, /[0-9\u4e00-\u9fff]/, c.zh);
   }

@@ -69,7 +69,7 @@ Each word has two ticks: **I can say it** and **I used it with a real person**. 
 **What each word shows**
 
 - The sound, at normal and slow speed
-- Pinyin, with a hint in Thai letters underneath that you can turn off
+- Pinyin, with the sound in Thai letters underneath, always
 - The meaning in Thai and in English
 - The Chinese characters, small
 - One short phrase built only from words in this level or earlier ones

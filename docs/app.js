@@ -127,11 +127,13 @@
   const on = (text) => (playing === text ? ' playing' : '');
   const speaker = (c, soft) => `<button class="round${soft ? ' soft' : ''}${on(firstZh(c))}" ${attr('play', firstZh(c))} aria-label="Play ${esc(c.py)}">${PLAY}</button>`;
   const short = (c) => (c.dict ? c.en.split(' / ').slice(0, 3).join(' / ') : c.en);
+  // The sound in Thai letters. It goes wherever pinyin is shown.
+  const sound = (py) => { const t = thaiSound(py); return t ? `<span class="hint" lang="th">${esc(t)}</span>` : ''; };
   const thaiLine = (c) => (c.th ? `<span class="th" lang="th">${esc(c.th)}${c.unsure ? ' <span class="grey" lang="en">(not checked)</span>' : ''}</span>` : '');
   function row(c) {
     const id = idOf(c);
     met.set(id, c);
-    return `<div class="row" data-key="${esc(id)}">${speaker(c)}<button class="open" ${attr('open', id)}><span class="en cap">${esc(short(c))}</span>${thaiLine(c)}<span class="py">${esc(c.py)} ${zh(c)}</span></button></div>`;
+    return `<div class="row" data-key="${esc(id)}">${speaker(c)}<button class="open" ${attr('open', id)}><span class="en cap">${esc(short(c))}</span>${thaiLine(c)}<span class="py">${esc(c.py)} ${zh(c)}</span>${sound(c.py)}</button></div>`;
   }
   const tick = (d, id, c, field, label, about) =>
     `<button class="tick" ${attr(field, id)} aria-pressed="${!!(d.words[id] || {})[field]}" aria-label="${esc(about)}">${BOX}<span>${label}</span></button>`;
@@ -140,8 +142,8 @@
   function details(d, c) {
     const size = c.py.length > 16 ? ' long' : c.py.length > 9 ? ' mid' : '';
     const meanings = c.dict ? c.en.split(' / ').slice(0, 6).join(' / ') : c.en;
-    const ex = c.ex ? `<div class="ex"><button class="round${on(c.ex[0])}" ${attr('play', c.ex[0])} aria-label="Play the phrase ${esc(c.ex[1])}">${PLAY}</button><div><b>${esc(c.ex[1])}</b><p>${esc(c.ex[2])} <span lang="zh-CN" class="zh grey">${esc(c.ex[0])}</span></p>${c.ex[3] ? `<p>${esc(c.ex[3])}</p>` : ''}</div></div>` : '';
-    return `<div class="card"><div class="big${size}">${esc(c.py)}</div>${d.set.hint && c.hint ? `<div class="hint th" lang="th">${esc(c.hint)}</div>` : ''}${thaiLine(c)}<div class="en cap">${esc(meanings)}</div><div class="zh" lang="zh-CN">${esc(c.zh)}</div></div>${ex}`;
+    const ex = c.ex ? `<div class="ex"><button class="round${on(c.ex[0])}" ${attr('play', c.ex[0])} aria-label="Play the phrase ${esc(c.ex[1])}">${PLAY}</button><div><b>${esc(c.ex[1])}</b>${sound(c.ex[1])}<p>${esc(c.ex[2])} <span lang="zh-CN" class="zh grey">${esc(c.ex[0])}</span></p>${c.ex[3] ? `<p>${esc(c.ex[3]).replace(/\(([^()]*[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ][^()]*)\)/g, (all, py) => (thaiSound(py) ? `(${py}, ${sound(py)})` : all))}</p>` : ''}</div></div>` : '';
+    return `<div class="card"><div class="big${size}">${esc(c.py)}</div>${sound(c.py)}${thaiLine(c)}<div class="en cap">${esc(meanings)}</div><div class="zh" lang="zh-CN">${esc(c.zh)}</div></div>${ex}`;
   }
   const playPair = (c, main) => `<div class="pair"><button class="${main ? 'btn' : 'alt'}${on(firstZh(c))}" ${attr('play', firstZh(c))}>${PLAY}<span>Play</span></button><button class="alt" ${attr('slow', firstZh(c))}>Play slowly</button></div>`;
 
@@ -157,7 +159,7 @@
     const c = cardOf(id);
     if (!c) return '';
     const n = firstZh(c).length;
-    return `<div class="show" role="dialog" aria-modal="true" aria-label="Show ${esc(c.py)}"><button class="alt low" ${attr('close')}>Close</button><div lang="zh-CN" class="zh ${n > 8 ? 'l' : n > 3 ? 'm' : ''}">${esc(firstZh(c))}</div><p class="cap">${esc(short(c))}</p><button class="btn${on(firstZh(c))}" ${attr('play', firstZh(c))}>${PLAY}<span>Play</span></button></div>`;
+    return `<div class="show" role="dialog" aria-modal="true" aria-label="Show ${esc(c.py)}"><button class="alt low" ${attr('close')}>Close</button><div lang="zh-CN" class="zh ${n > 8 ? 'l' : n > 3 ? 'm' : ''}">${esc(firstZh(c))}</div><p>${esc(c.py)}<br>${sound(c.py)}</p><p class="cap">${esc(short(c))}</p><button class="btn${on(firstZh(c))}" ${attr('play', firstZh(c))}>${PLAY}<span>Play</span></button></div>`;
   }
 
   const lit = (d, n) => lessons.filter((c) => c.level === n && (d.words[c.zh] || {}).say).length;
@@ -248,7 +250,7 @@
     const chips = [['all', 'All'], ['say', 'Can’t say yet'], ['used', 'Not used yet']].map(([k, t]) => `<button class="chip" ${attr('filter', k)} aria-pressed="${ui.filter === k}">${t}</button>`).join('');
     const from = d.set.level === n ? '<p class="grey">Your new words come from this level.</p>' : `<button class="alt low" ${attr('from', n)}>Take my new words from this level</button>`;
     const groups = [...new Set(keep.map((c) => c.group))].map((g) => `<section><h3>${esc(g)}</h3>${keep.filter((c) => c.group === g).map((c) =>
-      `<div class="item" data-key="${esc(c.zh)}"><div>${speaker(c, true)}<button class="open" ${attr('open', c.zh)}><span class="py">${esc(c.py)} ${zh(c)}</span><span class="mean"><span class="th" lang="th">${esc(c.th)}</span> · ${esc(c.en)}</span></button></div>${ticks(d, c.zh, c)}</div>`).join('')}</section>`).join('');
+      `<div class="item" data-key="${esc(c.zh)}"><div>${speaker(c, true)}<button class="open" ${attr('open', c.zh)}><span class="py">${esc(c.py)} ${zh(c)}</span>${sound(c.py)}<span class="mean"><span class="th" lang="th">${esc(c.th)}</span> · ${esc(c.en)}</span></button></div>${ticks(d, c.zh, c)}</div>`).join('')}</section>`).join('');
     return `<div>${from}</div><div class="chips" role="group" aria-label="Which words to show">${chips}</div>${groups || '<p class="good">No words left under this filter.</p>'}`;
   }
   const levelHead = (d, n) => `<h1>${levels[n - 1][0]}</h1><p>${levels[n - 1][2]}</p>${sizes[n - 1] ? `<p><b>${lit(d, n)} of ${sizes[n - 1]}</b> you can say</p>` : ''}`;
@@ -257,7 +259,7 @@
     const flip = (k, name, about) => `<div class="opt"><div><b>${name}</b><p>${about}</p></div><button class="switch" role="switch" aria-checked="${!!d.set[k]}" aria-label="${name}" ${attr('switch', k)}></button></div>`;
     const bar = ['saving', 'stopped'].includes(ui.offline) ? meter() : '';
     const net = { stopped: `Saving stopped at ${percent()}%. It needs internet to finish.`, ready: 'Everything is saved on this device. The app opens without internet.', saving: 'Saving the app on this device: ' + percent() + '%. Stay online until it is finished.', none: 'This browser can’t keep the app for use without internet.', '': 'Checking…' }[ui.offline];
-    return `<div class="opt col"><b>New words a day</b><div class="chips" role="group" aria-label="New words a day">${[3, 5, 10].map((n) => `<button class="chip big" ${attr('per', n)} aria-pressed="${d.set.per === n}">${n}</button>`).join('')}</div></div>${flip('read', 'Read characters', 'An extra part of each day. Speaking still comes first.')}${flip('hint', 'Thai sound hint', 'Shows the sound in Thai letters. It is only a guide.')}
+    return `<div class="opt col"><b>New words a day</b><div class="chips" role="group" aria-label="New words a day">${[3, 5, 10].map((n) => `<button class="chip big" ${attr('per', n)} aria-pressed="${d.set.per === n}">${n}</button>`).join('')}</div></div>${flip('read', 'Read characters', 'An extra part of each day. Speaking still comes first.')}
       <div class="opt col"><b>Use without internet</b><p>${net}</p>${bar}${ui.offline === 'stopped' ? `<button class="alt low" ${attr('retry')}>Try again</button>` : ''}${ui.install ? `<button class="alt low" ${attr('install')}>Put it on my home screen</button>` : ''}</div>
       <div class="opt col"><b>Your ticks</b><p>They stay on this device. Save a copy to keep them safe or move them to another device.</p><div class="chips"><button class="alt" ${attr('save')}>Save a copy</button><button class="alt" ${attr('load')}>Load a copy</button></div></div>
       <p style="font-size:15px"><a href="credits.html">Who made the words, voice and letters</a></p>`;

@@ -55,7 +55,7 @@ def main():
     for path in sorted((ROOT / "data").glob("level-*.csv")):
         level = int(path.stem.split("-")[1])
         for r in rows(path.name):
-            card = {"zh": r["chinese"], "py": r["pinyin"], "th": r["thai"], "en": r["english"], "hint": r["thai_sound"],
+            card = {"zh": r["chinese"], "py": r["pinyin"], "th": r["thai"], "en": r["english"],
                     "level": level, "group": r["group"]}
             ex = examples.get(r["chinese"].split(" / ")[0])
             if ex:

@@ -68,6 +68,8 @@ async function layout(page, where) {
       if (r && !(el.ariaLabel || el.textContent.trim() || el.id)) out.push('button without a name');
       if (el.nodeName === 'BUTTON' && el.scrollWidth > el.clientWidth + 1) out.push('text cut off: ' + el.textContent.trim());
     }
+    // Wherever pinyin is shown, its sound in Thai letters is shown too.
+    for (const el of root.querySelectorAll('.py, .card .big, .ex b')) if (seen(el) && !(el.nextElementSibling && el.nextElementSibling.matches('.hint') && el.nextElementSibling.textContent)) out.push('no Thai sound: ' + el.textContent);
     for (const el of root.querySelectorAll('[lang=th], .th')) if (seen(el) && parseFloat(getComputedStyle(el).fontSize) < 15) out.push('small Thai: ' + el.textContent);
     return out;
   });

@@ -10,7 +10,7 @@
   const today = (now = new Date()) =>
     Math.round(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
   const isObject = (x) => !!x && typeof x === 'object' && !Array.isArray(x);
-  const blank = () => ({ v: 1, words: {}, set: { per: 5, read: false, hint: true, level: 1 }, day: { on: 0, fresh: [], did: {}, short: false } });
+  const blank = () => ({ v: 1, words: {}, set: { per: 5, read: false, level: 1 }, day: { on: 0, fresh: [], did: {}, short: false } });
 
   /* Fills in whatever is missing and leaves fields it does not know alone,
      so an older or newer copy never loses anything. */

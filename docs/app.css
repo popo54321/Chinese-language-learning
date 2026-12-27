@@ -93,7 +93,10 @@ a { color: var(--teal); }
 .card .big { font-size: 48px; font-weight: 800; line-height: 1.15; }
 .card .big.mid { font-size: 36px; }
 .card .big.long { font-size: 27px; }
-.card .hint { font-size: 20px; color: var(--teal); }
+.hint { font-family: var(--thai); line-height: 1.7; font-size: 16px; font-weight: 600; color: var(--teal); }
+.card .hint { font-size: 21px; }
+.ex .hint { display: block; }
+.ex p .hint { display: inline; }
 .card .th { font-size: 21px; font-weight: 600; }
 .card .en { font-size: 18px; font-weight: 700; }
 .card .zh { font-size: 32px; line-height: 1.35; }
