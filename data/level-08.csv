@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Good feelings,开心,kāixīn,"มีความสุข, สนุก",happy
+2,Good feelings,快乐,kuàilè,"มีความสุข, สุขสันต์",joyful
+3,Good feelings,喜欢你,xǐhuan nǐ,ชอบคุณ,to like you
+4,Good feelings,想你,xiǎng nǐ,คิดถึง,to miss you
+5,Good feelings,放心,fàngxīn,"วางใจ, ไม่ต้องห่วง",to stop worrying
+6,Good feelings,舒服,shūfu,สบาย,comfortable
+7,Good feelings,幸福,xìngfú,มีความสุข (ในชีวิต),happy in life
+8,Good feelings,感动,gǎndòng,"ซาบซึ้ง, ประทับใจ",moved
+9,Good feelings,有意思,yǒu yìsi,"น่าสนใจ, สนุก",interesting
+10,Good feelings,满意,mǎnyì,พอใจ,satisfied
+11,Good feelings,运气,yùnqi,โชค,luck
+12,Good feelings,骄傲,jiāo'ào,ภูมิใจ,proud
+13,Bad feelings,难过,nánguò,เสียใจ,sad
+14,Bad feelings,生气,shēngqì,โกรธ,angry
+15,Bad feelings,害怕,hàipà,กลัว,afraid
+16,Bad feelings,担心,dānxīn,"เป็นห่วง, กังวล",worried
+17,Bad feelings,紧张,jǐnzhāng,"ตื่นเต้น, เกร็ง",nervous
+18,Bad feelings,无聊,wúliáo,"เบื่อ, น่าเบื่อ","bored, boring"
+19,Bad feelings,不好意思,bù hǎoyìsi,"เกรงใจ, ขอโทษนะ","embarrassed, excuse me"
+20,Bad feelings,后悔,hòuhuǐ,เสียใจทีหลัง,to regret
+21,Bad feelings,奇怪,qíguài,แปลก,strange
+22,Bad feelings,讨厌,tǎoyàn,"เกลียด, น่ารำคาญ","to hate, annoying"
+23,Bad feelings,受不了,shòu bu liǎo,ทนไม่ไหว,can't stand it
+24,Bad feelings,烦,fán,"รำคาญ, หงุดหงิด",annoyed
+25,Bad feelings,孤单,gūdān,เหงา,lonely
+26,Bad feelings,失望,shīwàng,ผิดหวัง,disappointed
+27,How are you,怎么样,zěnmeyàng,เป็นยังไงบ้าง,how is it
+28,How are you,怎么了,zěnme le,เป็นอะไร,what's wrong
+29,How are you,没事,méishì,"ไม่เป็นไร, ไม่มีอะไร",it's nothing
+30,How are you,感觉,gǎnjué,รู้สึก,to feel
+31,How are you,觉得,juéde,"รู้สึกว่า, คิดว่า","to think, to feel"
+32,How are you,困,kùn,ง่วง,sleepy
+33,How are you,哭,kū,ร้องไห้,to cry
+34,How are you,笑,xiào,"หัวเราะ, ยิ้ม","to laugh, to smile"
+35,Likes and hates,最,zuì,ที่สุด,most
+36,Likes and hates,非常,fēicháng,มากๆ,extremely
+37,Likes and hates,有点,yǒudiǎn,"ออกจะ, นิดหน่อย",a bit
+38,Likes and hates,真,zhēn,จริงๆ,really
+39,Likes and hates,特别,tèbié,"พิเศษ, เป็นพิเศษ",especially
+40,Likes and hates,爱好,àihào,งานอดิเรก,hobby
+41,Likes and hates,感兴趣,gǎn xìngqù,สนใจ,interested
+42,Likes and hates,希望,xīwàng,หวัง,to hope
+43,Being kind,别,bié,อย่า,don't
+44,Being kind,加油,jiāyóu,สู้ๆ,you can do it
+45,Being kind,别担心,bié dānxīn,ไม่ต้องกังวล,don't worry
+46,Being kind,慢慢来,mànmànlái,"ค่อยๆ ทำ, ไม่ต้องรีบ",take your time
+47,Being kind,辛苦了,xīnkǔ le,"เหนื่อยหน่อยนะ, ขอบคุณที่เหนื่อย",thanks for your hard work
+48,Being kind,抱,bào,กอด,to hug
+49,Being kind,关心,guānxīn,"ห่วงใย, ใส่ใจ",to care about
+50,Being kind,理解,lǐjiě,เข้าใจ (ความรู้สึก),to understand a person

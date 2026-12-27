@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,The phone,手机,shǒujī,"มือถือ, โทรศัพท์มือถือ",mobile phone
+2,The phone,电话,diànhuà,โทรศัพท์,telephone
+3,The phone,打电话,dǎ diànhuà,"โทรศัพท์, โทร",to make a phone call
+4,The phone,接电话,jiē diànhuà,รับสาย,to answer the phone
+5,The phone,号码,hàomǎ,"เบอร์, หมายเลข",number
+6,The phone,喂,wèi,ฮัลโหล,hello (on the phone)
+7,The phone,没电了,méi diàn le,แบตหมด,out of battery
+8,The phone,充电,chōngdiàn,ชาร์จแบต,to charge
+9,The phone,充电器,chōngdiànqì,"ที่ชาร์จ, สายชาร์จ",charger
+10,The phone,充电宝,chōngdiànbǎo,พาวเวอร์แบงก์,power bank
+11,The phone,电话卡,diànhuàkǎ,ซิมการ์ด,SIM card
+12,The phone,响,xiǎng,ดัง (เสียง),to ring
+13,Internet,无线网,wúxiànwǎng,ไวไฟ,wifi
+14,Internet,密码,mìmǎ,"รหัสผ่าน, รหัส",password
+15,Internet,上网,shàngwǎng,เล่นเน็ต,to go online
+16,Internet,网络,wǎngluò,"อินเทอร์เน็ต, สัญญาณเน็ต",network
+17,Internet,信号,xìnhào,สัญญาณ,signal
+18,Internet,流量,liúliàng,เน็ตมือถือ,mobile data
+19,Internet,下载,xiàzǎi,ดาวน์โหลด,to download
+20,Internet,软件,ruǎnjiàn,"แอป, โปรแกรม","app, software"
+21,Internet,连不上,lián bu shàng,ต่อไม่ติด,can't connect
+22,Messages,发,fā,ส่ง,to send
+23,Messages,信息,xìnxī,ข้อความ,message
+24,Messages,收到,shōudào,ได้รับแล้ว,received
+25,Messages,照片,zhàopiàn,รูปถ่าย,photo
+26,Messages,拍照,pāizhào,ถ่ายรูป,to take a photo
+27,Messages,视频,shìpín,"วิดีโอ, วิดีโอคอล","video, video call"
+28,Messages,加微信,jiā Wēixìn,แอดวีแชต,to add on WeChat
+29,Messages,群,qún,กลุ่ม (แชต),group chat
+30,Messages,回,huí,"ตอบกลับ, กลับ","to reply, to return"
+31,Messages,打字,dǎzì,พิมพ์,to type
+32,Paying by phone,扫码,sǎomǎ,"สแกน, สแกนโค้ด",to scan a code
+33,Paying by phone,二维码,èrwéimǎ,คิวอาร์โค้ด,QR code
+34,Paying by phone,支付宝,Zhīfùbǎo,อาลีเพย์,Alipay
+35,Paying by phone,付款,fùkuǎn,ชำระเงิน,to pay
+36,Paying by phone,转账,zhuǎnzhàng,โอนเงิน,to transfer money
+37,Paying by phone,余额,yú'é,ยอดเงินคงเหลือ,balance
+38,Paying by phone,成功,chénggōng,สำเร็จ,successful
+39,Paying by phone,失败,shībài,"ล้มเหลว, ไม่ผ่าน",failed
+40,Paying by phone,信用卡,xìnyòngkǎ,บัตรเครดิต,credit card
+41,Paying by phone,取钱,qǔ qián,"ถอนเงิน, กดเงิน",to withdraw cash
+42,Paying by phone,取款机,qǔkuǎnjī,ตู้เอทีเอ็ม,cash machine
+43,Paying by phone,换钱,huànqián,แลกเงิน,to change money
+44,Paying by phone,零钱,língqián,"เงินทอน, เศษเงิน",small change
+45,Getting help with it,打开,dǎkāi,เปิด,to open
+46,Getting help with it,点这里,diǎn zhèlǐ,กดตรงนี้,tap here
+47,Getting help with it,输入,shūrù,"ใส่, กรอก","to enter, to key in"
+48,Getting help with it,验证码,yànzhèngmǎ,"รหัสยืนยัน, โอทีพี",verification code
+49,Getting help with it,注册,zhùcè,"สมัคร, ลงทะเบียน",to register
+50,Getting help with it,教我,jiāo wǒ,สอนฉันหน่อย,show me how

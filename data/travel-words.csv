@@ -8,7 +8,7 @@ Taxi,左转,zuǒzhuǎn,เลี้ยวซ้าย,turn left
 Taxi,右转,yòuzhuǎn,เลี้ยวขวา,turn right
 Taxi,一直走,yìzhí zǒu,ตรงไป,go straight on
 Taxi,前面,qiánmiàn,ข้างหน้า,in front
-Taxi,后面,hòumian,ข้างหลัง,behind
+Taxi,后面,hòumiàn,ข้างหลัง,behind
 Taxi,旁边,pángbiān,ข้างๆ,next to
 Taxi,附近,fùjìn,"แถวนี้, ใกล้ๆ",nearby
 Taxi,路口,lùkǒu,สี่แยก,junction
@@ -265,7 +265,7 @@ With family,红包,hóngbāo,อั่งเปา,red envelope with money
 With family,身体健康,shēntǐ jiànkāng,ขอให้สุขภาพแข็งแรง,good health to you
 With family,辛苦了,xīnkǔ le,"เหนื่อยหน่อยนะ, ขอบคุณที่เหนื่อย",thanks for your hard work
 With family,泰国,Tàiguó,"เมืองไทย, ประเทศไทย",Thailand
-With family,泰国人,Tàiguó rén,คนไทย,Thai person
+With family,泰国人,Tàiguórén,คนไทย,Thai person
 With family,中国,Zhōngguó,"ประเทศจีน, จีน",China
 With family,中文,Zhōngwén,ภาษาจีน,Chinese language
 With family,英文,Yīngwén,ภาษาอังกฤษ,English language
@@ -315,7 +315,7 @@ Time and numbers,早上,zǎoshang,ตอนเช้า,morning
 Time and numbers,中午,zhōngwǔ,ตอนเที่ยง,midday
 Time and numbers,下午,xiàwǔ,ตอนบ่าย,afternoon
 Time and numbers,晚上,wǎnshang,"ตอนเย็น, กลางคืน","evening, night"
-Time and numbers,几点,jǐdiǎn,กี่โมง,what time
+Time and numbers,几点,jǐ diǎn,กี่โมง,what time
 Time and numbers,小时,xiǎoshí,ชั่วโมง,hour
 Time and numbers,分钟,fēnzhōng,นาที,minute
 Time and numbers,星期,xīngqī,"สัปดาห์, อาทิตย์",week
@@ -340,7 +340,7 @@ Useful words,都,dōu,ทั้งหมด,all
 Useful words,很多,hěn duō,"เยอะ, มาก",a lot
 Useful words,一点,yìdiǎn,นิดหน่อย,a little
 Useful words,不要,bú yào,ไม่เอา,don't want
-Useful words,不行,bùxíng,ไม่ได้,"not possible, no good"
+Useful words,不行,bù xíng,ไม่ได้,"not possible, no good"
 Useful words,不知道,bù zhīdào,ไม่รู้,don't know
 Useful words,没问题,méi wèntí,ไม่มีปัญหา,no problem
 Useful words,当然,dāngrán,แน่นอน,of course
@@ -386,6 +386,6 @@ Useful words,轻,qīng,เบา,light
 Useful words,快,kuài,เร็ว,fast
 Useful words,慢,màn,ช้า,slow
 Useful words,忙,máng,ยุ่ง,busy
-Useful words,有意思,yǒuyìsi,"น่าสนใจ, สนุก",interesting
+Useful words,有意思,yǒu yìsi,"น่าสนใจ, สนุก",interesting
 Useful words,重要,zhòngyào,สำคัญ,important
 Useful words,一样,yíyàng,เหมือนกัน,the same

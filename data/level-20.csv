@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Saying what you think,我觉得,wǒ juéde,"ฉันว่า, ฉันรู้สึกว่า",I think
+2,Saying what you think,认为,rènwéi,เห็นว่า,to consider
+3,Saying what you think,看法,kànfǎ,ความเห็น,opinion
+4,Saying what you think,想法,xiǎngfǎ,ความคิด,idea
+5,Saying what you think,主意,zhǔyi,ไอเดีย,"idea, plan"
+6,Saying what you think,我想说,wǒ xiǎng shuō,ฉันอยากบอกว่า,I want to say
+7,Saying what you think,相信,xiāngxìn,เชื่อ,to believe
+8,Saying what you think,猜,cāi,"เดา, ทาย",to guess
+9,Saying what you think,应该,yīnggāi,"ควรจะ, น่าจะ",should
+10,Saying what you think,必须,bìxū,ต้อง,must
+11,Agreeing,对啊,duì a,ใช่เลย,that's right
+12,Agreeing,没错,méicuò,"ถูกต้อง, ไม่ผิด",exactly
+13,Agreeing,有道理,yǒu dàolǐ,มีเหตุผล,that makes sense
+14,Agreeing,我也觉得,wǒ yě juéde,ฉันก็ว่าอย่างนั้น,I think so too
+15,Agreeing,我同意,wǒ tóngyì,ฉันเห็นด้วย,I agree
+16,Agreeing,支持,zhīchí,สนับสนุน,to support
+17,Agreeing,肯定,kěndìng,"แน่นอน, ชัวร์",certainly
+18,Agreeing,确实,quèshí,จริงด้วย,it is indeed
+19,Disagreeing kindly,不同意,bù tóngyì,ไม่เห็นด้วย,to disagree
+20,Disagreeing kindly,不一定,bù yídìng,ไม่แน่,not necessarily
+21,Disagreeing kindly,不过,búguò,"แต่ว่า, อย่างไรก็ตาม","but, though"
+22,Disagreeing kindly,反对,fǎnduì,คัดค้าน,to be against
+23,Disagreeing kindly,没必要,méi bìyào,ไม่จำเป็น,no need to
+24,Disagreeing kindly,不是这样,bú shì zhèyàng,ไม่ใช่แบบนี้,it isn't like that
+25,Disagreeing kindly,无所谓,wúsuǒwèi,ยังไงก็ได้,I don't mind
+26,Disagreeing kindly,随便,suíbiàn,"อะไรก็ได้, แล้วแต่",anything will do
+27,Why,原因,yuányīn,สาเหตุ,reason
+28,Why,为了,wèile,เพื่อ,"for, in order to"
+29,Why,比如,bǐrú,เช่น,for example
+30,Why,关于,guānyú,เกี่ยวกับ,about
+31,Why,结果,jiéguǒ,"ผล, ผลลัพธ์",result
+32,Why,影响,yǐngxiǎng,"ผลกระทบ, มีผลต่อ",to affect
+33,Why,选,xuǎn,เลือก,to choose
+34,Why,哪个,nǎge,อันไหน,which one
+35,Why,重要的是,zhòngyào de shì,ที่สำคัญคือ,what matters is
+36,Good and bad,好处,hǎochu,ข้อดี,good point
+37,Good and bad,坏处,huàichu,ข้อเสีย,bad point
+38,Good and bad,比较,bǐjiào,ค่อนข้าง,"fairly, rather"
+39,Good and bad,够,gòu,พอ,enough
+40,Good and bad,太,tài,เกินไป,too
+41,Good and bad,不错,búcuò,"ไม่เลว, ดีเลย","not bad, pretty good"
+42,Good and bad,棒,bàng,"เยี่ยม, เก่ง",great
+43,Good and bad,厉害,lìhai,"เก่งมาก, สุดยอด",impressive
+44,Good and bad,糟糕,zāogāo,แย่แล้ว,"terrible, oh no"
+45,Good and bad,正常,zhèngcháng,ปกติ,normal
+46,Good and bad,公平,gōngpíng,ยุติธรรม,fair
+47,Bigger things,生活,shēnghuó,"ชีวิต, การใช้ชีวิต","life, living"
+48,Bigger things,文化,wénhuà,วัฒนธรรม,culture
+49,Bigger things,将来,jiānglái,อนาคต,the future
+50,Bigger things,世界,shìjiè,โลก,world

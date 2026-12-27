@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Checking in,预订,yùdìng,จอง,to book
+2,Checking in,入住,rùzhù,เช็คอิน,to check in
+3,Checking in,退房,tuìfáng,เช็คเอาต์,to check out
+4,Checking in,房间,fángjiān,ห้อง,room
+5,Checking in,单人间,dānrénjiān,ห้องเดี่ยว,single room
+6,Checking in,双人间,shuāngrénjiān,ห้องคู่,double room
+7,Checking in,房卡,fángkǎ,คีย์การ์ด,room card
+8,Checking in,钥匙,yàoshi,กุญแจ,key
+9,Checking in,押金,yājīn,เงินมัดจำ,deposit
+10,Checking in,早餐,zǎocān,อาหารเช้า (โรงแรม),breakfast (hotel)
+11,Checking in,晚,wǎn,คืน,night (counting)
+12,Checking in,楼,lóu,"ชั้น, ตึก","floor, building"
+13,Checking in,电梯,diàntī,ลิฟต์,lift
+14,Checking in,楼梯,lóutī,บันได,stairs
+15,In the room,门,mén,ประตู,door
+16,In the room,窗户,chuānghu,หน้าต่าง,window
+17,In the room,床,chuáng,เตียง,bed
+18,In the room,枕头,zhěntou,หมอน,pillow
+19,In the room,被子,bèizi,ผ้าห่ม,quilt
+20,In the room,毛巾,máojīn,"ผ้าเช็ดตัว, ผ้าขนหนู",towel
+21,In the room,卫生纸,wèishēngzhǐ,"กระดาษชำระ, ทิชชูห้องน้ำ",toilet paper
+22,In the room,牙刷,yáshuā,แปรงสีฟัน,toothbrush
+23,In the room,空调,kōngtiáo,แอร์,air conditioning
+24,In the room,灯,dēng,"ไฟ, หลอดไฟ",light
+25,In the room,电视,diànshì,"ทีวี, โทรทัศน์",television
+26,In the room,插座,chāzuò,ปลั๊กไฟ,socket
+27,In the room,桌子,zhuōzi,โต๊ะ,table
+28,In the room,椅子,yǐzi,เก้าอี้,chair
+29,Problems,坏,huài,"ไม่ดี, เสีย","broken, bad"
+30,Problems,脏,zāng,สกปรก,dirty
+31,Problems,干净,gānjìng,สะอาด,clean
+32,Problems,太吵了,tài chǎo le,เสียงดังเกินไป,too noisy
+33,Problems,安静,ānjìng,เงียบ,quiet
+34,Problems,打不开,dǎ bu kāi,เปิดไม่ได้,"won't open, won't turn on"
+35,Problems,没有热水,méiyǒu rèshuǐ,ไม่มีน้ำร้อน,no hot water
+36,Problems,换房间,huàn fángjiān,เปลี่ยนห้อง,to change rooms
+37,Problems,修,xiū,ซ่อม,to repair
+38,Problems,不见了,bú jiàn le,หายไป,gone missing
+39,Asking for things,需要,xūyào,"ต้องการ, จำเป็น",to need
+40,Asking for things,借,jiè,ยืม,to borrow
+41,Asking for things,用,yòng,ใช้,to use
+42,Asking for things,放,fàng,วาง,to put
+43,Asking for things,拿,ná,"หยิบ, เอา","to take, to fetch"
+44,Asking for things,开,kāi,เปิด,"to open, to turn on"
+45,Asking for things,关,guān,ปิด,"to close, to turn off"
+46,Asking for things,叫醒,jiàoxǐng,ปลุก,to wake someone
+47,Asking for things,叫车,jiào chē,เรียกรถ,to call a car
+48,Asking for things,寄存,jìcún,ฝากของ,to leave luggage
+49,Asking for things,里面,lǐmiàn,ข้างใน,inside
+50,Asking for things,外面,wàimiàn,ข้างนอก,outside

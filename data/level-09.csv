@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Morning,起床,qǐchuáng,ตื่นนอน,to get up
+2,Morning,刷牙,shuāyá,แปรงฟัน,to brush your teeth
+3,Morning,洗脸,xǐliǎn,ล้างหน้า,to wash your face
+4,Morning,洗澡,xǐzǎo,อาบน้ำ,to have a shower
+5,Morning,穿,chuān,"ใส่, สวม",to wear
+6,Morning,准备,zhǔnbèi,เตรียม,to get ready
+7,Morning,出门,chūmén,ออกจากบ้าน,to leave the house
+8,Morning,上学,shàngxué,ไปโรงเรียน,to go to school
+9,Morning,迟到,chídào,มาสาย,to be late
+10,At home,做,zuò,ทำ,"to do, to make"
+11,At home,做饭,zuòfàn,ทำอาหาร,to cook
+12,At home,洗碗,xǐwǎn,ล้างจาน,to wash the dishes
+13,At home,洗衣服,xǐ yīfu,ซักผ้า,to wash clothes
+14,At home,打扫,dǎsǎo,ทำความสะอาด,to clean
+15,At home,看电视,kàn diànshì,ดูทีวี,to watch television
+16,At home,看手机,kàn shǒujī,เล่นมือถือ,to look at your phone
+17,At home,看书,kàn shū,อ่านหนังสือ,to read a book
+18,At home,聊天,liáotiān,"คุย, คุยกัน",to chat
+19,At home,听,tīng,ฟัง,to listen
+20,At home,玩,wán,"เล่น, เที่ยว","to play, to have fun"
+21,Going and coming,下班,xiàbān,เลิกงาน,to finish work
+22,Going and coming,回来,huílai,กลับมา,to come back
+23,Going and coming,回去,huíqu,กลับไป,to go back
+24,Going and coming,出去,chūqù,ออกไป,to go out
+25,Going and coming,进来,jìnlái,เข้ามา,to come in
+26,Going and coming,接,jiē,ไปรับ,to pick up
+27,Going and coming,送,sòng,"ไปส่ง, ให้","to take someone, to give"
+28,Going and coming,见面,jiànmiàn,เจอกัน,to meet
+29,Night,睡觉,shuìjiào,"นอน, นอนหลับ",to sleep
+30,Night,睡得好,shuì de hǎo,หลับสบาย,to sleep well
+31,Night,睡不着,shuì bu zháo,นอนไม่หลับ,can't sleep
+32,Night,做梦,zuòmèng,ฝัน,to dream
+33,Night,累了,lèi le,เหนื่อยแล้ว,tired now
+34,Night,关灯,guān dēng,ปิดไฟ,to turn off the light
+35,Night,开灯,kāidēng,เปิดไฟ,to turn on the light
+36,How often,常常,chángcháng,บ่อยๆ,often
+37,How often,有时候,yǒu shíhou,บางครั้ง,sometimes
+38,How often,一直,yìzhí,ตลอด,all the time
+39,How often,先,xiān,ก่อน,first
+40,How often,然后,ránhòu,"แล้วก็, หลังจากนั้น",then
+41,How often,再,zài,"อีก, ค่อย",again
+42,How often,已经,yǐjīng,"แล้ว, เรียบร้อยแล้ว",already
+43,How often,还没,hái méi,ยังไม่,not yet
+44,How often,快,kuài,เร็ว,fast
+45,How often,慢,màn,ช้า,slow
+46,How often,早点,zǎodiǎn,"เร็วหน่อย, แต่หัวค่ำ",earlier
+47,How often,晚点,wǎndiǎn,"สายหน่อย, ช้ากว่านี้",later
+48,How often,刚才,gāngcái,เมื่อกี้,just now
+49,How often,马上,mǎshàng,"เดี๋ยวนี้, ทันที",right away
+50,How often,休息一下,xiūxi yíxià,พักสักหน่อย,to have a rest

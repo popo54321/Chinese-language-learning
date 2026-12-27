@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Starting,有一天,yǒu yì tiān,วันหนึ่ง,one day
+2,Starting,那时候,nà shíhou,ตอนนั้น,at that time
+3,Starting,小时候,xiǎoshíhou,ตอนเด็กๆ,as a child
+4,Starting,的时候,de shíhou,ตอนที่,"when, at the time of"
+5,Starting,开始,kāishǐ,เริ่ม,to start
+6,Starting,后来,hòulái,ต่อมา,later on
+7,Starting,最后,zuìhòu,สุดท้าย,in the end
+8,Starting,突然,tūrán,"จู่ๆ, ทันใดนั้น",suddenly
+9,Starting,正在,zhèngzài,กำลัง,in the middle of doing
+10,Starting,结束,jiéshù,"จบ, เลิก","to finish, to end"
+11,What happened,发生,fāshēng,เกิดขึ้น,to happen
+12,What happened,事情,shìqing,เรื่อง,"matter, thing"
+13,What happened,遇到,yùdào,"เจอ, พบ",to run into
+14,What happened,看到,kàndào,เห็น,to see
+15,What happened,听到,tīngdào,ได้ยิน,to hear
+16,What happened,听说,tīngshuō,ได้ยินว่า,to hear that
+17,What happened,告诉,gàosu,บอก,to tell
+18,What happened,问,wèn,ถาม,to ask
+19,What happened,回答,huídá,ตอบ,to answer
+20,What happened,找,zhǎo,หา,to look for
+21,What happened,找到,zhǎodào,หาเจอ,to find
+22,What happened,丢,diū,"ทำหาย, ทิ้ง",to lose
+23,What happened,钱包,qiánbāo,กระเป๋าสตางค์,wallet
+24,What happened,买到,mǎi dào,ซื้อได้,to manage to buy
+25,What happened,走,zǒu,"เดิน, ไป","to walk, to leave"
+26,What happened,跑,pǎo,วิ่ง,to run
+27,What happened,等,děng,รอ,to wait
+28,What happened,帮,bāng,ช่วย,to help
+29,What happened,变,biàn,เปลี่ยนไป,"to change, to become"
+30,Joining it up,所以,suǒyǐ,"เลย, ดังนั้น",so
+31,Joining it up,如果,rúguǒ,ถ้า,if
+32,Joining it up,虽然,suīrán,ถึงแม้,although
+33,Joining it up,可是,kěshì,แต่ว่า,"but, however"
+34,Joining it up,还有,hái yǒu,"แล้วก็, ยังมี","also, there is still"
+35,Joining it up,或者,huòzhě,หรือ (ในประโยคบอกเล่า),or (in statements)
+36,Joining it up,还是,háishi,หรือ (ในคำถาม),or (in questions)
+37,Joining it up,只,zhǐ,"แค่, เท่านั้น",only
+38,Joining it up,都,dōu,"ทั้งหมด, ล้วน","all, both"
+39,Joining it up,其实,qíshí,ที่จริงแล้ว,actually
+40,People and details,有人,yǒurén,มีคน,somebody
+41,People and details,别人,biéren,คนอื่น,other people
+42,People and details,自己,zìjǐ,ตัวเอง,oneself
+43,People and details,女人,nǚrén,ผู้หญิง,woman
+44,People and details,男人,nánrén,ผู้ชาย,man
+45,People and details,东边,dōngbian,ทิศตะวันออก,east side
+46,People and details,故事,gùshi,"เรื่องเล่า, นิทาน",story
+47,People and details,真的,zhēn de,"จริง, ของจริง","true, real"
+48,People and details,假的,jiǎ de,"ปลอม, ไม่จริง","fake, untrue"
+49,People and details,明白,míngbai,เข้าใจ,to understand
+50,People and details,经常,jīngcháng,"บ่อยๆ, เป็นประจำ","regularly, often"

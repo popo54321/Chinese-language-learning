@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Meals,早饭,zǎofàn,อาหารเช้า,breakfast
+2,Meals,午饭,wǔfàn,อาหารกลางวัน,lunch
+3,Meals,晚饭,wǎnfàn,อาหารเย็น,dinner
+4,Meals,餐厅,cāntīng,ร้านอาหาร,restaurant
+5,Meals,菜单,càidān,เมนู,menu
+6,Meals,点菜,diǎncài,สั่งอาหาร,to order food
+7,Meals,买单,mǎidān,"เช็คบิล, คิดเงิน","the bill, please"
+8,Meals,打包,dǎbāo,ห่อกลับบ้าน,to take away
+9,Meals,饿,è,"หิว, หิวข้าว",hungry
+10,Meals,渴,kě,"หิวน้ำ, กระหายน้ำ",thirsty
+11,Things to eat,米饭,mǐfàn,ข้าวสวย,cooked rice
+12,Things to eat,面条,miàntiáo,"ก๋วยเตี๋ยว, บะหมี่",noodles
+13,Things to eat,饺子,jiǎozi,เกี๊ยว,dumplings
+14,Things to eat,包子,bāozi,ซาลาเปา,steamed bun
+15,Things to eat,汤,tāng,"ซุป, แกง",soup
+16,Things to eat,肉,ròu,เนื้อ,meat
+17,Things to eat,猪肉,zhūròu,"เนื้อหมู, หมู",pork
+18,Things to eat,牛肉,niúròu,เนื้อวัว,beef
+19,Things to eat,鸡肉,jīròu,"เนื้อไก่, ไก่",chicken
+20,Things to eat,鱼,yú,ปลา,fish
+21,Things to eat,虾,xiā,กุ้ง,prawn
+22,Things to eat,鸡蛋,jīdàn,"ไข่ไก่, ไข่",egg
+23,Things to eat,豆腐,dòufu,เต้าหู้,tofu
+24,Things to eat,蔬菜,shūcài,ผัก,vegetables
+25,Things to eat,水果,shuǐguǒ,ผลไม้,fruit
+26,Things to eat,火锅,huǒguō,"หม้อไฟ, สุกี้",hotpot
+27,Things to drink,茶,chá,ชา,tea
+28,Things to drink,咖啡,kāfēi,กาแฟ,coffee
+29,Things to drink,牛奶,niúnǎi,นม,milk
+30,Things to drink,果汁,guǒzhī,น้ำผลไม้,fruit juice
+31,Things to drink,啤酒,píjiǔ,เบียร์,beer
+32,Things to drink,酒,jiǔ,เหล้า,alcohol
+33,Things to drink,热水,rèshuǐ,น้ำร้อน,hot water
+34,Things to drink,冰水,bīngshuǐ,น้ำเย็น,iced water
+35,Taste,辣,là,เผ็ด,spicy
+36,Taste,不辣,bú là,ไม่เผ็ด,not spicy
+37,Taste,微辣,wēilà,เผ็ดน้อย,a little spicy
+38,Taste,甜,tián,หวาน,sweet
+39,Taste,咸,xián,เค็ม,salty
+40,Taste,酸,suān,เปรี้ยว,sour
+41,Taste,苦,kǔ,ขม,bitter
+42,Taste,糖,táng,น้ำตาล,sugar
+43,On the table,筷子,kuàizi,ตะเกียบ,chopsticks
+44,On the table,勺子,sháozi,ช้อน,spoon
+45,On the table,碗,wǎn,"ชาม, ถ้วย",bowl
+46,On the table,杯子,bēizi,แก้ว,"cup, glass"
+47,On the table,服务员,fúwùyuán,พนักงานเสิร์ฟ,waiter
+48,On the table,再来一个,zài lái yí ge,"เอาอีกที่, เอาอีกอัน","one more, please"
+49,On the table,过敏,guòmǐn,"แพ้, ภูมิแพ้",allergic
+50,On the table,尝一尝,cháng yì cháng,ลองชิม,have a taste

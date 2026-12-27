@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Saying there is a problem,问题,wèntí,"ปัญหา, คำถาม","problem, question"
+2,Saying there is a problem,错了,cuò le,ผิดแล้ว,wrong
+3,Saying there is a problem,不对,bú duì,ไม่ถูก,not right
+4,Saying there is a problem,弄错,nòngcuò,"เข้าใจผิด, ทำผิด",to get it wrong
+5,Saying there is a problem,少了,shǎo le,ขาดไป,"missing, too few"
+6,Saying there is a problem,多了,duō le,เกินมา,"too many, too much"
+7,Saying there is a problem,不是我的,bú shì wǒ de,ไม่ใช่ของฉัน,not mine
+8,Saying there is a problem,没点这个,méi diǎn zhège,ไม่ได้สั่งอันนี้,didn't order this
+9,Saying there is a problem,不能用,bù néng yòng,ใช้ไม่ได้,doesn't work
+10,Saying there is a problem,漏水,lòushuǐ,น้ำรั่ว,leaking
+11,Saying there is a problem,太慢了,tài màn le,ช้าเกินไป,too slow
+12,Saying there is a problem,等很久,děng hěn jiǔ,รอนานมาก,to wait a long time
+13,Asking them to fix it,怎么办,zěnme bàn,ทำยังไงดี,what shall I do
+14,Asking them to fix it,解决,jiějué,"แก้ไข, แก้ปัญหา",to solve
+15,Asking them to fix it,经理,jīnglǐ,ผู้จัดการ,manager
+16,Asking them to fix it,退钱,tuìqián,คืนเงิน,to refund
+17,Asking them to fix it,换一个,huàn yí ge,เปลี่ยนอันใหม่,to swap for another
+18,Asking them to fix it,帮我看看,bāng wǒ kànkan,ช่วยดูให้หน่อย,have a look at it for me
+19,Asking them to fix it,帮我叫,bāng wǒ jiào,ช่วยเรียกให้หน่อย,call someone for me
+20,Asking them to fix it,写下来,xiě xiàlái,เขียนลงให้หน่อย,to write it down
+21,Asking them to fix it,翻译,fānyì,"แปล, ล่าม","to translate, interpreter"
+22,Asking them to fix it,会说英文的人,huì shuō Yīngwén de rén,คนที่พูดอังกฤษได้,somebody who speaks English
+23,Asking them to fix it,投诉,tóusù,ร้องเรียน,to complain
+24,Losing things and people,丢了,diū le,หาย,lost
+25,Losing things and people,被偷了,bèi tōu le,ถูกขโมย,stolen
+26,Losing things and people,小偷,xiǎotōu,ขโมย,thief
+27,Losing things and people,报警,bàojǐng,แจ้งตำรวจ,to call the police
+28,Losing things and people,派出所,pàichūsuǒ,สถานีตำรวจ,police station
+29,Losing things and people,大使馆,dàshǐguǎn,สถานทูต,embassy
+30,Losing things and people,补办,bǔbàn,ทำใหม่ (เอกสาร),to get a replacement
+31,Losing things and people,落在车上,là zài chē shàng,ลืมไว้บนรถ,left in the car
+32,Losing things and people,走散了,zǒusàn le,พลัดหลงกัน,separated from someone
+33,Trouble on the road,误点,wùdiǎn,ล่าช้า,delayed
+34,Trouble on the road,没赶上,méi gǎnshàng,ไปไม่ทัน,missed (a bus or train)
+35,Trouble on the road,坐错车,zuò cuò chē,ขึ้นรถผิด,on the wrong bus or train
+36,Trouble on the road,下错站,xià cuò zhàn,ลงผิดสถานี,got off at the wrong stop
+37,Trouble on the road,车祸,chēhuò,อุบัติเหตุรถ,road accident
+38,Trouble on the road,着火了,zháohuǒ le,ไฟไหม้,fire!
+39,Trouble on the road,小心,xiǎoxīn,ระวัง,be careful
+40,Trouble on the road,绕路,ràolù,อ้อมทาง,to go the long way round
+41,Trouble on the road,打表,dǎbiǎo,กดมิเตอร์,to use the meter
+42,Explaining and standing firm,我不要,wǒ bú yào,ฉันไม่เอา,I don't want it
+43,Explaining and standing firm,别碰我,bié pèng wǒ,อย่ามาแตะตัวฉัน,don't touch me
+44,Explaining and standing firm,走开,zǒukāi,ไปให้พ้น,go away
+45,Explaining and standing firm,误会,wùhuì,เข้าใจผิดกัน,misunderstanding
+46,Explaining and standing firm,不是故意的,bú shì gùyì de,ไม่ได้ตั้งใจ,not on purpose
+47,Explaining and standing firm,解释,jiěshì,อธิบาย,to explain
+48,Explaining and standing firm,听我说,tīng wǒ shuō,ฟังฉันก่อน,listen to me
+49,Explaining and standing firm,冷静,lěngjìng,ใจเย็นๆ,calm down
+50,Explaining and standing firm,着急,zháojí,"ร้อนใจ, รีบ","anxious, in a hurry"

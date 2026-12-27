@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Where you are from,中国,Zhōngguó,"ประเทศจีน, จีน",China
+2,Where you are from,中国人,Zhōngguórén,คนจีน,Chinese person
+3,Where you are from,泰国,Tàiguó,"เมืองไทย, ประเทศไทย",Thailand
+4,Where you are from,泰国人,Tàiguórén,คนไทย,Thai person
+5,Where you are from,曼谷,Màngǔ,กรุงเทพ,Bangkok
+6,Where you are from,从,cóng,"จาก, มาจาก",from
+7,Where you are from,国家,guójiā,ประเทศ,country
+8,Where you are from,哪国人,nǎ guó rén,คนชาติไหน,what nationality
+9,Where you are from,城市,chéngshì,เมือง,city
+10,Where you are from,老家,lǎojiā,บ้านเกิด,home town
+11,Where you are from,外国人,wàiguórén,คนต่างชาติ,foreigner
+12,Languages,中文,Zhōngwén,ภาษาจีน,Chinese language
+13,Languages,英文,Yīngwén,ภาษาอังกฤษ,English language
+14,Languages,泰文,Tàiwén,ภาษาไทย,Thai language
+15,Languages,会,huì,"เป็น, ทำเป็น",to know how to
+16,Languages,学,xué,เรียน,to learn
+17,Languages,听懂,tīng dǒng,ฟังเข้าใจ,to understand (by ear)
+18,Languages,意思,yìsi,ความหมาย,meaning
+19,Languages,难,nán,ยาก,difficult
+20,Languages,容易,róngyì,ง่าย,easy
+21,Languages,一点,yìdiǎn,นิดหน่อย,a little
+22,Languages,怎么说,zěnme shuō,พูดว่ายังไง,how do you say
+23,Work and life,工作,gōngzuò,"งาน, ทำงาน",work
+24,Work and life,上班,shàngbān,"ไปทำงาน, เข้างาน",to go to work
+25,Work and life,学生,xuésheng,"นักเรียน, นักศึกษา",student
+26,Work and life,老师,lǎoshī,"ครู, อาจารย์",teacher
+27,Work and life,医生,yīshēng,หมอ,doctor
+28,Work and life,公司,gōngsī,บริษัท,company
+29,Work and life,忙,máng,ยุ่ง,busy
+30,Work and life,结婚,jiéhūn,แต่งงาน,to get married
+31,Work and life,男朋友,nánpéngyou,"แฟน, แฟนหนุ่ม",boyfriend
+32,Work and life,女朋友,nǚpéngyou,"แฟน, แฟนสาว",girlfriend
+33,Work and life,儿子,érzi,ลูกชาย,son
+34,Work and life,女儿,nǚ'ér,ลูกสาว,daughter
+35,Work and life,父母,fùmǔ,พ่อแม่,parents
+36,Work and life,兄弟姐妹,xiōngdì jiěmèi,พี่น้อง,brothers and sisters
+37,Keeping it going,真的吗,zhēn de ma,จริงเหรอ,really?
+38,Keeping it going,当然,dāngrán,แน่นอน,of course
+39,Keeping it going,为什么,wèishénme,ทำไม,why
+40,Keeping it going,因为,yīnwèi,เพราะ,because
+41,Keeping it going,也,yě,"ก็, ด้วย",also
+42,Keeping it going,和,hé,"และ, กับ","and, with"
+43,Keeping it going,但是,dànshì,แต่,but
+44,Keeping it going,还可以,hái kěyǐ,"ก็โอเค, พอใช้ได้",not bad
+45,Keeping it going,哪里哪里,nǎlǐ nǎlǐ,ชมเกินไปแล้ว,you're too kind
+46,Keeping it going,微信,Wēixìn,วีแชต,WeChat
+47,Keeping it going,第一次,dì yī cì,ครั้งแรก,the first time
+48,Keeping it going,习惯,xíguàn,"ชิน, นิสัย",to be used to
+49,Keeping it going,最近,zuìjìn,ช่วงนี้,recently
+50,Keeping it going,好久不见,hǎojiǔ bú jiàn,ไม่เจอกันนาน,long time no see

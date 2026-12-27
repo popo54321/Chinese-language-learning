@@ -8,7 +8,7 @@ Taxi,hear,到了,dào le,ถึงแล้ว,We're here
 Restaurant,say,有菜单吗,yǒu càidān ma,มีเมนูไหม,Do you have a menu?
 Restaurant,say,我要这个,wǒ yào zhège,เอาอันนี้,I want this one
 Restaurant,say,不要辣,bú yào là,ไม่เอาเผ็ด,Not spicy
-Restaurant,say,再来一个,zài lái yí gè,เอาอีกที่,"One more, please"
+Restaurant,say,再来一个,zài lái yí ge,เอาอีกที่,"One more, please"
 Restaurant,say,买单,mǎidān,เช็คบิล,"The bill, please"
 Restaurant,hear,几位,jǐ wèi,กี่ท่าน,How many people?
 Shops,say,多少钱,duōshao qián,เท่าไหร่,How much is it?

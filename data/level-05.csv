@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Transport,出租车,chūzūchē,แท็กซี่,taxi
+2,Transport,地铁,dìtiě,รถไฟใต้ดิน,metro
+3,Transport,公交车,gōngjiāochē,รถเมล์,bus
+4,Transport,火车,huǒchē,รถไฟ,train
+5,Transport,高铁,gāotiě,รถไฟความเร็วสูง,high-speed train
+6,Transport,飞机,fēijī,เครื่องบิน,aeroplane
+7,Transport,船,chuán,เรือ,boat
+8,Transport,自行车,zìxíngchē,จักรยาน,bicycle
+9,Transport,开车,kāichē,ขับรถ,to drive
+10,Transport,坐,zuò,นั่ง,"to sit, to go by"
+11,Transport,走路,zǒulù,เดิน,to walk
+12,Transport,司机,sījī,คนขับรถ,driver
+13,Places,机场,jīchǎng,สนามบิน,airport
+14,Places,火车站,huǒchēzhàn,สถานีรถไฟ,train station
+15,Places,地铁站,dìtiězhàn,สถานีรถไฟใต้ดิน,metro station
+16,Places,车站,chēzhàn,"สถานี, ป้ายรถ","station, stop"
+17,Places,酒店,jiǔdiàn,โรงแรม,hotel
+18,Places,银行,yínháng,ธนาคาร,bank
+19,Places,路,lù,"ถนน, ทาง","road, way"
+20,Places,路口,lùkǒu,สี่แยก,junction
+21,Places,地方,dìfang,"ที่, สถานที่",place
+22,Places,地址,dìzhǐ,ที่อยู่,address
+23,Places,地图,dìtú,แผนที่,map
+24,Which way,在,zài,"อยู่, ที่","to be at, in"
+25,Which way,这里,zhèlǐ,ที่นี่,here
+26,Which way,那里,nàlǐ,ที่นั่น,there
+27,Which way,左边,zuǒbian,"ซ้าย, ทางซ้าย",left side
+28,Which way,右边,yòubian,"ขวา, ทางขวา",right side
+29,Which way,左转,zuǒzhuǎn,เลี้ยวซ้าย,turn left
+30,Which way,右转,yòuzhuǎn,เลี้ยวขวา,turn right
+31,Which way,一直走,yìzhí zǒu,ตรงไป,go straight on
+32,Which way,前面,qiánmiàn,ข้างหน้า,in front
+33,Which way,后面,hòumiàn,ข้างหลัง,behind
+34,Which way,旁边,pángbiān,ข้างๆ,next to
+35,Which way,对面,duìmiàn,ฝั่งตรงข้าม,opposite
+36,Which way,附近,fùjìn,"แถวนี้, ใกล้ๆ",nearby
+37,Which way,远,yuǎn,ไกล,far
+38,Which way,近,jìn,ใกล้,near
+39,On the way,票,piào,ตั๋ว,ticket
+40,On the way,座位,zuòwèi,ที่นั่ง,seat
+41,On the way,上车,shàngchē,ขึ้นรถ,to get on
+42,On the way,下车,xiàchē,ลงรถ,to get off
+43,On the way,换车,huàn chē,"ต่อรถ, เปลี่ยนรถ",to change trains or buses
+44,On the way,到,dào,ถึง,to arrive
+45,On the way,停,tíng,"จอด, หยุด",to stop
+46,On the way,入口,rùkǒu,ทางเข้า,entrance
+47,On the way,出口,chūkǒu,ทางออก,exit
+48,On the way,行李,xíngli,"กระเป๋าเดินทาง, สัมภาระ",luggage
+49,On the way,护照,hùzhào,"พาสปอร์ต, หนังสือเดินทาง",passport
+50,On the way,堵车,dǔchē,รถติด,traffic jam

@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Counting,一,yī,หนึ่ง,one
+2,Counting,二,èr,สอง,two
+3,Counting,两个,liǎng ge,"สองอัน, สองคน",two (of something)
+4,Counting,三,sān,สาม,three
+5,Counting,四,sì,สี่,four
+6,Counting,五,wǔ,ห้า,five
+7,Counting,六,liù,หก,six
+8,Counting,七,qī,เจ็ด,seven
+9,Counting,八,bā,แปด,eight
+10,Counting,九,jiǔ,เก้า,nine
+11,Counting,十,shí,สิบ,ten
+12,Counting,零,líng,ศูนย์,zero
+13,Counting,百,bǎi,ร้อย,hundred
+14,Counting,千,qiān,พัน,thousand
+15,Counting,万,wàn,หมื่น,ten thousand
+16,Counting,半,bàn,ครึ่ง,half
+17,Money,块,kuài,หยวน,yuan (spoken)
+18,Money,一共,yígòng,รวมทั้งหมด,altogether
+19,Money,便宜,piányi,"ถูก, ราคาถูก",cheap
+20,Money,现金,xiànjīn,เงินสด,cash
+21,Money,找钱,zhǎoqián,ทอนเงิน,to give change
+22,The clock,几点,jǐ diǎn,กี่โมง,what time
+23,The clock,点,diǎn,"โมง, นาฬิกา",o'clock
+24,The clock,分钟,fēnzhōng,นาที,minute
+25,The clock,小时,xiǎoshí,ชั่วโมง,hour
+26,The clock,现在,xiànzài,"ตอนนี้, เดี๋ยวนี้",now
+27,The clock,以后,yǐhòu,"ทีหลัง, หลังจากนี้","later, after"
+28,The clock,以前,yǐqián,เมื่อก่อน,before
+29,The clock,早上,zǎoshang,ตอนเช้า,morning
+30,The clock,中午,zhōngwǔ,ตอนเที่ยง,midday
+31,The clock,下午,xiàwǔ,ตอนบ่าย,afternoon
+32,The clock,晚上,wǎnshang,"ตอนเย็น, กลางคืน","evening, night"
+33,Days,今天,jīntiān,วันนี้,today
+34,Days,明天,míngtiān,พรุ่งนี้,tomorrow
+35,Days,昨天,zuótiān,เมื่อวาน,yesterday
+36,Days,后天,hòutiān,มะรืนนี้,the day after tomorrow
+37,Days,每天,měitiān,ทุกวัน,every day
+38,Days,星期,xīngqī,"สัปดาห์, อาทิตย์",week
+39,Days,星期一,xīngqīyī,วันจันทร์,Monday
+40,Days,星期天,xīngqītiān,วันอาทิตย์,Sunday
+41,Days,周末,zhōumò,วันหยุดสุดสัปดาห์,weekend
+42,Days,月,yuè,เดือน,month
+43,Days,年,nián,ปี,year
+44,Days,号,hào,"วันที่, เบอร์","date, number"
+45,Days,生日,shēngrì,วันเกิด,birthday
+46,"How long, how many",几个,jǐ ge,"กี่อัน, กี่คน",how many
+47,"How long, how many",多久,duō jiǔ,นานแค่ไหน,how long
+48,"How long, how many",一会儿,yíhuìr,"สักครู่, เดี๋ยวนึง",a little while
+49,"How long, how many",第一,dì yī,"ที่หนึ่ง, อันดับแรก",first
+50,"How long, how many",岁,suì,"ขวบ, ปี (อายุ)",years old

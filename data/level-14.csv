@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Weather,天气,tiānqì,อากาศ,weather
+2,Weather,热,rè,ร้อน,hot
+3,Weather,冷,lěng,"หนาว, เย็น",cold
+4,Weather,凉快,liángkuai,เย็นสบาย,pleasantly cool
+5,Weather,暖和,nuǎnhuo,อบอุ่น,warm
+6,Weather,下雨,xiàyǔ,ฝนตก,to rain
+7,Weather,下雪,xiàxuě,หิมะตก,to snow
+8,Weather,晴天,qíngtiān,"ฟ้าใส, แดดออก",sunny day
+9,Weather,太阳,tàiyang,"พระอาทิตย์, แดด",sun
+10,Weather,风,fēng,ลม,wind
+11,Weather,度,dù,องศา,degree
+12,Weather,带伞,dài sǎn,พกร่ม,to take an umbrella
+13,Weather,春天,chūntiān,ฤดูใบไม้ผลิ,spring
+14,Weather,夏天,xiàtiān,ฤดูร้อน,summer
+15,Weather,秋天,qiūtiān,ฤดูใบไม้ร่วง,autumn
+16,Weather,冬天,dōngtiān,ฤดูหนาว,winter
+17,Travelling,旅游,lǚyóu,ท่องเที่ยว,to travel for fun
+18,Travelling,去过,qù guò,เคยไป,to have been to
+19,Travelling,没去过,méi qù guò,ไม่เคยไป,to have never been to
+20,Travelling,北京,Běijīng,ปักกิ่ง,Beijing
+21,Travelling,上海,Shànghǎi,เซี่ยงไฮ้,Shanghai
+22,Travelling,长城,Chángchéng,กำแพงเมืองจีน,the Great Wall
+23,Travelling,门票,ménpiào,บัตรเข้าชม,entrance ticket
+24,Travelling,排队,páiduì,"เข้าแถว, ต่อคิว",to queue
+25,Travelling,签证,qiānzhèng,วีซ่า,visa
+26,Travelling,景点,jǐngdiǎn,สถานที่ท่องเที่ยว,tourist sight
+27,Travelling,风景,fēngjǐng,"วิว, ทิวทัศน์",scenery
+28,Travelling,有名,yǒumíng,"มีชื่อเสียง, ดัง",famous
+29,Travelling,介绍,jièshào,แนะนำ,"to introduce, to recommend"
+30,Land and water,山,shān,ภูเขา,mountain
+31,Land and water,海,hǎi,ทะเล,sea
+32,Land and water,海边,hǎibiān,"ชายทะเล, ริมทะเล",seaside
+33,Land and water,河,hé,แม่น้ำ,river
+34,Land and water,湖,hú,ทะเลสาบ,lake
+35,Land and water,公园,gōngyuán,สวนสาธารณะ,park
+36,Land and water,花,huā,ดอกไม้,flower
+37,Land and water,树,shù,ต้นไม้,tree
+38,Land and water,空气,kōngqì,อากาศ (ที่หายใจ),air
+39,Town and country,博物馆,bówùguǎn,พิพิธภัณฑ์,museum
+40,Town and country,寺庙,sìmiào,วัด,temple
+41,Town and country,农村,nóngcūn,"ชนบท, บ้านนอก",countryside
+42,Town and country,街,jiē,"ถนน, ย่าน",street
+43,Town and country,热闹,rènao,คึกคัก,lively
+44,Town and country,人很多,rén hěn duō,คนเยอะ,crowded
+45,Town and country,南方,nánfāng,ภาคใต้,the south
+46,Town and country,北方,běifāng,ภาคเหนือ,the north
+47,Finding your feet,迷路了,mílù le,หลงทาง,lost (don't know the way)
+48,Finding your feet,怎么走,zěnme zǒu,"ไปยังไง, เดินไปทางไหน",how do I get there
+49,Finding your feet,多远,duō yuǎn,ไกลแค่ไหน,how far
+50,Finding your feet,一样漂亮,yíyàng piàoliang,สวยเหมือนกัน,just as beautiful

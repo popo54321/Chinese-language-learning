@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Where to shop,商店,shāngdiàn,ร้านค้า,shop
+2,Where to shop,超市,chāoshì,ซูเปอร์มาร์เก็ต,supermarket
+3,Where to shop,商场,shāngchǎng,"ห้าง, ห้างสรรพสินค้า",shopping centre
+4,Where to shop,便利店,biànlìdiàn,ร้านสะดวกซื้อ,convenience shop
+5,Where to shop,市场,shìchǎng,ตลาด,market
+6,Where to shop,开门,kāimén,"เปิด, เปิดร้าน",to open
+7,Where to shop,关门,guānmén,"ปิด, ปิดร้าน",to close
+8,Where to shop,买东西,mǎi dōngxi,ซื้อของ,to go shopping
+9,Where to shop,东西,dōngxi,"ของ, สิ่งของ",thing
+10,Where to shop,卖,mài,ขาย,to sell
+11,Clothes,衣服,yīfu,เสื้อผ้า,clothes
+12,Clothes,裤子,kùzi,กางเกง,trousers
+13,Clothes,裙子,qúnzi,กระโปรง,skirt
+14,Clothes,外套,wàitào,"เสื้อคลุม, แจ็กเก็ต",jacket
+15,Clothes,鞋,xié,รองเท้า,shoes
+16,Clothes,帽子,màozi,หมวก,hat
+17,Clothes,包,bāo,กระเป๋า,bag
+18,Clothes,眼镜,yǎnjìng,แว่นตา,glasses
+19,Clothes,雨伞,yǔsǎn,ร่ม,umbrella
+20,Colours,颜色,yánsè,สี,colour
+21,Colours,红色,hóngsè,สีแดง,red
+22,Colours,黑色,hēisè,สีดำ,black
+23,Colours,白色,báisè,สีขาว,white
+24,Colours,蓝色,lánsè,"สีน้ำเงิน, สีฟ้า",blue
+25,Colours,绿色,lǜsè,สีเขียว,green
+26,Colours,黄色,huángsè,สีเหลือง,yellow
+27,Choosing,试一试,shì yí shì,ลองดู,to have a try
+28,Choosing,合适,héshì,"พอดี, เหมาะ","to fit, suitable"
+29,Choosing,大一点,dà yìdiǎn,ใหญ่กว่านี้หน่อย,a bit bigger
+30,Choosing,小一点,xiǎo yìdiǎn,เล็กกว่านี้หน่อย,a bit smaller
+31,Choosing,长,cháng,ยาว,long
+32,Choosing,短,duǎn,สั้น,short
+33,Choosing,新的,xīn de,"ใหม่, ของใหม่",new
+34,Choosing,旧,jiù,เก่า,"old, used"
+35,Choosing,好看,hǎokàn,"ดูดี, สวย",good-looking
+36,Choosing,别的,bié de,อันอื่น,other
+37,Choosing,一样,yíyàng,เหมือนกัน,the same
+38,Choosing,看看,kànkan,"ดูเฉยๆ, ขอดูหน่อย",to have a look
+39,Price,贵,guì,แพง,expensive
+40,Price,便宜一点,piányi yìdiǎn,"ลดหน่อย, ถูกกว่านี้หน่อย",a bit cheaper
+41,Price,打折,dǎzhé,ลดราคา,discount
+42,Price,免费,miǎnfèi,ฟรี,free
+43,Price,付钱,fùqián,จ่ายเงิน,to pay
+44,Price,刷卡,shuākǎ,รูดบัตร,to pay by card
+45,Price,袋子,dàizi,ถุง,carrier bag
+46,Price,换,huàn,เปลี่ยน,"to change, to swap"
+47,Price,退,tuì,คืน,to return something
+48,Price,小票,xiǎopiào,ใบเสร็จ,receipt
+49,Price,坏了,huài le,"เสีย, พัง",broken
+50,Price,就这个,jiù zhège,เอาอันนี้แหละ,"this one, then"

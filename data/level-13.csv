@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Inviting,有空,yǒu kòng,ว่าง,"free, having time"
+2,Inviting,没空,méi kòng,ไม่ว่าง,not free
+3,Inviting,约,yuē,นัด,to arrange to meet
+4,Inviting,请你吃饭,qǐng nǐ chīfàn,เลี้ยงข้าวคุณ,to treat you to a meal
+5,Inviting,要不要,yào bu yào,"เอาไหม, ไหม",do you want to
+6,Inviting,好不好,hǎo bu hǎo,ดีไหม,all right?
+7,Inviting,来我家,lái wǒ jiā,มาบ้านฉัน,come to my place
+8,Inviting,跟,gēn,"กับ, ตาม","with, to follow"
+9,Inviting,邀请,yāoqǐng,เชิญ,to invite
+10,Inviting,打算,dǎsuàn,"ตั้งใจจะ, วางแผนจะ",to plan to
+11,Inviting,计划,jìhuà,แผน,plan
+12,Saying yes,好的,hǎo de,"ได้, โอเค",OK
+13,Saying yes,没问题,méi wèntí,ไม่มีปัญหา,no problem
+14,Saying yes,行,xíng,"ได้, ตกลง",that's fine
+15,Saying yes,一定,yídìng,แน่นอน,definitely
+16,Saying yes,同意,tóngyì,"เห็นด้วย, ตกลง",to agree
+17,Saying yes,决定,juédìng,ตัดสินใจ,to decide
+18,Saying yes,说好了,shuōhǎo le,ตกลงกันแล้วนะ,that's agreed then
+19,Saying yes,太好了,tài hǎo le,ดีจังเลย,great
+20,Saying no,不行,bù xíng,ไม่ได้,"not possible, no good"
+21,Saying no,可能,kěnéng,อาจจะ,maybe
+22,Saying no,来不了,lái bu liǎo,มาไม่ได้,can't come
+23,Saying no,下次,xiàcì,คราวหน้า,next time
+24,Saying no,有事,yǒushì,มีธุระ,to have something on
+25,Saying no,不用了,búyòng le,ไม่ต้องหรอก,no need
+26,Saying no,算了,suànle,"ช่างเถอะ, ไม่เป็นไร",never mind
+27,Saying no,没时间,méi shíjiān,ไม่มีเวลา,no time
+28,Fixing the time,时间,shíjiān,เวลา,time
+29,Fixing the time,什么时间,shénme shíjiān,"เวลาไหน, กี่โมง",at what time
+30,Fixing the time,改时间,gǎi shíjiān,เปลี่ยนเวลา,to change the time
+31,Fixing the time,提前,tíqián,"ล่วงหน้า, ก่อนเวลา",in advance
+32,Fixing the time,取消,qǔxiāo,ยกเลิก,to cancel
+33,Fixing the time,准时,zhǔnshí,ตรงเวลา,on time
+34,Fixing the time,晚上见,wǎnshang jiàn,เจอกันตอนเย็น,see you this evening
+35,Fixing the time,下周,xiàzhōu,"สัปดาห์หน้า, อาทิตย์หน้า",next week
+36,Fixing the time,上周,shàngzhōu,"สัปดาห์ที่แล้ว, อาทิตย์ที่แล้ว",last week
+37,Fixing the time,这周,zhè zhōu,"สัปดาห์นี้, อาทิตย์นี้",this week
+38,Fixing the time,下个月,xià ge yuè,เดือนหน้า,next month
+39,Fixing the time,明年,míngnián,ปีหน้า,next year
+40,Fixing the time,去年,qùnián,ปีที่แล้ว,last year
+41,Fixing the time,前天,qiántiān,เมื่อวานซืน,the day before yesterday
+42,On the day,等我,děng wǒ,รอฉันด้วย,wait for me
+43,On the day,在路上,zài lùshang,"กำลังเดินทาง, อยู่บนทาง",on the way
+44,On the day,快到了,kuài dào le,ใกล้ถึงแล้ว,nearly there
+45,On the day,到了,dào le,ถึงแล้ว,"here, arrived"
+46,On the day,找不到,zhǎo bu dào,หาไม่เจอ,can't find
+47,On the day,走吧,zǒu ba,ไปกันเถอะ,let's go
+48,On the day,忘了,wàng le,ลืม,to forget
+49,On the day,记得,jìde,"จำได้, อย่าลืม",to remember
+50,On the day,出发,chūfā,ออกเดินทาง,to set off

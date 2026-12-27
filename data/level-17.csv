@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Watching and listening,电影,diànyǐng,"หนัง, ภาพยนตร์",film
+2,Watching and listening,电影院,diànyǐngyuàn,โรงหนัง,cinema
+3,Watching and listening,电视剧,diànshìjù,"ละคร, ซีรีส์",TV series
+4,Watching and listening,音乐,yīnyuè,"เพลง, ดนตรี",music
+5,Watching and listening,歌,gē,เพลง,song
+6,Watching and listening,唱歌,chànggē,ร้องเพลง,to sing
+7,Watching and listening,好听,hǎotīng,เพราะ,nice to listen to
+8,Watching and listening,演员,yǎnyuán,นักแสดง,actor
+9,Watching and listening,字幕,zìmù,ซับไตเติล,subtitles
+10,Watching and listening,新闻,xīnwén,ข่าว,news
+11,Watching and listening,书,shū,หนังสือ,book
+12,Sport,运动,yùndòng,"ออกกำลังกาย, กีฬา","sport, exercise"
+13,Sport,跑步,pǎobù,วิ่งออกกำลังกาย,running
+14,Sport,游泳,yóuyǒng,ว่ายน้ำ,to swim
+15,Sport,踢足球,tī zúqiú,"เตะบอล, เล่นฟุตบอล",to play football
+16,Sport,打篮球,dǎ lánqiú,เล่นบาสเกตบอล,to play basketball
+17,Sport,羽毛球,yǔmáoqiú,แบดมินตัน,badminton
+18,Sport,乒乓球,pīngpāngqiú,ปิงปอง,table tennis
+19,Sport,健身,jiànshēn,"เข้าฟิตเนส, ออกกำลัง",to work out
+20,Sport,爬山,páshān,"ปีนเขา, เดินเขา",to climb a hill
+21,Sport,骑车,qíchē,ขี่จักรยาน,to cycle
+22,Sport,比赛,bǐsài,การแข่งขัน,"match, competition"
+23,Sport,赢,yíng,ชนะ,to win
+24,Sport,输,shū,แพ้ (การแข่งขัน),to lose (a game)
+25,Games and hobbies,游戏,yóuxì,เกม,game
+26,Games and hobbies,玩游戏,wán yóuxì,เล่นเกม,to play games
+27,Games and hobbies,好玩,hǎowán,"สนุก, น่าเล่น",fun
+28,Games and hobbies,打牌,dǎpái,เล่นไพ่,to play cards
+29,Games and hobbies,打麻将,dǎ májiàng,เล่นไพ่นกกระจอก,to play mahjong
+30,Games and hobbies,跳舞,tiàowǔ,เต้นรำ,to dance
+31,Games and hobbies,画画,huàhuà,วาดรูป,"to draw, to paint"
+32,Games and hobbies,钓鱼,diàoyú,ตกปลา,to fish
+33,Games and hobbies,逛街,guàngjiē,"เดินเล่นดูของ, เดินห้าง",to look round the shops
+34,Games and hobbies,散步,sànbù,เดินเล่น,to go for a walk
+35,Games and hobbies,按摩,ànmó,นวด,massage
+36,Games and hobbies,酒吧,jiǔbā,บาร์,bar
+37,Animals,狗,gǒu,"หมา, สุนัข",dog
+38,Animals,猫,māo,แมว,cat
+39,Animals,大象,dàxiàng,ช้าง,elephant
+40,Animals,熊猫,xióngmāo,แพนด้า,panda
+41,Animals,动物园,dòngwùyuán,สวนสัตว์,zoo
+42,Talking about it,有趣,yǒuqù,"น่าสนใจ, สนุก","fun, interesting"
+43,Talking about it,没意思,méi yìsi,"ไม่สนุก, น่าเบื่อ",dull
+44,Talking about it,推荐,tuījiàn,แนะนำ,to recommend
+45,Talking about it,喜欢看,xǐhuan kàn,ชอบดู,to like watching
+46,Talking about it,一次,yí cì,ครั้งหนึ่ง,once
+47,Talking about it,第二次,dì èr cì,ครั้งที่สอง,the second time
+48,Talking about it,学会,xuéhuì,เรียนจนเป็น,to have learnt
+49,Talking about it,练习,liànxí,ฝึก,to practise
+50,Talking about it,放松,fàngsōng,ผ่อนคลาย,to relax

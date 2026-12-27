@@ -1,0 +1,51 @@
+number,group,chinese,pinyin,thai,english
+1,Getting help,医院,yīyuàn,โรงพยาบาล,hospital
+2,Getting help,药店,yàodiàn,ร้านขายยา,chemist's
+3,Getting help,护士,hùshi,พยาบาล,nurse
+4,Getting help,救护车,jiùhùchē,รถพยาบาล,ambulance
+5,Getting help,挂号,guàhào,ลงทะเบียนพบหมอ,to register to see a doctor
+6,Getting help,看医生,kàn yīshēng,หาหมอ,to see a doctor
+7,Getting help,救命,jiùmìng,ช่วยด้วย,help! (in danger)
+8,Getting help,警察,jǐngchá,ตำรวจ,police
+9,The body,身体,shēntǐ,"ร่างกาย, สุขภาพ","body, health"
+10,The body,头,tóu,หัว,head
+11,The body,眼睛,yǎnjing,ตา,eye
+12,The body,耳朵,ěrduo,หู,ear
+13,The body,鼻子,bízi,จมูก,nose
+14,The body,嘴,zuǐ,ปาก,mouth
+15,The body,牙,yá,ฟัน,tooth
+16,The body,手,shǒu,มือ,hand
+17,The body,脚,jiǎo,เท้า,foot
+18,The body,腿,tuǐ,ขา,leg
+19,The body,背,bèi,หลัง,back
+20,The body,肚子,dùzi,ท้อง,stomach
+21,The body,心脏,xīnzàng,หัวใจ,heart
+22,What is wrong,生病,shēngbìng,"ป่วย, ไม่สบาย",to be ill
+23,What is wrong,不舒服,bù shūfu,ไม่สบาย,unwell
+24,What is wrong,疼,téng,"เจ็บ, ปวด",to hurt
+25,What is wrong,头疼,tóuténg,ปวดหัว,headache
+26,What is wrong,肚子疼,dùzi téng,ปวดท้อง,stomach ache
+27,What is wrong,牙疼,yá téng,ปวดฟัน,toothache
+28,What is wrong,嗓子疼,sǎngzi téng,เจ็บคอ,sore throat
+29,What is wrong,发烧,fāshāo,"เป็นไข้, มีไข้",to have a fever
+30,What is wrong,感冒,gǎnmào,เป็นหวัด,to have a cold
+31,What is wrong,咳嗽,késou,ไอ,to cough
+32,What is wrong,拉肚子,lādùzi,ท้องเสีย,to have diarrhoea
+33,What is wrong,恶心,ěxin,คลื่นไส้,to feel sick
+34,What is wrong,吐,tù,"อาเจียน, อ้วก",to vomit
+35,What is wrong,头晕,tóuyūn,เวียนหัว,dizzy
+36,What is wrong,受伤,shòushāng,บาดเจ็บ,injured
+37,What is wrong,流血,liúxuè,เลือดออก,to bleed
+38,Medicine,药,yào,ยา,medicine
+39,Medicine,吃药,chīyào,กินยา,to take medicine
+40,Medicine,止痛药,zhǐtòngyào,ยาแก้ปวด,painkiller
+41,Medicine,感冒药,gǎnmàoyào,ยาแก้หวัด,cold medicine
+42,Medicine,退烧药,tuìshāoyào,ยาลดไข้,fever medicine
+43,Medicine,创可贴,chuāngkětiē,พลาสเตอร์ยา,plaster
+44,Medicine,口罩,kǒuzhào,หน้ากากอนามัย,face mask
+45,Medicine,打针,dǎzhēn,ฉีดยา,to have an injection
+46,Medicine,一天三次,yì tiān sān cì,วันละสามครั้ง,three times a day
+47,Medicine,饭后,fàn hòu,หลังอาหาร,after meals
+48,Medicine,检查,jiǎnchá,ตรวจ,to examine
+49,Medicine,好多了,hǎo duō le,ดีขึ้นมาก,much better
+50,Medicine,保险,bǎoxiǎn,ประกัน,insurance
