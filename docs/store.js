@@ -4,8 +4,8 @@
   'use strict';
   const KEY = 'speak-chinese-v1';
   const GAPS = [1, 3, 7, 16, 35, 80, 160]; // days until a word comes back, growing with each "Easy"
-  const JOBS = ['say', 'hear', 'read'];
-  const SHORT = { say: 5, hear: 5, read: 0 };
+  const JOBS = ['say', 'read'];
+  const SHORT = { say: 10, read: 0 };
 
   const today = (now = new Date()) =>
     Math.round(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
@@ -128,9 +128,14 @@
       const day = today(this.clock());
       const w = (id) => d.words[id] || {};
       if (job === 'new') return d.day.fresh.filter((id) => !w(id).seen);
-      const due = Object.keys(d.words)
-        .filter((id) => isObject(w(id)['q-' + job]) && w(id)['q-' + job].due <= day)
-        .sort((a, b) => w(a)['q-' + job].due - w(b)['q-' + job].due);
+      // A word met on an earlier day but never asked is asked now, so it is not
+      // forgotten. For reading, an extra, that goes back a week at most.
+      const when = (id) => {
+        const q = w(id)['q-' + job];
+        if (isObject(q)) return q.due;
+        return w(id).seen < day && (job === 'say' || w(id).seen >= day - 7) ? w(id).seen : Infinity;
+      };
+      const due = Object.keys(d.words).filter((id) => when(id) <= day).sort((a, b) => when(a) - when(b));
       const fresh = d.day.fresh.filter((id) => !w(id)['q-' + job] && !due.includes(id));
       if (!d.day.short) return [...due, ...fresh];
       const left = Math.max(0, SHORT[job] - ((d.day.did && d.day.did[job]) || 0));

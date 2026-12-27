@@ -11,7 +11,7 @@ function setup(start = {}) {
   const box = { getItem: (k) => (k in kept ? kept[k] : null), setItem: (k, v) => { kept[k] = String(v); } };
   return { kept, clock, box, store: new Store(box, LESSONS, () => clock.now), later: (days) => { clock.now = new Date(2026, 0, 31 + days, 9, 0); } };
 }
-const learn = (s, id, easy = true) => { s.seen(id); s.grade(id, 'say', easy); s.grade(id, 'hear', easy); };
+const learn = (s, id, easy = true) => { s.seen(id); s.grade(id, 'say', easy); s.grade(id, 'read', easy); };
 
 test('first day: five new words, the same five all day', () => {
   const { store } = setup();
@@ -87,10 +87,10 @@ test('after a break: just ten, and the rest are kept', () => {
   t.later(9);
   t.store.startDay();
   let d = t.store.change((x) => { x.day.short = true; });
-  assert.equal(t.store.queue(d, 'say').length + t.store.queue(d, 'hear').length, 10);
+  assert.equal(t.store.queue(d, 'say').length, 10);
   const id = t.store.queue(d, 'say')[0];
   t.store.grade(id, 'say', true, d.words[id]['q-say']);
-  assert.equal(t.store.queue(t.store.read(), 'say').length, 4);
+  assert.equal(t.store.queue(t.store.read(), 'say').length, 9);
   d = t.store.change((x) => { x.day.short = false; });
   assert.equal(t.store.queue(d, 'say').length, 29);
 });
@@ -105,6 +105,21 @@ test('fields this version does not know are kept', () => {
   store.flip('w1', 'used');
   const d = store.read();
   assert.equal(d.future, 1); assert.equal(d.words.w1.star, 2); assert.equal(d.set.colour, 'x'); assert.equal(d.set.per, 5);
+});
+test('new words met one day but not asked are asked the next day', () => {
+  const t = setup();
+  t.store.startDay(); t.store.seen('w1'); t.store.seen('w2');
+  t.later(1);
+  assert.deepEqual(t.store.queue(t.store.startDay(), 'say').slice(0, 2), ['w1', 'w2']);
+  t.later(20);
+  assert.ok(t.store.queue(t.store.startDay(), 'say').includes('w1'));
+  assert.ok(!t.store.queue(t.store.read(), 'read').includes('w1'));
+});
+test('answers from the removed listening part are kept', () => {
+  const { store } = setup({ [KEY]: JSON.stringify({ words: { w1: { seen: 1, 'q-hear': { step: 2, due: 1 } } } }) });
+  const d = store.startDay();
+  assert.deepEqual(d.words.w1['q-hear'], { step: 2, due: 1 });
+  assert.equal(store.queue(d, 'say')[0], 'w1');
 });
 test('damaged saved text is set aside, not lost', () => {
   const t = setup({ [KEY]: '{"words": {"w1"' });

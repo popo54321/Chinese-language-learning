@@ -56,20 +56,21 @@ After level 20, the next 1,000 words would go into levels 21 to 40. For comparis
 
 ## How practice works
 
-A day takes about 10 minutes, by my estimate:
+A day takes about 5 minutes, by my estimate:
 
-1. **Hear 5 new words.** The sound plays before anything appears, then you say it aloud.
-2. **Say older words.** The app shows the Thai and English, you say the Chinese, then you play the answer and compare.
-3. **Listen the other way.** The app speaks, and you say what it meant. This prepares you for the reply you get.
-4. **Tick your list.** You decide what you know. The app never ticks a word for you.
-5. **Read characters, if you want to.** This is an extra part you can switch off. You see the character and say it.
+1. **Read 5 new words** in Thai letters and pinyin, with the meaning, and say each one aloud.
+2. **Say older words.** The app shows the Thai and English, you say the Chinese, then you look at the answer and compare.
+3. **Tick your list.** You decide what you know. The app never ticks a word for you.
+4. **Read characters, if you want to.** This is an extra part you can switch off. You see the character and say it.
+
+There is no listening practice. Po took it out on 27 December 2026 because the computer voice is not good enough. The Play buttons stay for now, and nothing plays by itself.
 
 Each word has two ticks: **I can say it** and **I used it with a real person**. Words you find hard come back the next day, and easy ones come back after longer and longer gaps.
 
 **What each word shows**
 
-- The sound, at normal and slow speed
 - Pinyin, with the sound in Thai letters underneath, always
+- A Play button, at normal and slow speed
 - The meaning in Thai and in English
 - The Chinese characters, small
 - One short phrase built only from words in this level or earlier ones
@@ -92,7 +93,7 @@ Each word has two ticks: **I can say it** and **I used it with a real person**. 
 
 ## The biggest danger
 
-You could tick 1,000 words on a screen and still not be understood, or not catch the answer. That is why the sound comes first, why listening is practised separately, and why the second tick needs a real person.
+You could tick 1,000 words on a screen and still not be understood, or not catch the answer. That is why every word shows its sound in Thai letters, and why the second tick needs a real person. The app no longer practises catching the answer, so that part has to come from real conversations.
 
 ## Order of work
 

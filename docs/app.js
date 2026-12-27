@@ -89,9 +89,8 @@
 
   /* ---- what is on screen ---- */
   const JOBS = {
-    new: ['New words', 'Hear each one, then say it aloud'],
+    new: ['New words', 'Read each one, then say it aloud'],
     say: ['Say it in Chinese', 'You see Thai and English, you say it'],
-    hear: ['Understand it', 'You hear Chinese, you say what it means'],
     read: ['Read characters', 'Extra. You see the character, you say it'],
   };
   const ui = { find: '', filter: 'all', run: null, dictionary: 'loading', offline: '', version: '', touched: false };
@@ -220,13 +219,13 @@
   }
   const stuck = () => `<section><h2 style="margin-top:8px">When you are stuck</h2><div class="rows">${words.stuck.map((z) => row(byZh.get(z))).join('')}</div></section>`;
 
-  const jobList = (d) => ['new', 'say', 'hear', ...(d.set.read ? ['read'] : [])];
+  const jobList = (d) => ['new', 'say', ...(d.set.read ? ['read'] : [])];
   function todayPart(d) {
     const list = jobList(d), left = Object.fromEntries(list.map((j) => [j, store.queue(d, j).length]));
-    const total = left.say + left.hear, next = list.find((j) => left[j]);
+    const next = list.find((j) => left[j]);
     const some = Object.keys(d.day.did).length > 0;
-    const secs = list.reduce((a, j) => a + left[j] * (j === 'new' ? 40 : 12), 0);
-    const busy = !d.day.short && total > 40 ? `<div class="warn"><p><b>Words have piled up.</b> You can do a few and leave the rest for another day.</p><button class="alt" ${attr('short', 1)}>Just 10 to repeat today</button></div>` : '';
+    const secs = list.reduce((a, j) => a + left[j] * (j === 'new' ? 30 : 12), 0);
+    const busy = !d.day.short && left.say > 20 ? `<div class="warn"><p><b>Words have piled up.</b> You can do a few and leave the rest for another day.</p><button class="alt" ${attr('short', 1)}>Just 10 to repeat today</button></div>` : '';
     const cut = d.day.short ? `<div style="display:flex;align-items:center;gap:8px;font-size:15px"><span style="flex:1">Cut to 10 for today. The rest wait for another day.</span><button class="link" ${attr('short', '')}>Undo</button></div>` : '';
     const start = next
       ? `<button class="btn" ${attr('learn', next)}><span>${some ? 'Carry on' : 'Start today'}</span><small>About ${Math.max(1, Math.round(secs / 60))} minute${Math.round(secs / 60) > 1 ? 's' : ''}</small></button>`
@@ -271,14 +270,11 @@
     const id = r.list[r.i], c = cardOf(id);
     if (!c) return '';
     const n = firstZh(c).length, job = route.arg, size = n > 6 ? ' l' : n > 3 ? ' m' : '';
-    const lantern = `<button class="lantern${on(firstZh(c))}" ${attr('play', firstZh(c))} aria-label="Play the word"><svg width="150" height="188" viewBox="0 0 160 200" aria-hidden="true"><path d="M80 0v22" stroke="#1c2b2d" stroke-width="4"/><rect x="52" y="20" width="56" height="14" rx="4" fill="#0d5c63"/><ellipse class="glow" cx="80" cy="90" rx="74" ry="58"/><path d="M80 32Q18 90 80 148M80 32Q142 90 80 148M80 32v116" fill="none" stroke="#1c2b2d" stroke-opacity=".22" stroke-width="3"/><rect x="52" y="146" width="56" height="14" rx="4" fill="#0d5c63"/><path d="M68 160v30M80 160v38M92 160v30" stroke="#ffb400" stroke-width="5" stroke-linecap="round"/><g class="ink" transform="translate(52 62) scale(2.500)"><path d="M3 8v6h4l5 4V4L7 8z" fill="currentColor"/><path d="M15 7q3 4 0 8M17.500 4.500q5 6.500 0 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g></svg></button>`;
     const ask = {
-      new: `${lantern}<strong>Tap the lantern and listen</strong><span class="grey">Say it back aloud before you look at it.</span>`,
-      hear: `${lantern}<strong>What did they say?</strong><span class="grey">Tap to hear it. Say the meaning in Thai or English.</span>`,
       say: `<span class="grey">Say this in Chinese, aloud</span>${c.th ? `<span class="th" lang="th">${esc(c.th)}</span>` : ''}<strong class="cap">${esc(short(c))}</strong>`,
       read: `<span class="grey">Read this aloud</span><span class="zh${size}" lang="zh-CN">${esc(firstZh(c))}</span>`,
     }[job];
-    const mid = r.shown ? details(d, c) + playPair(c) + ticks(d, id, c) : `<div class="ask">${ask}</div>`;
+    const mid = r.shown ? (job === 'new' ? '<p class="grey" style="text-align:center">Say it aloud, using the Thai letters.</p>' : '') + details(d, c) + playPair(c) + ticks(d, id, c) : `<div class="ask">${ask}</div>`;
     const foot = !r.shown ? `<button class="btn" ${attr('reveal')}>Show the word</button>`
       : job === 'new' ? `<button class="btn" ${attr('next')}>${r.i + 1 < r.list.length ? 'Next word' : 'Finish'}</button>`
         : `<div class="pair"><button class="alt" ${attr('grade', 0)}><span>Hard</span><small>Ask me tomorrow</small></button><button class="btn" ${attr('grade', 1)}><span>Easy</span><small>Ask me later</small></button></div>`;
@@ -375,11 +371,11 @@
     const d = store.startDay();
     let list = store.queue(d, job).filter(cardOf);
     if (!list.length) list = [...new Set(d.day.fresh)].filter(cardOf); // go through today's words again
-    ui.run = list.length ? { job, list, i: 0, shown: false, before: {} } : null;
+    ui.run = list.length ? { job, list, i: 0, shown: job === 'new', before: {} } : null;
   }
   function onward() {
     const r = ui.run;
-    if (r.i + 1 < r.list.length) { r.i++; r.shown = false; return draw(); }
+    if (r.i + 1 < r.list.length) { r.i++; r.shown = r.job === 'new'; return draw(); }
     const d = store.read(), next = jobList(d).find((j) => j !== r.job && store.queue(d, j).length);
     ui.run = null;
     swap(next ? '#/learn/' + next : '#/end');
@@ -410,15 +406,13 @@
     stop: () => leave('#/practise'),
     'step-back': () => {
       const r = ui.run;
-      if (r.shown) r.shown = false;
+      if (r.shown && r.job !== 'new') r.shown = false;
       else if (r.i) { r.i--; r.shown = true; } else return leave('#/practise');
       draw();
     },
     reveal: () => {
-      const r = ui.run;
-      r.shown = true;
+      ui.run.shown = true;
       draw();
-      if (r.job === 'say' || r.job === 'read') play(firstZh(cardOf(r.list[r.i])));
     },
     next: () => { store.seen(ui.run.list[ui.run.i]); changed(); onward(); },
     grade: (easy) => {

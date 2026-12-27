@@ -127,18 +127,17 @@ const parts = {
     await tap(page, 'Add reading characters, as an extra');
     await page.locator('.btn', { hasText: 'Start today' }).click();
     for (let i = 0; i < 5; i++) {
-      await page.locator('.lantern').click();
-      await tap(page, 'Show the word');
+      await page.locator('#over .hint').first().waitFor(); // opens on the word itself, nothing to listen for
       await layout(page, 'new word');
       if (i < 2) await page.locator('#over').getByText('I can say it').click();
       await page.locator('#over .foot button').click();
     }
-    for (const job of ['Say it in Chinese', 'Understand it', 'Read characters']) {
+    for (const job of ['Say it in Chinese', 'Read characters']) {
       await page.locator('#over h1', { hasText: job }).waitFor();
       for (let i = 0; i < 5; i++) {
         await layout(page, job);
         await tap(page, 'Show the word');
-        if (i === 1 && job === 'Understand it') { // change the answer to the card before
+        if (i === 1 && job === 'Read characters') { // change the answer to the card before
           await tap(page, 'Back'); await tap(page, 'Back');
           await page.locator('#over .foot button', { hasText: 'Hard' }).click();
           await tap(page, 'Show the word');
@@ -151,7 +150,8 @@ const parts = {
     await tap(page, 'Back to today');
     await has(page, 'Today is done.');
     let d = await saved(page);
-    assert.deepEqual([d.day.did.new, d.day.did.say, d.day.did.hear, d.day.did.read], [5, 5, 5, 5]);
+    assert.deepEqual(d.day.did, { new: 5, say: 5, read: 5 });
+    assert.deepEqual(await page.evaluate(() => window.played), [], 'the voice plays only when asked');
     await page.reload();
     await has(page, 'Today is done.');
     await tap(page, 'Learn 5 more words');
@@ -170,7 +170,6 @@ const parts = {
     await tap(page, 'Back');
     await tap(page, 'Practise');
     await page.locator('.job').first().click();
-    await tap(page, 'Show the word');
     await has(page, 'dàxiàng');
     // a word link opened by itself
     const link = await context.newPage();
@@ -272,7 +271,6 @@ const parts = {
     const first = await page.evaluate(() => document.documentElement.dataset.version);
     await tap(page, 'Practise');
     await page.locator('.btn', { hasText: 'Start today' }).click();
-    await tap(page, 'Show the word');
     await page.locator('#over').getByText('I can say it').click();
     // half of an update arrives: the new list of files, but one old file
     s.edit('data/words.json', (t) => t.replace('"en":"toilet"', '"en":"loo"'));
@@ -280,12 +278,12 @@ const parts = {
     const fresh = fs.readFileSync(path.join(s.dir, 'data/words.json'));
     fs.copyFileSync(path.join(ROOT, 'docs/data/words.json'), path.join(s.dir, 'data/words.json'));
     await page.reload();
-    await has(page, 'Show the word');
+    await has(page, 'Next word');
     await page.waitForTimeout(1500);
     assert.equal(await page.evaluate(() => document.documentElement.dataset.version), first, 'a half update must not be used');
     // the rest arrives while the person is in the middle of practice
     fs.writeFileSync(path.join(s.dir, 'data/words.json'), fresh);
-    await tap(page, 'Show the word');
+    await tap(page, 'Next word');
     await page.evaluate(() => { window.same = 1; return navigator.serviceWorker.getRegistration().then((r) => r.update()).catch(() => {}); });
     await page.waitForTimeout(1500);
     assert.equal(await page.evaluate(() => window.same), 1, 'must not reload during practice');
@@ -336,7 +334,6 @@ const parts = {
     await tap(page, 'Take my new words from this level');
     await page.locator('.job').first().click();
     await layout(page, 'practice');
-    await tap(page, 'Show the word');
     await has(page, 'jiā');
     await tap(page, 'Stop');
     await page.waitForFunction(() => !document.querySelector('.session'));

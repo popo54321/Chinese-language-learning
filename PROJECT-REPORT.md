@@ -8,6 +8,17 @@ Everything that has happened in this project: what was asked, decided, added, ch
 
 ## Latest changes
 
+### 2026-12-27: Listening taken out of practice (pushed without a pull request, as there is no main branch yet)
+- **Asked for:** "scrap out the listening part, because I don't think that's gonna help that much with how not that good your Chinese voice is."
+- **Added:** two tests: the voice plays only when asked, and words met one day but not asked come back.
+- **Changed:** a new word opens straight on the Thai letters, pinyin and meaning. "Just 10 to repeat" now means ten words to say.
+- **Fixed:** a new word that was opened but not practised the same day was never asked again. It now comes back the next day.
+- **Removed, and why:** the "Understand it" part, the lantern step for new words, and the voice playing by itself when an answer is shown. Po finds the computer voice not good enough to learn from.
+- **Kept as it was:** the Play buttons, until Po says whether they go too. Saved answers from the listening part stay in the saved data and are not used.
+- **Decisions:** see the table below.
+- **Checked:** the tests of saving, practice, search and sounds, and all ten browser run-throughs. · **Not checked:** a real phone.
+- **Next:** Po's answer about the Play buttons.
+
 ### 2026-12-27: The sound in Thai letters, everywhere and always (pushed without a pull request, as there is no main branch yet)
 - **Asked for:** "It should always turn on, because this is for teaching Thai people who can speak Thai and English to learn Chinese. And also in dictionary, why is off? It should be on." Then: "It should be in everything, okay?"
 - **Added:** `docs/thai-sound.js`, which works out the Thai letters from the pinyin. Every place that shows pinyin now shows them: lessons, situations, search results, word cards, example phrases, notes and the "Show it to someone" screen. The browser tests fail if any is missing.
@@ -78,6 +89,7 @@ Everything that has happened in this project: what was asked, decided, added, ch
 | 2026-12-27 | The look is approved and the app is to be built | Po | Reason not recorded | Project chat | Yes |
 | 2026-12-27 | Tones are not taught or drilled | Po | "I'm Thai native" | Project chat | Yes |
 | 2026-12-27 | The sound in Thai letters is always shown, everywhere, with no switch | Po | "this is for teaching Thai people who can speak Thai and English to learn Chinese" | Project chat | Yes |
+| 2026-12-27 | No listening practice | Po | The computer voice is not good enough | Project chat | Yes |
 
 ## Removed or reverted
 | What | When | Why | Source |
@@ -85,3 +97,4 @@ Everything that has happened in this project: what was asked, decided, added, ch
 | Work level | 2026-12-27 | No business words for now | Project chat |
 | Tone drawings, tone descriptions and the tone table in the plan | 2026-12-27 | Po has no problem with tones | Project chat |
 | On/off switch for the Thai sound hint | 2026-12-27 | Po wants it always on | Project chat |
+| Listening practice ("Understand it", the lantern step, automatic voice) | 2026-12-27 | The computer voice is not good enough | Project chat |
