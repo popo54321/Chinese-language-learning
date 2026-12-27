@@ -1,16 +1,26 @@
 # Chinese speaking vocabulary app: plan
 
-Draft of 27 December 2026. Waiting for Po's yes.
+27 December 2026. The questions are answered. The look is waiting for Po's yes.
 
-## Questions for you
+## What Po decided
 
-Answer by number. "As suggested" is enough.
+27 December 2026:
 
-1. **Which Chinese?** Suggestion: Mandarin as spoken in mainland China, with simplified characters.
-2. **Where will you use it first?** Suggestion: food, shopping and getting around come first, then small talk, then work.
-3. **Do you want to read Chinese characters?** Suggestion: show them small beside every word and never test you on them. The main spelling is pinyin, the official way to write Chinese sounds in our alphabet.
-4. **How many new words a day?** Suggestion: 5. A level then takes 10 days, and all 1,000 words take about 200 days.
-5. **Can a Mandarin speaker listen to you for a few minutes per level?** Suggestion: yes, if you know one. The app can't tell you reliably whether a listener would understand you.
+1. **Which Chinese:** Mandarin, with simplified characters.
+2. **Used first for:** family, and travel in China. Day-to-day words only, and no business words for now.
+3. **Reading:** wanted, but optional. Speaking comes first.
+4. **New words a day:** 5, so 1,000 words take about 200 days.
+5. **A Mandarin speaker can listen:** yes.
+6. **Dictionary:** the app opens straight into a dictionary for use while travelling, which can also be browsed by situation.
+
+## The travel dictionary
+
+The app opens on the search box. You type Thai, English or pinyin (without tone marks if you like), and each result has a play button. Below the search are eight situations: taxi, restaurant, shops, paying, train and metro, hotel, help and illness, and with family. Each has phrases you say and phrases you may hear.
+
+- **Show it to someone** fills the screen with large Chinese characters, for a taxi driver or a noisy room.
+- **Add to my practice words** puts a phrase you looked up into your daily practice.
+- **It works without internet.** Open it once on a connection and add it to the home screen before you fly. I haven't tested loading it from inside China, where [GitHub's free hosting is reported to be slow and patchy](https://appinchina.co/does-github-pages-work-in-china).
+- **Size.** English search can cover the whole of [CC-CEDICT](https://cc-cedict.org/wiki/), a free Chinese and English dictionary. Thai search starts with the lesson words and travel phrases, and grows from there. I haven't yet found a Thai and Chinese word list whose terms clearly allow this use.
 
 ## The levels
 
@@ -19,24 +29,24 @@ The first version has 1,000 words in 20 levels of 50. Each level covers one kind
 | Level | Subject | By the end you can |
 | --- | --- | --- |
 | 1 | First words | Say yes, no, want, where, how much, and "say it again" |
-| 2 | Numbers, money and time | Understand a price, a time and a date |
+| 2 | Family and being a guest | Greet relatives, sit down to a meal, say thank you |
 | 3 | Food and drink | Order, refuse, and ask for less spicy |
-| 4 | Getting around | Take a taxi or a train and ask the way |
-| 5 | Shopping | Ask for a size or colour, and bargain |
-| 6 | Meeting people | Say who you are and where you come from, and ask the same |
-| 7 | Family and friends | Talk about the people in your life |
-| 8 | Your day | Say what you do and when |
-| 9 | Feelings | Say how you are and what you like or hate |
-| 10 | Body and health | Tell a doctor or chemist what is wrong |
-| 11 | Home and hotel | Check in, and report what is broken |
-| 12 | Phone and internet | Ask for the wifi, send a message, pay by phone |
+| 4 | Numbers, money and time | Understand a price, a time and a date |
+| 5 | Getting around | Take a taxi or a train and ask the way |
+| 6 | Shopping | Ask for a size or colour, and bargain |
+| 7 | Small talk | Say where you come from, and ask the same |
+| 8 | Feelings | Say how you are and what you like or hate |
+| 9 | Your day | Say what you do and when |
+| 10 | Hotel and home | Check in, and report what is broken |
+| 11 | Phone and paying | Ask for the wifi, send a message, pay by phone |
+| 12 | Body and health | Tell a doctor or chemist what is wrong |
 | 13 | Making plans | Invite, accept, refuse and change a time |
-| 14 | Work | Say what your job is and get through a simple meeting |
-| 15 | Weather and places | Talk about where you have been and what it was like |
-| 16 | Describing | Describe a person or a thing you don't know the word for |
-| 17 | Telling a story | Say what happened, in order |
-| 18 | Free time | Talk about films, music, sport and games |
-| 19 | When things go wrong | Complain, explain a problem and ask for help |
+| 14 | Weather and places | Talk about where you have been |
+| 15 | Describing | Describe something you have no word for |
+| 16 | Telling a story | Say what happened, in order |
+| 17 | Free time | Talk about films, music, sport and games |
+| 18 | Festivals and visits | Give good wishes, and know what to bring |
+| 19 | When things go wrong | Complain, explain a problem, ask for help |
 | 20 | Opinions | Say what you think and why |
 
 Common words do most of the work. In a [count of words from Chinese film and TV subtitles](https://github.com/hermitdave/FrequencyWords), I worked out that the 50 most common make up about 42% of what is said, the top 1,000 about 75%, and the top 2,000 about 81%. Your levels will cover a little less than that, because they also include useful but rarer words such as "toilet".
@@ -51,6 +61,7 @@ A day takes about 10 minutes, by my estimate:
 2. **Say older words.** The app shows the Thai and English, you say the Chinese, then you play the answer and compare.
 3. **Listen the other way.** The app speaks, and you say what it meant. This prepares you for the reply you get.
 4. **Tick your list.** You decide what you know. The app never ticks a word for you.
+5. **Read characters, if you want to.** This is an extra part you can switch off. You see the character and say it.
 
 Each word has two ticks: **I can say it** and **I used it with a real person**. Words you find hard come back the next day, and easy ones come back after longer and longer gaps.
 
@@ -60,7 +71,7 @@ Each word has two ticks: **I can say it** and **I used it with a real person**. 
 - Pinyin, with a hint in Thai letters underneath that you can turn off
 - The meaning in Thai and in English
 - The Chinese characters, small
-- One short phrase built only from words you have already met
+- One short phrase built only from words in this level or earlier ones
 
 **Phrases in place of grammar.** Each level has about 10 patterns you fill in, such as 我要… (wǒ yào…, "I want…"). 厕所哪里 (cèsuǒ nǎlǐ, "toilet where") is not correct Chinese, but people will understand it. The app shows the correct form beside it, without marking you wrong.
 
@@ -79,7 +90,7 @@ The first, second and fourth matches come from [a study of 30 Thai learners](htt
 
 - **One web app** for phone and computer, added to the home screen like an ordinary app. It is free, works offline and updates itself.
 - **Your ticks stay on your device.** There is no account. You can save a copy to a file and load it on another device.
-- **The sound comes as recorded files inside the app.** A phone's built-in voice is less certain: on Android, the browser can [switch to an English voice](https://readium.org/speech/docs/WebSpeech.html) when the Chinese one isn't installed. I still have to find a Mandarin voice that is free to use this way.
+- **The sound comes as recorded files inside the app.** A phone's built-in voice is less certain: on Android, the browser can [switch to an English voice](https://readium.org/speech/docs/WebSpeech.html) when the Chinese one isn't installed. [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) is a computer voice for Mandarin whose terms allow this. I haven't listened to it yet, and a Mandarin speaker should approve it. Dictionary words without a recording use the phone's own voice.
 - **Where words come from.** I choose them by situation, then check them against the subtitle count, the official exam list and the free dictionary [CC-CEDICT](https://cc-cedict.org/wiki/). The dictionary and the subtitle count ask for credit, and for anything adapted from them to be shared on the same terms. The Thai meanings are written for this app.
 
 ## What will not be built
@@ -95,9 +106,9 @@ You could tick 1,000 words on a screen and still not be understood, or not catch
 
 ## Order of work
 
-1. **You answer the questions above.**
-2. **A clickable picture of the app**, for phone and computer, showing a new user, someone halfway, and a full review day. You say yes or change it.
-3. **Level 1 working from start to finish**, live, with sound. You use it for a few days and say go.
+1. **Questions answered.** Done.
+2. **A clickable picture of the app**, for phone and computer, showing the dictionary, a new user, someone 15 days in, and someone back after a week away. Made, and waiting for your yes.
+3. **The dictionary with its eight situations, and level 1**, live, with sound and working offline. You use it for a few days and say go.
 4. **Levels 2 to 5**, then the rest in groups of five.
 5. **Extras**, only if you ask for them.
 

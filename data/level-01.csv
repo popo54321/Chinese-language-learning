@@ -1,51 +1,51 @@
-number,group,chinese,pinyin,thai,english
-1,People and things,我,wǒ,"ผม, ฉัน","I, me"
-2,People and things,你,nǐ,คุณ,you
-3,People and things,他 / 她,tā,เขา,"he, she"
-4,People and things,人,rén,คน,person
-5,People and things,这个,zhège,อันนี้,this one
-6,People and things,那个,nàge,อันนั้น,that one
-7,Questions,什么,shénme,อะไร,what
-8,Questions,谁,shéi,ใคร,who
-9,Questions,哪里,nǎlǐ,ที่ไหน,where
-10,Questions,多少,duōshao,เท่าไหร่,"how much, how many"
-11,Questions,怎么,zěnme,ยังไง,how
-12,Questions,什么时候,shénme shíhou,เมื่อไหร่,when
-13,Yes and no,是,shì,"ใช่, คือ","yes, is"
-14,Yes and no,不,bù,ไม่,"no, not"
-15,Yes and no,有,yǒu,มี,"have, there is"
-16,Yes and no,没有,méiyǒu,ไม่มี,"don't have, there isn't"
-17,Yes and no,对,duì,ถูกต้อง,correct
-18,Yes and no,好,hǎo,"ดี, โอเค","good, OK"
-19,Yes and no,可以,kěyǐ,ได้,"can, allowed"
-20,Being polite,你好,nǐ hǎo,สวัสดี,hello
-21,Being polite,谢谢,xièxie,ขอบคุณ,thank you
-22,Being polite,对不起,duìbuqǐ,ขอโทษ,sorry
-23,Being polite,没关系,méi guānxi,ไม่เป็นไร,it's all right
-24,Being polite,请,qǐng,"เชิญ, กรุณา",please
-25,Being polite,再见,zàijiàn,ลาก่อน,goodbye
-26,Actions,要,yào,เอา,want
-27,Actions,想,xiǎng,อยาก,would like to
-28,Actions,去,qù,ไป,go
-29,Actions,来,lái,มา,come
-30,Actions,吃,chī,กิน,eat
-31,Actions,喝,hē,ดื่ม,drink
-32,Actions,买,mǎi,ซื้อ,buy
-33,Actions,看,kàn,ดู,"look, watch"
-34,Actions,给,gěi,ให้,give
-35,Actions,说,shuō,พูด,"speak, say"
-36,Actions,喜欢,xǐhuan,ชอบ,like
-37,Actions,知道,zhīdào,รู้,know
-38,When you are stuck,听不懂,tīng bu dǒng,ฟังไม่เข้าใจ,I don't understand what I hear
-39,When you are stuck,慢一点,màn yìdiǎn,ช้าหน่อย,slower
-40,When you are stuck,再说一遍,zài shuō yí biàn,พูดอีกที,say it again
-41,When you are stuck,帮我,bāng wǒ,ช่วยหน่อย,help me
-42,When you are stuck,等一下,děng yíxià,รอแป๊บนึง,wait a moment
-43,Everyday needs,水,shuǐ,น้ำ,water
-44,Everyday needs,饭,fàn,ข้าว,"rice, a meal"
-45,Everyday needs,厕所,cèsuǒ,ห้องน้ำ,toilet
-46,Everyday needs,钱,qián,เงิน,money
-47,Describing,很,hěn,มาก,very
-48,Describing,大,dà,ใหญ่,big
-49,Describing,小,xiǎo,เล็ก,small
-50,Describing,太贵了,tài guì le,แพงไป,too expensive
+number,group,chinese,pinyin,thai_sound,thai,english
+1,People and things,我,wǒ,หว่อ,"ผม, ฉัน","I, me"
+2,People and things,你,nǐ,หนี่,คุณ,you
+3,People and things,他 / 她,tā,ทา,เขา,"he, she"
+4,People and things,人,rén,เหริน,คน,person
+5,People and things,这个,zhège,เจ้อเกอะ,อันนี้,this one
+6,People and things,那个,nàge,น่าเกอะ,อันนั้น,that one
+7,Questions,什么,shénme,เสินเมอะ,อะไร,what
+8,Questions,谁,shéi,เสย,ใคร,who
+9,Questions,哪里,nǎlǐ,หนาหลี่,ที่ไหน,where
+10,Questions,多少,duōshao,ตัวเส่า,เท่าไหร่,"how much, how many"
+11,Questions,怎么,zěnme,เจิ่นเมอะ,ยังไง,how
+12,Questions,什么时候,shénme shíhou,เสินเมอะ สือโฮ่ว,เมื่อไหร่,when
+13,Yes and no,是,shì,ซื่อ,"ใช่, คือ","yes, is"
+14,Yes and no,不,bù,ปู้,ไม่,"no, not"
+15,Yes and no,有,yǒu,โหย่ว,มี,"have, there is"
+16,Yes and no,没有,méiyǒu,เหมยโหย่ว,ไม่มี,"don't have, there isn't"
+17,Yes and no,对,duì,ตุ้ย,ถูกต้อง,correct
+18,Yes and no,好,hǎo,ห่าว,"ดี, โอเค","good, OK"
+19,Yes and no,可以,kěyǐ,เขออี่,ได้,"can, allowed"
+20,Being polite,你好,nǐ hǎo,หนีห่าว,สวัสดี,hello
+21,Being polite,谢谢,xièxie,เซี่ยเซียะ,ขอบคุณ,thank you
+22,Being polite,对不起,duìbuqǐ,ตุ้ยปุฉี่,ขอโทษ,sorry
+23,Being polite,没关系,méi guānxi,เหมยกวนซิ,ไม่เป็นไร,it's all right
+24,Being polite,请,qǐng,ฉิ่ง,"เชิญ, กรุณา",please
+25,Being polite,再见,zàijiàn,ไจ้เจี้ยน,ลาก่อน,goodbye
+26,Actions,要,yào,เย่า,เอา,want
+27,Actions,想,xiǎng,เสี่ยง,อยาก,would like to
+28,Actions,去,qù,ชวี่,ไป,go
+29,Actions,来,lái,ไหล,มา,come
+30,Actions,吃,chī,ชือ,กิน,eat
+31,Actions,喝,hē,เฮอ,ดื่ม,drink
+32,Actions,买,mǎi,ไหม่,ซื้อ,buy
+33,Actions,看,kàn,คั่น,ดู,"look, watch"
+34,Actions,给,gěi,เก่ย,ให้,give
+35,Actions,说,shuō,ซัว,พูด,"speak, say"
+36,Actions,喜欢,xǐhuan,สี่ฮวน,ชอบ,like
+37,Actions,知道,zhīdào,จือเต้า,รู้,know
+38,When you are stuck,听不懂,tīng bu dǒng,ทิงปุต่ง,ฟังไม่เข้าใจ,I don't understand what I hear
+39,When you are stuck,慢一点,màn yìdiǎn,ม่านอี้เตี่ยน,ช้าหน่อย,slower
+40,When you are stuck,再说一遍,zài shuō yí biàn,ไจ้ซัวอี๋เปี้ยน,พูดอีกที,say it again
+41,When you are stuck,帮我,bāng wǒ,ปังหว่อ,ช่วยหน่อย,help me
+42,When you are stuck,等一下,děng yíxià,เติ่งอี๋เซี่ย,รอแป๊บนึง,wait a moment
+43,Everyday needs,水,shuǐ,สุ่ย,น้ำ,water
+44,Everyday needs,饭,fàn,ฟ่าน,ข้าว,"rice, a meal"
+45,Everyday needs,厕所,cèsuǒ,เช่อสั่ว,ห้องน้ำ,toilet
+46,Everyday needs,钱,qián,เฉียน,เงิน,money
+47,Describing,很,hěn,เหิ่น,มาก,very
+48,Describing,大,dà,ต้า,ใหญ่,big
+49,Describing,小,xiǎo,เสี่ยว,เล็ก,small
+50,Describing,太贵了,tài guì le,ไท่กุ้ยเลอะ,แพงไป,too expensive

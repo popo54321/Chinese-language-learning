@@ -4,6 +4,7 @@ A free web app that teaches spoken Chinese words to someone who knows Thai and E
 
 - `PLAN.md` is the plan. Nothing in it is approved until `PROJECT-REPORT.md` says so.
 - `data/level-01.csv` holds the draft words for level 1. The table in `PLAN.md` is copied from it, so change both.
+- `data/level-02.csv` and `data/travel-phrases.csv` are drafts too. No Mandarin speaker has checked any of the three.
 - This repository is public. Keep personal details out of it.
 
 ## Po's rules for every AI (24 December 2026)

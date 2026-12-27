@@ -1,0 +1,49 @@
+situation,use,chinese,pinyin,thai,english
+Taxi,say,请去这里,qǐng qù zhèlǐ,ไปที่นี่หน่อย,Please go here
+Taxi,say,去机场,qù jīchǎng,ไปสนามบิน,To the airport
+Taxi,say,去火车站,qù huǒchēzhàn,ไปสถานีรถไฟ,To the train station
+Taxi,say,在这里停,zài zhèlǐ tíng,จอดตรงนี้,Stop here
+Taxi,say,要多久,yào duō jiǔ,ใช้เวลานานไหม,How long does it take?
+Taxi,hear,到了,dào le,ถึงแล้ว,We're here
+Restaurant,say,有菜单吗,yǒu càidān ma,มีเมนูไหม,Do you have a menu?
+Restaurant,say,我要这个,wǒ yào zhège,เอาอันนี้,I want this one
+Restaurant,say,不要辣,bú yào là,ไม่เอาเผ็ด,Not spicy
+Restaurant,say,再来一个,zài lái yí gè,เอาอีกที่,"One more, please"
+Restaurant,say,买单,mǎidān,เช็คบิล,"The bill, please"
+Restaurant,hear,几位,jǐ wèi,กี่ท่าน,How many people?
+Shops,say,多少钱,duōshao qián,เท่าไหร่,How much is it?
+Shops,say,可以便宜一点吗,kěyǐ piányi yìdiǎn ma,ลดหน่อยได้ไหม,Can it be cheaper?
+Shops,say,可以试试吗,kěyǐ shìshi ma,ลองได้ไหม,Can I try it on?
+Shops,say,有大一点的吗,yǒu dà yìdiǎn de ma,มีใหญ่กว่านี้ไหม,Do you have a bigger one?
+Shops,say,我只是看看,wǒ zhǐshì kànkan,แค่ดูเฉยๆ,I'm just looking
+Shops,hear,要袋子吗,yào dàizi ma,เอาถุงไหม,Do you want a bag?
+Paying,say,可以用现金吗,kěyǐ yòng xiànjīn ma,จ่ายเงินสดได้ไหม,Can I pay cash?
+Paying,say,可以刷卡吗,kěyǐ shuākǎ ma,รูดบัตรได้ไหม,Can I pay by card?
+Paying,say,我扫你,wǒ sǎo nǐ,เดี๋ยวสแกนของคุณ,I'll scan your code
+Paying,say,付不了,fù bu liǎo,จ่ายไม่ผ่าน,The payment won't go through
+Paying,say,请给我小票,qǐng gěi wǒ xiǎopiào,ขอใบเสร็จ,"A receipt, please"
+Paying,hear,你扫我,nǐ sǎo wǒ,สแกนของฉันได้เลย,You scan my code
+Train and metro,say,我要一张票,wǒ yào yì zhāng piào,ขอตั๋วหนึ่งใบ,"One ticket, please"
+Train and metro,say,地铁站在哪里,dìtiězhàn zài nǎlǐ,สถานีรถไฟใต้ดินอยู่ไหน,Where is the metro station?
+Train and metro,say,在哪里上车,zài nǎlǐ shàngchē,ขึ้นรถที่ไหน,Where do I get on?
+Train and metro,say,在哪里换车,zài nǎlǐ huànchē,เปลี่ยนรถที่ไหน,Where do I change?
+Train and metro,say,我的票丢了,wǒ de piào diū le,ตั๋วหาย,I've lost my ticket
+Train and metro,hear,晚点了,wǎndiǎn le,รถมาช้า,It's delayed
+Hotel,say,我有预订,wǒ yǒu yùdìng,จองไว้แล้ว,I have a booking
+Hotel,say,密码是多少,mìmǎ shì duōshao,รหัสไวไฟอะไร,What's the wifi password?
+Hotel,say,空调坏了,kōngtiáo huài le,แอร์เสีย,The air conditioning is broken
+Hotel,say,没有热水,méiyǒu rèshuǐ,ไม่มีน้ำร้อน,There's no hot water
+Hotel,say,可以寄存行李吗,kěyǐ jìcún xíngli ma,ฝากกระเป๋าได้ไหม,Can I leave my luggage?
+Hotel,hear,请出示护照,qǐng chūshì hùzhào,ขอดูพาสปอร์ต,"Your passport, please"
+Help and illness,say,救命,jiùmìng,ช่วยด้วย,Help!
+Help and illness,say,请叫救护车,qǐng jiào jiùhùchē,เรียกรถพยาบาลให้หน่อย,Please call an ambulance
+Help and illness,say,我要看医生,wǒ yào kàn yīshēng,อยากไปหาหมอ,I need to see a doctor
+Help and illness,say,这里疼,zhèlǐ téng,เจ็บตรงนี้,It hurts here
+Help and illness,say,我对这个过敏,wǒ duì zhège guòmǐn,แพ้อันนี้,I'm allergic to this
+Help and illness,hear,哪里不舒服,nǎlǐ bù shūfu,ไม่สบายตรงไหน,What's wrong?
+With family,say,叔叔好，阿姨好,"shūshu hǎo, āyí hǎo",สวัสดีคุณอา สวัสดีคุณน้า,"Hello, uncle. Hello, auntie"
+With family,say,这是送给你的,zhè shì sòng gěi nǐ de,อันนี้ให้คุณนะ,This is for you
+With family,say,太好吃了,tài hǎochī le,อร่อยมาก,It's delicious
+With family,say,我吃饱了,wǒ chī bǎo le,อิ่มแล้ว,I'm full
+With family,say,我来帮忙,wǒ lái bāngmáng,เดี๋ยวช่วยนะ,Let me help
+With family,hear,多吃点,duō chī diǎn,กินเยอะๆ นะ,Eat some more
