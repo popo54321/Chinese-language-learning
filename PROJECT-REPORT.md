@@ -4,7 +4,7 @@ Everything that has happened in this project: what was asked, decided, added, ch
 **Every pull request or push updates this file.** Never guess a reason: write "reason not recorded".
 
 ## Where it stands now
-27 December 2026: Po approved the look and the app is built in `docs/`: the offline dictionary, ten groups by situation, levels 1 and 2, daily practice and recorded sound. It is not live yet. GitHub Pages has to be switched on once in the repository settings. No Mandarin speaker has checked the words or the voice.
+27 December 2026: Po approved the look and the app is built in `docs/`: the offline dictionary, ten groups by situation, levels 1 and 2, daily practice and recorded sound. It is live at https://popo54321.github.io/Chinese-language-learning/, and every push to the branch updates it. No Mandarin speaker has checked the words or the voice.
 
 ## Latest changes
 
@@ -15,8 +15,8 @@ Everything that has happened in this project: what was asked, decided, added, ch
 - **Removed, and why:** nothing.
 - **Kept as it was:** updates still download quietly, without a bar.
 - **Decisions:** none beyond the request.
-- **Checked:** 46 tests of saving, practice and search, and ten browser run-throughs, including a slow connection at 360 and 1280 pixels wide. · **Not checked:** the live page, a real phone, loading from inside China.
-- **Next:** check the live page once hosting is on.
+- **Checked:** 46 tests of saving, practice and search, and ten browser run-throughs, including a slow connection at 360 and 1280 pixels wide. The website answers and serves the app's first page. · **Not checked:** the whole app on the live website, a real phone, loading from inside China.
+- **Next:** Po opens the live page on his phone, uses it for a few days, then levels 3 to 5.
 
 ### 2026-12-27: The real app (pushed without a pull request, as there is no main branch yet)
 - **Asked for:** "Yes build". Then: "I don't have probelm with chinese tone since I'm Thai native."

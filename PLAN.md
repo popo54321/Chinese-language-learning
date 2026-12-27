@@ -98,7 +98,7 @@ You could tick 1,000 words on a screen and still not be understood, or not catch
 
 1. **Questions answered.** Done.
 2. **A clickable picture of the app**, for phone and computer, showing the dictionary, a new user, someone 15 days in, and someone back after a week away. Approved.
-3. **The dictionary with its eight situations, and level 1**, live, with sound and working offline. Built, with level 2 as well. You use it for a few days and say go.
+3. **The dictionary with its eight situations, and level 1**, live, with sound and working offline. Built, with level 2 as well, and live. You use it for a few days and say go.
 4. **Levels 2 to 5**, then the rest in groups of five.
 5. **Extras**, only if you ask for them.
 
