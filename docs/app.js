@@ -60,7 +60,7 @@
     if (places && !places[text]) return voice(text, slow);
     if (!clips || !places) {
       waiting = [text, slow];
-      if (soundFailed) { soundFailed = false; loadSound(); }
+      if (soundFailed) saveAll();
       return tell('The recordings are still loading…');
     }
     const [at, size] = places[text];
@@ -173,6 +173,31 @@
     return `<svg class="street" viewBox="0 0 390 210" role="img" aria-label="A street of shops. Each shop is a level, and its windows light up as you learn."><circle cx="318" cy="46" r="26" fill="#ffe27a"/><path d="M0 110Q60 60 130 96T270 84T390 100V210H0Z" fill="#f79a84"/>${shop(0, 22, 132)}${shop(1, 146, 146)}${shop(2, 270, 126)}<path d="M0 18Q100 52 195 24T390 22" fill="none" stroke="#1c2b2d" stroke-width="2"/>${lamp(60, 48)}${lamp(134, 54)}${lamp(254, 40)}<rect y="196" width="390" height="14" fill="#1c2b2d"/></svg>`;
   }
 
+  /* ---- the saving bar ---- */
+  const strip = document.getElementById('saving');
+  let bytes = {}, got = {};
+  const percent = () => {
+    const all = Object.keys(bytes), total = all.reduce((a, p) => a + bytes[p], 0);
+    const have = all.reduce((a, p) => a + Math.min(bytes[p], got[p] || 0), 0);
+    return total ? Math.min(99, Math.floor(have / total * 100)) : 0;
+  };
+  const meter = () => `<div class="meter" role="progressbar" aria-label="Saving the app" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${percent()}"><i style="width:${percent()}%"></i></div>`;
+  function drawSaving() {
+    const ok = `<button class="alt low" ${attr('saving-ok')}>OK</button>`;
+    const html = {
+      saving: `<p><b>Saving for use without internet: ${percent()}%</b>Stay online until this is finished. You can use the app now.</p>${meter()}`,
+      stopped: `<p><b>Saving stopped at ${percent()}%</b>Connect to the internet to finish. Until then, the app may not open without it.</p><button class="alt low" ${attr('retry')}>Try again</button>${meter()}`,
+      ready: ui.sawSaving ? `<p><b>Finished. Everything is saved on this device.</b>The app now opens without internet.</p>${ok}` : '',
+      none: ui.hideNone ? '' : `<p><b>This browser can’t save the app.</b>It will need internet each time. To save it, open this page in Chrome or Safari.</p>${ok}`,
+    }[ui.offline] || '';
+    if (['saving', 'stopped'].includes(ui.offline)) ui.sawSaving = true;
+    strip.hidden = !html;
+    strip.className = 'saving' + (ui.offline === 'ready' ? ' done' : '');
+    const next = document.createElement('div');
+    next.innerHTML = html ? `<div>${html}</div>` : '';
+    morph(strip, next);
+  }
+
   /* ---- pages ---- */
   const searchBox = () => `<div><label class="find" for="find">What do you want to say?</label><div class="box" style="margin-top:10px"><input id="find" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="toilet, ห้องน้ำ or cesuo" value="${esc(ui.find)}">${ui.find ? `<button ${attr('clear')} aria-label="Clear the search"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/></svg></button>` : ''}</div></div>`;
   const places8 = (now) => `<div class="sits">${situations.map((s, i) => `<button class="sit" ${attr('at', i + 1)} aria-pressed="${now === i}"><span class="sign" lang="zh-CN" aria-hidden="true">${s[1]}</span><span>${s[0]}</span></button>`).join('')}</div>`;
@@ -230,9 +255,10 @@
 
   function settingsPart(d) {
     const flip = (k, name, about) => `<div class="opt"><div><b>${name}</b><p>${about}</p></div><button class="switch" role="switch" aria-checked="${!!d.set[k]}" aria-label="${name}" ${attr('switch', k)}></button></div>`;
-    const net = { ready: 'Everything is saved on this device. The app opens without internet.', saving: 'Saving the app on this device. Stay online for a moment.', none: 'This browser can’t keep the app for use without internet.', '': 'Checking…' }[ui.offline];
+    const bar = ['saving', 'stopped'].includes(ui.offline) ? meter() : '';
+    const net = { stopped: `Saving stopped at ${percent()}%. It needs internet to finish.`, ready: 'Everything is saved on this device. The app opens without internet.', saving: 'Saving the app on this device: ' + percent() + '%. Stay online until it is finished.', none: 'This browser can’t keep the app for use without internet.', '': 'Checking…' }[ui.offline];
     return `<div class="opt col"><b>New words a day</b><div class="chips" role="group" aria-label="New words a day">${[3, 5, 10].map((n) => `<button class="chip big" ${attr('per', n)} aria-pressed="${d.set.per === n}">${n}</button>`).join('')}</div></div>${flip('read', 'Read characters', 'An extra part of each day. Speaking still comes first.')}${flip('hint', 'Thai sound hint', 'Shows the sound in Thai letters. It is only a guide.')}
-      <div class="opt col"><b>Use without internet</b><p>${net}</p>${ui.install ? `<button class="alt low" ${attr('install')}>Put it on my home screen</button>` : ''}</div>
+      <div class="opt col"><b>Use without internet</b><p>${net}</p>${bar}${ui.offline === 'stopped' ? `<button class="alt low" ${attr('retry')}>Try again</button>` : ''}${ui.install ? `<button class="alt low" ${attr('install')}>Put it on my home screen</button>` : ''}</div>
       <div class="opt col"><b>Your ticks</b><p>They stay on this device. Save a copy to keep them safe or move them to another device.</p><div class="chips"><button class="alt" ${attr('save')}>Save a copy</button><button class="alt" ${attr('load')}>Load a copy</button></div></div>
       <p style="font-size:15px"><a href="credits.html">Who made the words, voice and letters</a></p>`;
   }
@@ -312,6 +338,7 @@
     holder.innerHTML = `<div id="page"${top ? ' inert' : ''}>${wide.matches ? widePage(d, under) : phonePage(d, under)}</div><div id="over">${top}</div>`;
     const mid = app.querySelector('.mid'), was = mid && mid.dataset.top;
     morph(app, holder);
+    drawSaving();
     const now = app.querySelector('.mid');
     if (now && now.dataset.top !== was) now.scrollTop = 0;
     document.documentElement.style.overflow = top ? 'hidden' : '';
@@ -408,7 +435,8 @@
       tell('Saved a copy to your downloads.');
     },
     load: () => picker.click(),
-    retry: () => { ui.dictionary = 'loading'; draw(); loadDictionary(); if (soundFailed) loadSound(); },
+    retry: () => saveAll(),
+    'saving-ok': () => { ui.sawSaving = false; ui.hideNone = true; draw(); },
     install: () => { const e = ui.install; ui.install = null; e.prompt(); draw(); },
   };
   const copyOf = (id) => {
@@ -480,7 +508,6 @@
       places = places || await (await load('data/sound.json')).json();
       clips = await (await load('data/sound.bin')).arrayBuffer();
       if (waiting) { const [t, s] = waiting; waiting = null; toast.hidden = true; play(t, s); }
-      checkOffline();
     } catch (e) { soundFailed = true; }
   }
   async function loadDictionary() {
@@ -494,13 +521,11 @@
       }
       search.addThai(thai);
       ui.dictionary = 'ready';
-      checkOffline();
     } catch (e) { ui.dictionary = 'failed'; }
     if (ui.find || ui.dictionary === 'failed' || route.page === 'word') draw();
   }
   addEventListener('online', () => {
-    if (ui.dictionary === 'failed') doing.retry();
-    else if (soundFailed) { soundFailed = false; loadSound(); }
+    if (ui.offline === 'stopped' || ui.dictionary === 'failed' || soundFailed) saveAll();
   });
 
   /* ---- use without internet, and updates ---- */
@@ -509,47 +534,101 @@
     // Never swaps the app under someone who is using it.
     if (mayReload && (document.hidden || !ui.touched) && !ui.run) location.reload();
   }
-  function checkOffline() {
+  /* Asks the helper which files are not on the device yet. */
+  function whatIsMissing() {
     const sw = navigator.serviceWorker && navigator.serviceWorker.controller;
-    if (!sw) return;
-    const { port1, port2 } = new MessageChannel();
-    port1.onmessage = (e) => {
-      ui.offline = e.data.missing.length ? 'saving' : 'ready';
-      ui.version = e.data.version;
-      document.documentElement.dataset.offline = ui.offline;
-      document.documentElement.dataset.version = ui.version;
-      draw();
-    };
-    sw.postMessage('what-is-missing', [port2]);
+    if (!sw) return Promise.resolve(null);
+    return new Promise((done) => {
+      const { port1, port2 } = new MessageChannel();
+      const timer = setTimeout(() => done(null), 5000);
+      port1.onmessage = (e) => {
+        clearTimeout(timer);
+        const { missing, version } = e.data;
+        bytes = e.data.sizes || {};
+        for (const p of Object.keys(bytes)) if (!missing.includes(p)) got[p] = bytes[p];
+        ui.version = version;
+        document.documentElement.dataset.version = version;
+        done(missing);
+      };
+      sw.postMessage('what-is-missing', [port2]);
+    });
   }
-  async function keepOnDevice() {
-    if (!('serviceWorker' in navigator)) { ui.offline = 'none'; return; }
+  function setOffline(state) {
+    ui.offline = state;
+    document.documentElement.dataset.offline = state;
+    draw();
+  }
+  /* Loads the large files, then makes sure every file really is on the device. */
+  let saving = false;
+  async function saveAll() {
+    if (saving) return;
+    saving = true;
+    await startHelper();
+    let missing = await whatIsMissing();
+    if (missing) setOffline(missing.length ? 'saving' : 'ready');
+    const jobs = [];
+    if (!clips) { soundFailed = false; jobs.push(loadSound()); }
+    if (ui.dictionary !== 'ready') { ui.dictionary = 'loading'; draw(); jobs.push(loadDictionary()); }
+    await Promise.all(jobs);
+    missing = await whatIsMissing();
+    if (missing && missing.length) {
+      await Promise.all(missing.map((p) => fetch(p).then((r) => r.arrayBuffer()).catch(() => {})));
+      missing = await whatIsMissing();
+    }
+    if (missing) setOffline(missing.length ? 'stopped' : 'ready');
+    else if (ui.offline === 'saving') setOffline('stopped');
+    saving = false;
+  }
+  function keepOnDevice() {
+    if (!('serviceWorker' in navigator)) return setOffline('none');
+    let due = 0;
+    navigator.serviceWorker.addEventListener('message', (e) => {
+      // An update downloads quietly. Only the first save shows the bar.
+      if (!e.data || !e.data.saving || !['saving', 'stopped'].includes(ui.offline)) return;
+      bytes = e.data.sizes;
+      got[e.data.saving] = e.data.got;
+      if (!due) due = setTimeout(() => { due = 0; if (route.page === 'settings') draw(); else drawSaving(); }, 100);
+    });
     let had = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
-      checkOffline();
       if (had) { mayReload = true; reloadIfQuiet(); }
       had = true;
     });
-    let reg;
-    const useWaiting = () => { if (reg && reg.waiting && !ui.run && (document.hidden || !ui.touched)) reg.waiting.postMessage('use-now'); };
-    document.addEventListener('visibilitychange', () => { if (document.hidden) useWaiting(); reloadIfQuiet(); });
-    try { reg = await navigator.serviceWorker.register('sw.js'); } catch (e) { ui.offline = 'none'; draw(); return; }
-    const watch = (w) => w && w.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) useWaiting(); });
-    watch(reg.installing);
-    reg.addEventListener('updatefound', () => watch(reg.installing));
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) useWaiting();
+      else if (reg) reg.update().catch(() => {});
+      reloadIfQuiet();
+    });
+  }
+  let reg = null;
+  const useWaiting = () => { if (reg && reg.waiting && !ui.run && (document.hidden || !ui.touched)) reg.waiting.postMessage('use-now'); };
+  /* Starts the helper that keeps the files. On a first visit it waits until
+     the helper is in charge, so the large files are saved as they load. */
+  async function startHelper() {
+    const sw = navigator.serviceWorker;
+    if (!sw || ui.offline === 'none') return;
+    if (!sw.controller) setOffline('saving');
+    try {
+      const watch = (w) => w && w.addEventListener('statechange', () => { if (w.state === 'installed' && sw.controller) useWaiting(); });
+      const again = !!reg;
+      reg = await sw.register('sw.js');
+      if (!again) reg.addEventListener('updatefound', () => watch(reg.installing));
+      watch(reg.installing);
+    } catch (e) {
+      // Without internet this can fail and work later. Otherwise the browser does not allow it.
+      return setOffline(sw.controller ? ui.offline : e.name === 'SecurityError' ? 'none' : 'stopped');
+    }
     useWaiting();
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
-    if (navigator.serviceWorker.controller) return;
-    // First visit: wait for the helper, so the large files are saved as they load.
+    if (sw.controller) return;
+    const first = reg.installing || reg.waiting;
     await Promise.race([
-      new Promise((r) => navigator.serviceWorker.addEventListener('controllerchange', r, { once: true })),
-      new Promise((r) => setTimeout(r, 6000)),
+      new Promise((r) => sw.addEventListener('controllerchange', r, { once: true })),
+      new Promise((r) => first && first.addEventListener('statechange', () => { if (first.state === 'redundant') r(); })),
+      new Promise((r) => setTimeout(r, 60000)),
     ]);
   }
 
   arrive();
-  await keepOnDevice();
-  checkOffline();
-  loadSound();
-  loadDictionary();
+  keepOnDevice();
+  saveAll();
 })();

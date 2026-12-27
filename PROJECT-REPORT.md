@@ -8,6 +8,16 @@ Everything that has happened in this project: what was asked, decided, added, ch
 
 ## Latest changes
 
+### 2026-12-27: A saving bar (pushed without a pull request, as there is no main branch yet)
+- **Asked for:** 'Stay online until its Settings says "Everything is saved on this device" Can you make saving bar? Make people knows'
+- **Added:** a bar at the top of every page on the first visit, showing how much of the app is saved. It turns green and says "Finished" until OK is tapped. If saving stops it says so and offers "Try again", and it carries on by itself when the internet returns. The same bar is in Settings. A browser that can't save the app now says so. Three new run-throughs in `tools/test-app.js`.
+- **Changed:** if the first download fails completely, "Try again" now restarts all of it. Before, only the dictionary and sound were tried again.
+- **Removed, and why:** nothing.
+- **Kept as it was:** updates still download quietly, without a bar.
+- **Decisions:** none beyond the request.
+- **Checked:** 46 tests of saving, practice and search, and ten browser run-throughs, including a slow connection at 360 and 1280 pixels wide. · **Not checked:** the live page, a real phone, loading from inside China.
+- **Next:** check the live page once hosting is on.
+
 ### 2026-12-27: The real app (pushed without a pull request, as there is no main branch yet)
 - **Asked for:** "Yes build". Then: "I don't have probelm with chinese tone since I'm Thai native."
 - **Added:** `docs/`, the app itself. The dictionary has 115,686 Chinese words with English, and 16,722 Thai search words. 390 everyday words were written in `data/travel-words.csv` and an example phrase for each of the 100 lesson words in `data/examples.csv`. 631 recordings. Daily practice with repeats, both ticks, words added from the dictionary, a copy to save or load, use without internet, and updates that arrive by themselves. Scripts to rebuild every made file, and two sets of tests.
