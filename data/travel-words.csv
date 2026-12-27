@@ -1,0 +1,391 @@
+situation,chinese,pinyin,thai,english
+Taxi,出租车,chūzūchē,แท็กซี่,taxi
+Taxi,司机,sījī,คนขับรถ,driver
+Taxi,地址,dìzhǐ,ที่อยู่,address
+Taxi,左边,zuǒbian,"ซ้าย, ทางซ้าย",left side
+Taxi,右边,yòubian,"ขวา, ทางขวา",right side
+Taxi,左转,zuǒzhuǎn,เลี้ยวซ้าย,turn left
+Taxi,右转,yòuzhuǎn,เลี้ยวขวา,turn right
+Taxi,一直走,yìzhí zǒu,ตรงไป,go straight on
+Taxi,前面,qiánmiàn,ข้างหน้า,in front
+Taxi,后面,hòumian,ข้างหลัง,behind
+Taxi,旁边,pángbiān,ข้างๆ,next to
+Taxi,附近,fùjìn,"แถวนี้, ใกล้ๆ",nearby
+Taxi,路口,lùkǒu,สี่แยก,junction
+Taxi,红绿灯,hónglǜdēng,"ไฟแดง, ไฟจราจร",traffic lights
+Taxi,堵车,dǔchē,รถติด,traffic jam
+Taxi,快一点,kuài yìdiǎn,เร็วหน่อย,faster
+Taxi,机场,jīchǎng,สนามบิน,airport
+Taxi,酒店,jiǔdiàn,โรงแรม,hotel
+Taxi,停车场,tíngchēchǎng,ที่จอดรถ,car park
+Taxi,安全带,ānquándài,เข็มขัดนิรภัย,seat belt
+Taxi,远,yuǎn,ไกล,far
+Taxi,近,jìn,ใกล้,near
+Taxi,地图,dìtú,แผนที่,map
+Restaurant,餐厅,cāntīng,ร้านอาหาร,restaurant
+Restaurant,菜单,càidān,เมนู,menu
+Restaurant,米饭,mǐfàn,ข้าวสวย,cooked rice
+Restaurant,面条,miàntiáo,"ก๋วยเตี๋ยว, บะหมี่",noodles
+Restaurant,炒饭,chǎofàn,ข้าวผัด,fried rice
+Restaurant,饺子,jiǎozi,เกี๊ยว,dumplings
+Restaurant,包子,bāozi,ซาลาเปา,steamed bun
+Restaurant,粥,zhōu,"โจ๊ก, ข้าวต้ม",rice porridge
+Restaurant,汤,tāng,"ซุป, แกง",soup
+Restaurant,火锅,huǒguō,"หม้อไฟ, สุกี้",hotpot
+Restaurant,烧烤,shāokǎo,"ปิ้งย่าง, บาร์บีคิว",barbecue
+Restaurant,猪肉,zhūròu,"เนื้อหมู, หมู",pork
+Restaurant,牛肉,niúròu,เนื้อวัว,beef
+Restaurant,鸡肉,jīròu,"เนื้อไก่, ไก่",chicken
+Restaurant,羊肉,yángròu,เนื้อแกะ,lamb
+Restaurant,鱼,yú,ปลา,fish
+Restaurant,虾,xiā,กุ้ง,prawn
+Restaurant,螃蟹,pángxiè,ปู,crab
+Restaurant,鸡蛋,jīdàn,"ไข่ไก่, ไข่",egg
+Restaurant,豆腐,dòufu,เต้าหู้,tofu
+Restaurant,蔬菜,shūcài,ผัก,vegetables
+Restaurant,水果,shuǐguǒ,ผลไม้,fruit
+Restaurant,苹果,píngguǒ,แอปเปิล,apple
+Restaurant,香蕉,xiāngjiāo,กล้วย,banana
+Restaurant,西瓜,xīguā,แตงโม,watermelon
+Restaurant,芒果,mángguǒ,มะม่วง,mango
+Restaurant,辣,là,เผ็ด,spicy
+Restaurant,甜,tián,หวาน,sweet
+Restaurant,咸,xián,เค็ม,salty
+Restaurant,酸,suān,เปรี้ยว,sour
+Restaurant,苦,kǔ,ขม,bitter
+Restaurant,热水,rèshuǐ,น้ำร้อน,hot water
+Restaurant,冰水,bīngshuǐ,น้ำเย็น,iced water
+Restaurant,冰块,bīngkuài,น้ำแข็ง,ice cubes
+Restaurant,茶,chá,ชา,tea
+Restaurant,咖啡,kāfēi,กาแฟ,coffee
+Restaurant,奶茶,nǎichá,ชานม,milk tea
+Restaurant,牛奶,niúnǎi,นม,milk
+Restaurant,果汁,guǒzhī,น้ำผลไม้,fruit juice
+Restaurant,啤酒,píjiǔ,เบียร์,beer
+Restaurant,白酒,báijiǔ,เหล้าขาวจีน,Chinese spirits
+Restaurant,可乐,kělè,"โค้ก, โคล่า",cola
+Restaurant,筷子,kuàizi,ตะเกียบ,chopsticks
+Restaurant,勺子,sháozi,ช้อน,spoon
+Restaurant,叉子,chāzi,ส้อม,fork
+Restaurant,碗,wǎn,"ชาม, ถ้วย",bowl
+Restaurant,盘子,pánzi,จาน,plate
+Restaurant,杯子,bēizi,แก้ว,"cup, glass"
+Restaurant,餐巾纸,cānjīnzhǐ,"ทิชชู, กระดาษเช็ดปาก",paper napkin
+Restaurant,糖,táng,"น้ำตาล, ลูกอม","sugar, sweets"
+Restaurant,盐,yán,เกลือ,salt
+Restaurant,酱油,jiàngyóu,ซีอิ๊ว,soy sauce
+Restaurant,香菜,xiāngcài,ผักชี,coriander
+Restaurant,味精,wèijīng,ผงชูรส,MSG
+Restaurant,素食,sùshí,"อาหารเจ, มังสวิรัติ",vegetarian food
+Restaurant,饿,è,"หิว, หิวข้าว",hungry
+Restaurant,渴,kě,"หิวน้ำ, กระหายน้ำ",thirsty
+Restaurant,打包,dǎbāo,ห่อกลับบ้าน,to take away
+Restaurant,外卖,wàimài,"เดลิเวอรี, สั่งกลับบ้าน",takeaway delivery
+Restaurant,服务员,fúwùyuán,พนักงานเสิร์ฟ,waiter
+Restaurant,早饭,zǎofàn,อาหารเช้า,breakfast
+Restaurant,午饭,wǔfàn,อาหารกลางวัน,lunch
+Restaurant,晚饭,wǎnfàn,อาหารเย็น,dinner
+Shops,商店,shāngdiàn,ร้านค้า,shop
+Shops,超市,chāoshì,ซูเปอร์มาร์เก็ต,supermarket
+Shops,商场,shāngchǎng,"ห้าง, ห้างสรรพสินค้า",shopping centre
+Shops,便利店,biànlìdiàn,ร้านสะดวกซื้อ,convenience shop
+Shops,市场,shìchǎng,ตลาด,market
+Shops,衣服,yīfu,เสื้อผ้า,clothes
+Shops,裤子,kùzi,กางเกง,trousers
+Shops,裙子,qúnzi,กระโปรง,skirt
+Shops,外套,wàitào,"เสื้อคลุม, แจ็กเก็ต",jacket
+Shops,鞋,xié,รองเท้า,shoes
+Shops,袜子,wàzi,ถุงเท้า,socks
+Shops,帽子,màozi,หมวก,hat
+Shops,包,bāo,กระเป๋า,bag
+Shops,袋子,dàizi,ถุง,carrier bag
+Shops,雨伞,yǔsǎn,ร่ม,umbrella
+Shops,眼镜,yǎnjìng,แว่นตา,glasses
+Shops,手表,shǒubiǎo,นาฬิกาข้อมือ,watch
+Shops,牙刷,yáshuā,แปรงสีฟัน,toothbrush
+Shops,牙膏,yágāo,ยาสีฟัน,toothpaste
+Shops,洗发水,xǐfàshuǐ,แชมพู,shampoo
+Shops,肥皂,féizào,สบู่,soap
+Shops,毛巾,máojīn,"ผ้าเช็ดตัว, ผ้าขนหนู",towel
+Shops,纸巾,zhǐjīn,ทิชชู,tissues
+Shops,卫生巾,wèishēngjīn,ผ้าอนามัย,sanitary pads
+Shops,防晒霜,fángshàishuāng,ครีมกันแดด,sunscreen
+Shops,贵,guì,แพง,expensive
+Shops,便宜,piányi,"ถูก, ราคาถูก",cheap
+Shops,打折,dǎzhé,ลดราคา,discount
+Shops,颜色,yánsè,สี,colour
+Shops,红色,hóngsè,สีแดง,red
+Shops,黑色,hēisè,สีดำ,black
+Shops,白色,báisè,สีขาว,white
+Shops,蓝色,lánsè,"สีน้ำเงิน, สีฟ้า",blue
+Shops,绿色,lǜsè,สีเขียว,green
+Shops,黄色,huángsè,สีเหลือง,yellow
+Shops,新的,xīn de,"ใหม่, ของใหม่",new
+Shops,旧,jiù,เก่า,"old, used"
+Shops,长,cháng,ยาว,long
+Shops,短,duǎn,สั้น,short
+Shops,太大了,tài dà le,ใหญ่ไป,too big
+Shops,太小了,tài xiǎo le,เล็กไป,too small
+Shops,换,huàn,เปลี่ยน,"change, swap"
+Shops,退货,tuìhuò,"คืนของ, คืนสินค้า",return goods
+Shops,开门,kāimén,"เปิด, เปิดร้าน",open
+Shops,关门,guānmén,"ปิด, ปิดร้าน",closed
+Paying,付钱,fùqián,จ่ายเงิน,pay
+Paying,现金,xiànjīn,เงินสด,cash
+Paying,信用卡,xìnyòngkǎ,บัตรเครดิต,credit card
+Paying,二维码,èrwéimǎ,คิวอาร์โค้ด,QR code
+Paying,扫码,sǎomǎ,"สแกน, สแกนโค้ด",scan a code
+Paying,微信,Wēixìn,วีแชต,WeChat
+Paying,支付宝,Zhīfùbǎo,อาลีเพย์,Alipay
+Paying,人民币,rénmínbì,เงินหยวน,Chinese money
+Paying,块,kuài,หยวน,yuan (spoken)
+Paying,零钱,língqián,"เงินทอน, เศษเงิน",small change
+Paying,换钱,huànqián,แลกเงิน,change money
+Paying,银行,yínháng,ธนาคาร,bank
+Paying,取款机,qǔkuǎnjī,ตู้เอทีเอ็ม,cash machine
+Paying,发票,fāpiào,"ใบกำกับภาษี, ใบเสร็จ",official receipt
+Paying,免费,miǎnfèi,ฟรี,free
+Paying,押金,yājīn,เงินมัดจำ,deposit
+Paying,密码,mìmǎ,"รหัสผ่าน, รหัส",password
+Paying,手机,shǒujī,"มือถือ, โทรศัพท์มือถือ",mobile phone
+Paying,充电器,chōngdiànqì,"ที่ชาร์จ, สายชาร์จ",charger
+Paying,充电宝,chōngdiànbǎo,พาวเวอร์แบงก์,power bank
+Paying,没电了,méi diàn le,แบตหมด,out of battery
+Train and metro,火车,huǒchē,รถไฟ,train
+Train and metro,高铁,gāotiě,รถไฟความเร็วสูง,high-speed train
+Train and metro,地铁,dìtiě,รถไฟใต้ดิน,metro
+Train and metro,公交车,gōngjiāochē,รถเมล์,bus
+Train and metro,飞机,fēijī,เครื่องบิน,aeroplane
+Train and metro,船,chuán,เรือ,boat
+Train and metro,自行车,zìxíngchē,จักรยาน,bicycle
+Train and metro,票,piào,ตั๋ว,ticket
+Train and metro,车站,chēzhàn,"สถานี, ป้ายรถ","station, stop"
+Train and metro,站台,zhàntái,ชานชาลา,platform
+Train and metro,座位,zuòwèi,ที่นั่ง,seat
+Train and metro,靠窗,kàochuāng,ริมหน้าต่าง,by the window
+Train and metro,入口,rùkǒu,ทางเข้า,entrance
+Train and metro,出口,chūkǒu,ทางออก,exit
+Train and metro,电梯,diàntī,ลิฟต์,lift
+Train and metro,楼梯,lóutī,บันได,stairs
+Train and metro,行李,xíngli,"กระเป๋าเดินทาง, สัมภาระ",luggage
+Train and metro,护照,hùzhào,"พาสปอร์ต, หนังสือเดินทาง",passport
+Train and metro,签证,qiānzhèng,วีซ่า,visa
+Train and metro,登机牌,dēngjīpái,บัตรขึ้นเครื่อง,boarding pass
+Train and metro,海关,hǎiguān,ศุลกากร,customs
+Train and metro,安检,ānjiǎn,จุดตรวจความปลอดภัย,security check
+Train and metro,出发,chūfā,ออกเดินทาง,depart
+Train and metro,到达,dàodá,"ถึง, มาถึง",arrive
+Train and metro,上车,shàngchē,ขึ้นรถ,get on
+Train and metro,下车,xiàchē,ลงรถ,get off
+Train and metro,换乘,huànchéng,"ต่อรถ, เปลี่ยนสาย",change lines
+Train and metro,下一站,xià yí zhàn,สถานีหน้า,next stop
+Train and metro,迟到,chídào,มาสาย,be late
+Hotel,房间,fángjiān,ห้อง,room
+Hotel,单人间,dānrénjiān,ห้องเดี่ยว,single room
+Hotel,双人间,shuāngrénjiān,ห้องคู่,double room
+Hotel,房卡,fángkǎ,คีย์การ์ด,room card
+Hotel,钥匙,yàoshi,กุญแจ,key
+Hotel,入住,rùzhù,เช็คอิน,check in
+Hotel,退房,tuìfáng,เช็คเอาต์,check out
+Hotel,床,chuáng,เตียง,bed
+Hotel,枕头,zhěntou,หมอน,pillow
+Hotel,被子,bèizi,ผ้าห่ม,quilt
+Hotel,空调,kōngtiáo,แอร์,air conditioning
+Hotel,电视,diànshì,"ทีวี, โทรทัศน์",television
+Hotel,灯,dēng,"ไฟ, หลอดไฟ",light
+Hotel,窗户,chuānghu,หน้าต่าง,window
+Hotel,门,mén,ประตู,door
+Hotel,洗澡,xǐzǎo,อาบน้ำ,have a shower
+Hotel,洗衣服,xǐ yīfu,ซักผ้า,wash clothes
+Hotel,卫生纸,wèishēngzhǐ,"กระดาษชำระ, ทิชชูห้องน้ำ",toilet paper
+Hotel,插座,chāzuò,ปลั๊กไฟ,socket
+Hotel,转换插头,zhuǎnhuàn chātóu,หัวแปลงปลั๊ก,plug adaptor
+Hotel,无线网,wúxiànwǎng,ไวไฟ,wifi
+Hotel,坏了,huài le,"เสีย, พัง",broken
+Hotel,脏,zāng,สกปรก,dirty
+Hotel,干净,gānjìng,สะอาด,clean
+Hotel,太吵了,tài chǎo le,เสียงดังเกินไป,too noisy
+Hotel,楼,lóu,"ชั้น, ตึก","floor, building"
+Hotel,打扫,dǎsǎo,ทำความสะอาด,to clean
+Hotel,叫醒,jiàoxǐng,ปลุก,wake someone
+Help and illness,医院,yīyuàn,โรงพยาบาล,hospital
+Help and illness,医生,yīshēng,หมอ,doctor
+Help and illness,药店,yàodiàn,ร้านขายยา,chemist's
+Help and illness,药,yào,ยา,medicine
+Help and illness,警察,jǐngchá,ตำรวจ,police
+Help and illness,救护车,jiùhùchē,รถพยาบาล,ambulance
+Help and illness,着火了,zháohuǒ le,ไฟไหม้,fire!
+Help and illness,小偷,xiǎotōu,ขโมย,thief
+Help and illness,危险,wēixiǎn,อันตราย,dangerous
+Help and illness,小心,xiǎoxīn,ระวัง,be careful
+Help and illness,生病,shēngbìng,"ป่วย, ไม่สบาย",ill
+Help and illness,发烧,fāshāo,"เป็นไข้, มีไข้",have a fever
+Help and illness,感冒,gǎnmào,เป็นหวัด,have a cold
+Help and illness,咳嗽,késou,ไอ,cough
+Help and illness,头疼,tóuténg,ปวดหัว,headache
+Help and illness,肚子疼,dùzi téng,ปวดท้อง,stomach ache
+Help and illness,牙疼,yá téng,ปวดฟัน,toothache
+Help and illness,嗓子疼,sǎngzi téng,เจ็บคอ,sore throat
+Help and illness,拉肚子,lādùzi,ท้องเสีย,diarrhoea
+Help and illness,恶心,ěxin,คลื่นไส้,feel sick
+Help and illness,头晕,tóuyūn,เวียนหัว,dizzy
+Help and illness,过敏,guòmǐn,"แพ้, ภูมิแพ้",allergic
+Help and illness,受伤,shòushāng,บาดเจ็บ,injured
+Help and illness,流血,liúxuè,เลือดออก,bleeding
+Help and illness,止痛药,zhǐtòngyào,ยาแก้ปวด,painkiller
+Help and illness,退烧药,tuìshāoyào,ยาลดไข้,fever medicine
+Help and illness,创可贴,chuāngkětiē,พลาสเตอร์ยา,plaster
+Help and illness,口罩,kǒuzhào,หน้ากากอนามัย,face mask
+Help and illness,怀孕,huáiyùn,"ท้อง, ตั้งครรภ์",pregnant
+Help and illness,大使馆,dàshǐguǎn,สถานทูต,embassy
+Help and illness,丢了,diū le,หาย,lost
+Help and illness,迷路了,mílù le,หลงทาง,lost (don't know the way)
+Help and illness,翻译,fānyì,"แปล, ล่าม","translate, interpreter"
+Help and illness,头,tóu,หัว,head
+Help and illness,眼睛,yǎnjing,ตา,eye
+Help and illness,耳朵,ěrduo,หู,ear
+Help and illness,鼻子,bízi,จมูก,nose
+Help and illness,嘴,zuǐ,ปาก,mouth
+Help and illness,牙,yá,ฟัน,tooth
+Help and illness,手,shǒu,มือ,hand
+Help and illness,脚,jiǎo,เท้า,foot
+Help and illness,腿,tuǐ,ขา,leg
+Help and illness,背,bèi,หลัง,back
+Help and illness,心脏,xīnzàng,หัวใจ,heart
+With family,父母,fùmǔ,พ่อแม่,parents
+With family,儿子,érzi,ลูกชาย,son
+With family,女儿,nǚ'ér,ลูกสาว,daughter
+With family,男朋友,nánpéngyou,"แฟน, แฟนหนุ่ม",boyfriend
+With family,女朋友,nǚpéngyou,"แฟน, แฟนสาว",girlfriend
+With family,结婚,jiéhūn,แต่งงาน,get married
+With family,生日快乐,shēngrì kuàilè,สุขสันต์วันเกิด,happy birthday
+With family,新年快乐,xīnnián kuàilè,สวัสดีปีใหม่,happy new year
+With family,恭喜,gōngxǐ,ยินดีด้วย,congratulations
+With family,红包,hóngbāo,อั่งเปา,red envelope with money
+With family,身体健康,shēntǐ jiànkāng,ขอให้สุขภาพแข็งแรง,good health to you
+With family,辛苦了,xīnkǔ le,"เหนื่อยหน่อยนะ, ขอบคุณที่เหนื่อย",thanks for your hard work
+With family,泰国,Tàiguó,"เมืองไทย, ประเทศไทย",Thailand
+With family,泰国人,Tàiguó rén,คนไทย,Thai person
+With family,中国,Zhōngguó,"ประเทศจีน, จีน",China
+With family,中文,Zhōngwén,ภาษาจีน,Chinese language
+With family,英文,Yīngwén,ภาษาอังกฤษ,English language
+With family,泰文,Tàiwén,ภาษาไทย,Thai language
+With family,会,huì,"เป็น, ทำเป็น",know how to
+With family,学,xué,เรียน,learn
+With family,做饭,zuòfàn,ทำอาหาร,cook
+With family,看电视,kàn diànshì,ดูทีวี,watch television
+With family,聊天,liáotiān,"คุย, คุยกัน",chat
+With family,拍照,pāizhào,ถ่ายรูป,take a photo
+With family,照片,zhàopiàn,รูปถ่าย,photo
+With family,想你,xiǎng nǐ,คิดถึง,miss you
+With family,开心,kāixīn,"มีความสุข, ดีใจ",happy
+With family,生气,shēngqì,โกรธ,angry
+With family,难过,nánguò,เสียใจ,sad
+With family,害怕,hàipà,กลัว,afraid
+With family,无聊,wúliáo,เบื่อ,bored
+With family,睡觉,shuìjiào,"นอน, นอนหลับ",sleep
+With family,起床,qǐchuáng,ตื่นนอน,get up
+With family,年轻,niánqīng,"หนุ่มสาว, อายุน้อย",young
+With family,帅,shuài,หล่อ,handsome
+With family,狗,gǒu,"หมา, สุนัข",dog
+With family,猫,māo,แมว,cat
+Time and numbers,一,yī,หนึ่ง,one
+Time and numbers,二,èr,สอง,two
+Time and numbers,两个,liǎng ge,"สองอัน, สองคน",two (of something)
+Time and numbers,三,sān,สาม,three
+Time and numbers,四,sì,สี่,four
+Time and numbers,五,wǔ,ห้า,five
+Time and numbers,六,liù,หก,six
+Time and numbers,七,qī,เจ็ด,seven
+Time and numbers,八,bā,แปด,eight
+Time and numbers,九,jiǔ,เก้า,nine
+Time and numbers,十,shí,สิบ,ten
+Time and numbers,百,bǎi,ร้อย,hundred
+Time and numbers,千,qiān,พัน,thousand
+Time and numbers,万,wàn,หมื่น,ten thousand
+Time and numbers,半,bàn,ครึ่ง,half
+Time and numbers,今天,jīntiān,วันนี้,today
+Time and numbers,明天,míngtiān,พรุ่งนี้,tomorrow
+Time and numbers,昨天,zuótiān,เมื่อวาน,yesterday
+Time and numbers,后天,hòutiān,มะรืนนี้,the day after tomorrow
+Time and numbers,现在,xiànzài,"ตอนนี้, เดี๋ยวนี้",now
+Time and numbers,以后,yǐhòu,"ทีหลัง, หลังจากนี้","later, after"
+Time and numbers,以前,yǐqián,เมื่อก่อน,before
+Time and numbers,早上,zǎoshang,ตอนเช้า,morning
+Time and numbers,中午,zhōngwǔ,ตอนเที่ยง,midday
+Time and numbers,下午,xiàwǔ,ตอนบ่าย,afternoon
+Time and numbers,晚上,wǎnshang,"ตอนเย็น, กลางคืน","evening, night"
+Time and numbers,几点,jǐdiǎn,กี่โมง,what time
+Time and numbers,小时,xiǎoshí,ชั่วโมง,hour
+Time and numbers,分钟,fēnzhōng,นาที,minute
+Time and numbers,星期,xīngqī,"สัปดาห์, อาทิตย์",week
+Time and numbers,周末,zhōumò,วันหยุดสุดสัปดาห์,weekend
+Time and numbers,月,yuè,เดือน,month
+Time and numbers,年,nián,ปี,year
+Time and numbers,星期一,xīngqīyī,วันจันทร์,Monday
+Time and numbers,星期二,xīngqī'èr,วันอังคาร,Tuesday
+Time and numbers,星期三,xīngqīsān,วันพุธ,Wednesday
+Time and numbers,星期四,xīngqīsì,วันพฤหัส,Thursday
+Time and numbers,星期五,xīngqīwǔ,วันศุกร์,Friday
+Time and numbers,星期六,xīngqīliù,วันเสาร์,Saturday
+Time and numbers,星期天,xīngqītiān,วันอาทิตย์,Sunday
+Useful words,和,hé,"และ, กับ",and
+Useful words,但是,dànshì,แต่,but
+Useful words,因为,yīnwèi,เพราะ,because
+Useful words,如果,rúguǒ,ถ้า,if
+Useful words,为什么,wèishénme,ทำไม,why
+Useful words,也,yě,"ก็, ด้วย",also
+Useful words,再,zài,อีก,again
+Useful words,都,dōu,ทั้งหมด,all
+Useful words,很多,hěn duō,"เยอะ, มาก",a lot
+Useful words,一点,yìdiǎn,นิดหน่อย,a little
+Useful words,不要,bú yào,ไม่เอา,don't want
+Useful words,不行,bùxíng,ไม่ได้,"not possible, no good"
+Useful words,不知道,bù zhīdào,ไม่รู้,don't know
+Useful words,没问题,méi wèntí,ไม่มีปัญหา,no problem
+Useful words,当然,dāngrán,แน่นอน,of course
+Useful words,真的吗,zhēn de ma,จริงเหรอ,really?
+Useful words,需要,xūyào,"ต้องการ, จำเป็น",need
+Useful words,可能,kěnéng,อาจจะ,maybe
+Useful words,听,tīng,ฟัง,listen
+Useful words,写,xiě,เขียน,write
+Useful words,读,dú,อ่าน,read
+Useful words,问,wèn,ถาม,ask
+Useful words,等,děng,รอ,wait
+Useful words,走,zǒu,"เดิน, ไป","walk, go"
+Useful words,跑,pǎo,วิ่ง,run
+Useful words,坐,zuò,นั่ง,sit
+Useful words,站,zhàn,ยืน,stand
+Useful words,找,zhǎo,หา,look for
+Useful words,用,yòng,ใช้,use
+Useful words,做,zuò,ทำ,"do, make"
+Useful words,打电话,dǎ diànhuà,"โทรศัพท์, โทร",make a phone call
+Useful words,工作,gōngzuò,"งาน, ทำงาน",work
+Useful words,玩,wán,"เล่น, เที่ยว","play, have fun"
+Useful words,旅游,lǚyóu,ท่องเที่ยว,travel
+Useful words,东西,dōngxi,"ของ, สิ่งของ",thing
+Useful words,地方,dìfang,"ที่, สถานที่",place
+Useful words,天气,tiānqì,อากาศ,weather
+Useful words,热,rè,ร้อน,hot
+Useful words,冷,lěng,"หนาว, เย็น",cold
+Useful words,下雨,xiàyǔ,ฝนตก,raining
+Useful words,下雪,xiàxuě,หิมะตก,snowing
+Useful words,太阳,tàiyang,"พระอาทิตย์, แดด",sun
+Useful words,多,duō,เยอะ,many
+Useful words,少,shǎo,น้อย,few
+Useful words,高,gāo,สูง,"tall, high"
+Useful words,矮,ǎi,เตี้ย,short (person)
+Useful words,胖,pàng,อ้วน,fat
+Useful words,瘦,shòu,ผอม,thin
+Useful words,难,nán,ยาก,difficult
+Useful words,容易,róngyì,ง่าย,easy
+Useful words,好看,hǎokàn,"ดูดี, สวย",good-looking
+Useful words,坏,huài,"ไม่ดี, เสีย","bad, broken"
+Useful words,重,zhòng,หนัก,heavy
+Useful words,轻,qīng,เบา,light
+Useful words,快,kuài,เร็ว,fast
+Useful words,慢,màn,ช้า,slow
+Useful words,忙,máng,ยุ่ง,busy
+Useful words,有意思,yǒuyìsi,"น่าสนใจ, สนุก",interesting
+Useful words,重要,zhòngyào,สำคัญ,important
+Useful words,一样,yíyàng,เหมือนกัน,the same

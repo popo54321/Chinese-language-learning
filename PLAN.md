@@ -1,6 +1,6 @@
 # Chinese speaking vocabulary app: plan
 
-27 December 2026. The questions are answered. The look is waiting for Po's yes.
+27 December 2026. Po approved the look, and the dictionary, level 1 and level 2 are built in `docs/`.
 
 ## What Po decided
 
@@ -12,15 +12,16 @@
 4. **New words a day:** 5, so 1,000 words take about 200 days.
 5. **A Mandarin speaker can listen:** yes.
 6. **Dictionary:** the app opens straight into a dictionary for use while travelling, which can also be browsed by situation.
+7. **Tones:** not taught or drilled. As a native Thai speaker, Po has no problem with them. Pinyin keeps its tone marks.
 
 ## The travel dictionary
 
-The app opens on the search box. You type Thai, English or pinyin (without tone marks if you like), and each result has a play button. Below the search are eight situations: taxi, restaurant, shops, paying, train and metro, hotel, help and illness, and with family. Each has phrases you say and phrases you may hear.
+The app opens on the search box. You type Thai, English or pinyin (without tone marks if you like), and each result has a play button. Below the search are eight situations: taxi, restaurant, shops, paying, train and metro, hotel, help and illness, and with family. Each has phrases you say, phrases you may hear, and single words. Two more buttons hold time and numbers, and useful words.
 
 - **Show it to someone** fills the screen with large Chinese characters, for a taxi driver or a noisy room.
 - **Add to my practice words** puts a phrase you looked up into your daily practice.
 - **It works without internet.** Open it once on a connection and add it to the home screen before you fly. I haven't tested loading it from inside China, where [GitHub's free hosting is reported to be slow and patchy](https://appinchina.co/does-github-pages-work-in-china).
-- **Size.** English search can cover the whole of [CC-CEDICT](https://cc-cedict.org/wiki/), a free Chinese and English dictionary. Thai search starts with the lesson words and travel phrases, and grows from there. I haven't yet found a Thai and Chinese word list whose terms clearly allow this use.
+- **Size.** 537 words and phrases were written for this app, with Thai and English. Behind them is the whole of [CC-CEDICT](https://cc-cedict.org/wiki/), a free Chinese and English dictionary with about 116,000 words. Thai search reaches about 16,700 Thai words through two free word lists joined by computer. Some of those matches are wrong, so the app marks them "not checked".
 
 ## The levels
 
@@ -75,22 +76,11 @@ Each word has two ticks: **I can say it** and **I used it with a real person**. 
 
 **Phrases in place of grammar.** Each level has about 10 patterns you fill in, such as 我要… (wǒ yào…, "I want…"). 厕所哪里 (cèsuǒ nǎlǐ, "toilet where") is not correct Chinese, but people will understand it. The app shows the correct form beside it, without marking you wrong.
 
-**Tones for a Thai speaker.** Thai already uses tones to change meaning, so the app compares each Chinese tone with its nearest Thai one.
-
-| Chinese tone | Nearest Thai tone | Watch out for |
-| --- | --- | --- |
-| 1, high and level | สามัญ (mid) | Thai speakers often say it too low |
-| 2, rising | จัตวา (rising) | Rise straight away, without the small dip |
-| 3, low | No exact match | Keep it low, and practise it by ear |
-| 4, falling | โท (falling) | Make it short and sharp |
-
-The first, second and fourth matches come from [a study of 30 Thai learners](https://so04.tci-thaijo.org/index.php/LEARN/article/download/286421/190984/1262806). The warnings come from [a comparison of Thai and Chinese tones](https://so05.tci-thaijo.org/index.php/SocialJournal2rmutto/article/download/273858/186611/1206163), except the advice on tone 3, which is mine.
-
 ## How it will be built
 
 - **One web app** for phone and computer, added to the home screen like an ordinary app. It is free, works offline and updates itself.
 - **Your ticks stay on your device.** There is no account. You can save a copy to a file and load it on another device.
-- **The sound comes as recorded files inside the app.** A phone's built-in voice is less certain: on Android, the browser can [switch to an English voice](https://readium.org/speech/docs/WebSpeech.html) when the Chinese one isn't installed. [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) is a computer voice for Mandarin whose terms allow this. I haven't listened to it yet, and a Mandarin speaker should approve it. Dictionary words without a recording use the phone's own voice.
+- **The sound comes as recorded files inside the app.** A phone's built-in voice is less certain: on Android, the browser can [switch to an English voice](https://readium.org/speech/docs/WebSpeech.html) when the Chinese one isn't installed. [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) is a computer voice for Mandarin whose terms allow this. Speech recognition checked the syllables, not the tones, so a Mandarin speaker should still approve it. Dictionary words without a recording use the phone's own voice.
 - **Where words come from.** I choose them by situation, then check them against the subtitle count, the official exam list and the free dictionary [CC-CEDICT](https://cc-cedict.org/wiki/). The dictionary and the subtitle count ask for credit, and for anything adapted from them to be shared on the same terms. The Thai meanings are written for this app.
 
 ## What will not be built
@@ -107,8 +97,8 @@ You could tick 1,000 words on a screen and still not be understood, or not catch
 ## Order of work
 
 1. **Questions answered.** Done.
-2. **A clickable picture of the app**, for phone and computer, showing the dictionary, a new user, someone 15 days in, and someone back after a week away. Made, and waiting for your yes.
-3. **The dictionary with its eight situations, and level 1**, live, with sound and working offline. You use it for a few days and say go.
+2. **A clickable picture of the app**, for phone and computer, showing the dictionary, a new user, someone 15 days in, and someone back after a week away. Approved.
+3. **The dictionary with its eight situations, and level 1**, live, with sound and working offline. Built, with level 2 as well. You use it for a few days and say go.
 4. **Levels 2 to 5**, then the rest in groups of five.
 5. **Extras**, only if you ask for them.
 

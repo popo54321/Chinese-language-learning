@@ -4,9 +4,19 @@ Everything that has happened in this project: what was asked, decided, added, ch
 **Every pull request or push updates this file.** Never guess a reason: write "reason not recorded".
 
 ## Where it stands now
-27 December 2026: the plan's questions are answered. Drafts of levels 1 and 2 and 48 travel phrases exist, with a clickable picture of the app. The picture is now also an ordinary web page with recorded sound, in `sample/`. It is waiting for Po's yes. The real app has not been built.
+27 December 2026: Po approved the look and the app is built in `docs/`: the offline dictionary, ten groups by situation, levels 1 and 2, daily practice and recorded sound. It is not live yet. GitHub Pages has to be switched on once in the repository settings. No Mandarin speaker has checked the words or the voice.
 
 ## Latest changes
+
+### 2026-12-27: The real app (pushed without a pull request, as there is no main branch yet)
+- **Asked for:** "Yes build". Then: "I don't have probelm with chinese tone since I'm Thai native."
+- **Added:** `docs/`, the app itself. The dictionary has 115,686 Chinese words with English, and 16,722 Thai search words. 390 everyday words were written in `data/travel-words.csv` and an example phrase for each of the 100 lesson words in `data/examples.csv`. 631 recordings. Daily practice with repeats, both ticks, words added from the dictionary, a copy to save or load, use without internet, and updates that arrive by themselves. Scripts to rebuild every made file, and two sets of tests.
+- **Changed:** two groups were added beside the eight situations: time and numbers, and useful words. Level 2 is in as well, because its words were ready. The letters ǐ ǒ ǖ ǘ ǚ ǜ were drawn into the font, which lacked them. On the first day reading characters is off and offered with one tap.
+- **Removed, and why:** the tone drawings, the tone descriptions and the tone table in the plan, because Po is a native Thai speaker and has no problem with tones.
+- **Kept as it was:** the approved look, the words of levels 1 and 2, the 48 travel phrases, and the sample in `sample/`.
+- **Decisions:** see the table below.
+- **Checked:** 46 tests of saving, practice and search. Seven run-throughs in a browser at 412, 360, 700 and 1280 pixels wide: a phone tour, a whole day and the next, no internet, a download cut off, an update and a half-finished update, a copy moved to another device, and the computer layout. Speech recognition heard the right syllables in the recordings. · **Not checked:** the live page; a real phone; iPhone; loading from inside China; the Chinese and the tones of the recordings by a Mandarin speaker; the Thai by Po.
+- **Next:** switch on GitHub Pages, check the live page, and Po uses it for a few days. Then levels 3 to 5.
 
 ### 2026-12-27: The sample as an ordinary web page (pushed without a pull request, as there is no main branch yet)
 - **Asked for:** "Hard to look make it html plz"
@@ -45,8 +55,11 @@ Everything that has happened in this project: what was asked, decided, added, ch
 | 2026-12-27 | Reading characters is optional, after speaking | Po | "speaking first" | Project chat | Yes |
 | 2026-12-27 | 5 new words a day | Po | Reason not recorded | Project chat | Yes |
 | 2026-12-27 | The app opens as a dictionary, also sorted by situation | Po | To use it immediately while travelling | Project chat | Yes |
+| 2026-12-27 | The look is approved and the app is to be built | Po | Reason not recorded | Project chat | Yes |
+| 2026-12-27 | Tones are not taught or drilled | Po | "I'm Thai native" | Project chat | Yes |
 
 ## Removed or reverted
 | What | When | Why | Source |
 |---|---|---|---|
 | Work level | 2026-12-27 | No business words for now | Project chat |
+| Tone drawings, tone descriptions and the tone table in the plan | 2026-12-27 | Po has no problem with tones | Project chat |
