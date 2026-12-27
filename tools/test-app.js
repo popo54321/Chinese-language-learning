@@ -108,7 +108,7 @@ const parts = {
       }
       for (const tab of ['Practise', 'Levels', 'Settings']) { await tap(page, tab); await page.waitForTimeout(100); await layout(page, tab); }
       await tap(page, 'Levels');
-      for (const n of [1, 2, 3, 20]) { await page.locator('.shop').nth(n - 1).click(); await layout(page, 'level ' + n); await tap(page, 'All levels'); }
+      for (const n of Array.from({ length: 20 }, (_, i) => i + 1)) { await page.locator('.shop').nth(n - 1).click(); await layout(page, 'level ' + n); await tap(page, 'All levels'); }
       // scroll position survives opening a word
       await page.locator('.shop').first().click();
       await page.evaluate(() => scrollTo(0, 1500));
@@ -163,14 +163,14 @@ const parts = {
     assert.equal(await page.locator('.job .n').nth(1).textContent(), '10');
     // a word from the big dictionary
     await tap(page, 'Dictionary');
-    await page.fill('#find', 'elephant');
-    await page.locator('.row .open', { hasText: 'dàxiàng' }).click();
+    await page.fill('#find', 'tiger');
+    await page.locator('.row .open', { hasText: 'lǎohǔ' }).first().click();
     await page.locator('#over').getByText('Add to my practice words').click();
     await tap(page, 'Play slowly'); // no recording: must say so or use the device's voice, not fail
     await tap(page, 'Back');
     await tap(page, 'Practise');
     await page.locator('.job').first().click();
-    await has(page, 'dàxiàng');
+    await has(page, 'lǎohǔ');
     // a word link opened by itself
     const link = await context.newPage();
     watch(link, s, faults);
@@ -189,8 +189,8 @@ const parts = {
     watch(again, s, faults);
     await again.goto(s.url);
     await has(again, 'Where are you?');
-    await again.fill('#find', 'ช้าง');
-    await has(again, 'dàxiàng');
+    await again.fill('#find', 'เสือ');
+    await has(again, 'lǎohǔ');
     await again.fill('#find', 'toilet');
     await has(again, 'cèsuǒ');
     await again.locator('.row .round').first().click();
@@ -273,7 +273,7 @@ const parts = {
     await page.locator('.btn', { hasText: 'Start today' }).click();
     await page.locator('#over').getByText('I can say it').click();
     // half of an update arrives: the new list of files, but one old file
-    s.edit('data/words.json', (t) => t.replace('"en":"toilet"', '"en":"loo"'));
+    s.edit('data/words.json', (t) => t.replace('"en":"toilet, restroom"', '"en":"loo"'));
     s.rebuild();
     const fresh = fs.readFileSync(path.join(s.dir, 'data/words.json'));
     fs.copyFileSync(path.join(ROOT, 'docs/data/words.json'), path.join(s.dir, 'data/words.json'));

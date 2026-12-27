@@ -1,6 +1,6 @@
 # Chinese speaking vocabulary app: plan
 
-27 December 2026. Po approved the look, and the dictionary, level 1 and level 2 are built in `docs/`.
+27 December 2026. The dictionary and all 20 levels are built in `docs/` and live.
 
 ## What Po decided
 
@@ -63,7 +63,7 @@ A day takes about 5 minutes, by my estimate:
 3. **Tick your list.** You decide what you know. The app never ticks a word for you.
 4. **Read characters, if you want to.** This is an extra part you can switch off. You see the character and say it.
 
-There is no listening practice. Po took it out on 27 December 2026 because the computer voice is not good enough. The Play buttons stay for now, and nothing plays by itself.
+There is no listening practice. Po took it out on 27 December 2026 because the computer voice is not good enough. The Play buttons stay, because Po likes them, and nothing plays by itself.
 
 Each word has two ticks: **I can say it** and **I used it with a real person**. Words you find hard come back the next day, and easy ones come back after longer and longer gaps.
 
@@ -73,7 +73,7 @@ Each word has two ticks: **I can say it** and **I used it with a real person**. 
 - A Play button, at normal and slow speed
 - The meaning in Thai and in English
 - The Chinese characters, small
-- One short phrase built only from words in this level or earlier ones
+- One short phrase, built almost only from words in this level or earlier ones
 
 **Phrases in place of grammar.** Each level has about 10 patterns you fill in, such as 我要… (wǒ yào…, "I want…"). 厕所哪里 (cèsuǒ nǎlǐ, "toilet where") is not correct Chinese, but people will understand it. The app shows the correct form beside it, without marking you wrong.
 
@@ -81,7 +81,7 @@ Each word has two ticks: **I can say it** and **I used it with a real person**. 
 
 - **One web app** for phone and computer, added to the home screen like an ordinary app. It is free, works offline and updates itself.
 - **Your ticks stay on your device.** There is no account. You can save a copy to a file and load it on another device.
-- **The sound comes as recorded files inside the app.** A phone's built-in voice is less certain: on Android, the browser can [switch to an English voice](https://readium.org/speech/docs/WebSpeech.html) when the Chinese one isn't installed. [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) is a computer voice for Mandarin whose terms allow this. Speech recognition checked the syllables, not the tones, so a Mandarin speaker should still approve it. Dictionary words without a recording use the phone's own voice.
+- **The sound comes as recorded files inside the app.** A phone's built-in voice is less certain: on Android, the browser can [switch to an English voice](https://readium.org/speech/docs/WebSpeech.html) when the Chinese one isn't installed. [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) is a computer voice for Mandarin whose terms allow this. Speech recognition checked the syllables. The tones come from the written pinyin, but nobody has listened to them, so a Mandarin speaker should still approve it. Dictionary words without a recording use the phone's own voice.
 - **Where words come from.** I choose them by situation, then check them against the subtitle count, the official exam list and the free dictionary [CC-CEDICT](https://cc-cedict.org/wiki/). The dictionary and the subtitle count ask for credit, and for anything adapted from them to be shared on the same terms. The Thai meanings are written for this app.
 
 ## What will not be built
@@ -99,11 +99,13 @@ You could tick 1,000 words on a screen and still not be understood, or not catch
 
 1. **Questions answered.** Done.
 2. **A clickable picture of the app**, for phone and computer, showing the dictionary, a new user, someone 15 days in, and someone back after a week away. Approved.
-3. **The dictionary with its eight situations, and level 1**, live, with sound and working offline. Built, with level 2 as well, and live. You use it for a few days and say go.
-4. **Levels 2 to 5**, then the rest in groups of five.
+3. **The dictionary with its eight situations, and level 1**, live, with sound and working offline. Done.
+4. **Levels 2 to 20.** Done, all together, because Po asked for the whole app to be finished.
 5. **Extras**, only if you ask for them.
 
 ## Level 1 in full
+
+The other 19 levels are in `data/level-02.csv` to `data/level-20.csv`.
 
 This is a draft of the first 50 words, so you can judge the choice. Of these, 39 are among the 500 most common words in the subtitle count. The other 11 are there because you will need them early. No Mandarin speaker has checked the list yet.
 
@@ -153,7 +155,7 @@ This is a draft of the first 50 words, so you can judge the choice. Of these, 39
 | 42 | děng yíxià | รอแป๊บนึง | wait a moment | 等一下 |
 | 43 | shuǐ | น้ำ | water | 水 |
 | 44 | fàn | ข้าว | rice, a meal | 饭 |
-| 45 | cèsuǒ | ห้องน้ำ | toilet | 厕所 |
+| 45 | cèsuǒ | ห้องน้ำ | toilet, restroom | 厕所 |
 | 46 | qián | เงิน | money | 钱 |
 | 47 | hěn | มาก | very | 很 |
 | 48 | dà | ใหญ่ | big | 大 |

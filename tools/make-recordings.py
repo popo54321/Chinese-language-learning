@@ -17,22 +17,46 @@ import pathlib
 import re
 import subprocess
 import sys
+import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 VOICES = [("zf_017", 0.9), ("zf_017", 1.0), ("zf_017", 0.8), ("zf_006", 0.85), ("zf_006", 1.0), ("zf_002", 0.85), ("zf_019", 0.85)]
 # Words the voice software reads with the wrong tone, written out by hand.
 SAY = {"长": "ㄔㄤ2.", "脏": "ㄗㄤ1.", "肚子疼": "ㄉㄨ4ㄗㄭ5/ㄊㄥ2.", "拉肚子": "ㄌㄚ1/ㄉㄨ4ㄗㄭ5.", "照片": "ㄓㄠ4ㄆ言4.",
-       "流血": "ㄌ又2ㄒ月4.", "她是我老婆": "ㄊㄚ1/ㄕ十4/我2ㄌㄠ3ㄆㄛ2.", "老婆": "ㄌㄠ3ㄆㄛ2."}
+       "流血": "ㄌ又2ㄒ月4.", "手流血了": "ㄕㄡ3/ㄌ又2ㄒ月4/ㄌㄜ5.",
+       "她头发很长": "ㄊㄚ1/ㄊㄡ2ㄈㄚ5/ㄏㄣ3ㄔㄤ2.", "裤子太长了": "ㄎㄨ4ㄗㄭ5/ㄊㄞ4/ㄔㄤ2/ㄌㄜ5.", "落在车上": "ㄌㄚ4/ㄗㄞ4/ㄔㄜ1ㄕㄤ4.",
+       "包落在车上了": "ㄅㄠ1/ㄌㄚ4/ㄗㄞ4/ㄔㄜ1ㄕㄤ4/ㄌㄜ5.", "我没收到验证码": "我3/ㄇㄟ2/ㄕㄡ1ㄉㄠ4/言4ㄓㄥ4ㄇㄚ3.",
+       "她是我老婆": "ㄊㄚ1/ㄕ十4/我2ㄌㄠ3ㄆㄛ2.", "老婆": "ㄌㄠ3ㄆㄛ2."}
+
+
+MARKS = {"\u0304": "1", "\u0301": "2", "\u030c": "3", "\u0300": "4"}
+
+
+def tones(pinyin):
+    """The tone of each syllable: "nǐ hǎo ma" gives 3, 3, 5."""
+    plain = unicodedata.normalize("NFD", pinyin.lower())
+    groups = re.findall("(?:[aeiou][\u0300\u0301\u0304\u0308\u030c]*)+", plain)
+    return [next((MARKS[c] for c in g if c in MARKS), "5") for g in groups]
+
+
+def corrected(sounds, pinyin):
+    """The reader guesses tones from the characters. Ours are written down, so ours win.
+    A third tone the reader has raised before another third tone is left alone."""
+    ours, theirs = tones(pinyin), re.findall("[1-5]", sounds)
+    if len(ours) != len(theirs):
+        raise ValueError(f"{sounds} does not fit {pinyin}")
+    right = iter(t if (o, t) == ("3", "2") else o for o, t in zip(ours, theirs))
+    return re.sub("[1-5]", lambda _: next(right), sounds)
 
 
 def wanted():
-    out = []
+    out = {}
     for path in sorted((ROOT / "data").glob("*.csv")):
         with open(path, encoding="utf-8") as f:
             for row in csv.DictReader(f):
-                out.append(row["chinese"].split(" / ")[0])
-    return list(dict.fromkeys(out))
+                out.setdefault(row["chinese"].split(" / ")[0], row["pinyin"].split(" / ")[0])
+    return out
 
 
 def pack(folder):
@@ -79,7 +103,7 @@ def main():
         model = work / "sherpa-onnx-paraformer-zh-2024-03-09"
         ear = sherpa_onnx.OfflineRecognizer.from_paraformer(paraformer=str(model / "model.int8.onnx"), tokens=str(model / "tokens.txt"))
         for text in todo:
-            sounds = SAY.get(text) or reader(text + "。")[0]
+            sounds = SAY.get(text) or corrected(reader(text + "。")[0], wanted()[text])
             target = lazy_pinyin(re.sub("[，。]", "", text))
             for name, speed in VOICES:
                 audio, rate = voice.create(sounds, voice=name, speed=speed, is_phonemes=True)

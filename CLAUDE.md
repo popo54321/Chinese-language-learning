@@ -4,9 +4,9 @@ A free web app that teaches spoken Chinese words to someone who knows Thai and E
 
 - `PLAN.md` is the plan. Nothing in it is approved until `PROJECT-REPORT.md` says so.
 - `data/level-01.csv` holds the draft words for level 1. The table in `PLAN.md` is copied from it, so change both.
-- `data/level-02.csv`, `data/travel-phrases.csv`, `data/travel-words.csv` and `data/examples.csv` are drafts too. No Mandarin speaker has checked any of them.
+- `data/level-02.csv` to `data/level-20.csv`, `data/travel-phrases.csv`, `data/travel-words.csv` and `data/examples.csv` are drafts too. No Mandarin speaker has checked any of them.
 - `docs/` is the app. Its word, sound and font files are made by the scripts in `tools/`, so change `data/` and rebuild, never the made files.
-- After changing `data/`: `python3 tools/build-words.py`, then `tools/make-recordings.py` for anything new. After changing anything in `docs/`: `python3 tools/build-offline.py`, or phones will not get the update.
+- After changing `data/`: `python3 tools/build-words.py`, then `tools/make-recordings.py` for anything new. It takes its tones from the pinyin column, so correct pinyin matters there too. After changing anything in `docs/`: `python3 tools/build-offline.py`, or phones will not get the update.
 - Before pushing: `node --test tools/test-logic.js` and `node tools/test-app.js`.
 - Ticks are saved under the Chinese text of the word. Changing that text in a lesson loses its ticks, unless `docs/store.js` moves them.
 - This repository is public. Keep personal details out of it.

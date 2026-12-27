@@ -4,9 +4,19 @@ Everything that has happened in this project: what was asked, decided, added, ch
 **Every pull request or push updates this file.** Never guess a reason: write "reason not recorded".
 
 ## Where it stands now
-27 December 2026: Po approved the look and the app is built in `docs/`: the offline dictionary, ten groups by situation, levels 1 and 2, daily practice and recorded sound. It is live at https://popo54321.github.io/Chinese-language-learning/, and every push to the branch updates it. No Mandarin speaker has checked the words or the voice.
+27 December 2026: the app is finished and live at https://popo54321.github.io/Chinese-language-learning/. It has the offline dictionary, ten groups by situation, all 20 levels (1,000 words, each with an example phrase), daily practice and recorded sound. Every push to the branch updates it. No Mandarin speaker has checked the words or the voice.
 
 ## Latest changes
+
+### 2026-12-27: Levels 3 to 20 (pushed without a pull request, as there is no main branch yet)
+- **Asked for:** "Oh no, I like it. Complete all the whole level. Just finish the app." The first part is about the Play buttons.
+- **Added:** 900 words with Thai, English, pinyin and an example phrase each, in `data/level-03.csv` to `data/level-20.csv` and `data/examples.csv`. 1,457 recordings, so every lesson word and example has a Play button that works. Tests that there are twenty levels of fifty with no word twice, that the pinyin has one syllable for each character, and that all twenty level pages lay out properly on a phone.
+- **Changed:** English search now also uses the big dictionary's other meanings for the app's own words, so "subway", "pants" and "elevator" find the lesson word first. The recording script takes its tones from the written pinyin. Before, the voice software guessed them, and 79 of the new recordings would not have matched the pinyin. The first visit now downloads about 26 MB, of which 17 MB is sound.
+- **Removed, and why:** nothing.
+- **Kept as it was:** levels 1 and 2 and their recordings, the Play buttons, and ticks already made. The note for a level without words stays in the code but no longer shows.
+- **Decisions:** all levels at once and not in groups of five, because Po asked for the whole app to be finished.
+- **Checked:** pinyin against a second pronunciation list, with every difference looked at. Speech recognition heard the right syllables in the recordings, except 对啊 inside one phrase, which it hears as 对呀, and 画画, which it recognises only inside a sentence. 87 tests of the words, saving, practice and search, and ten browser run-throughs on phone and computer sizes. · **Not checked:** the words, phrases and recorded tones by a Mandarin speaker, the Thai by Po, a real phone, loading from inside China.
+- **Next:** nothing is planned. Corrections as Po finds them.
 
 ### 2026-12-27: Listening taken out of practice (pushed without a pull request, as there is no main branch yet)
 - **Asked for:** "scrap out the listening part, because I don't think that's gonna help that much with how not that good your Chinese voice is."
@@ -89,6 +99,8 @@ Everything that has happened in this project: what was asked, decided, added, ch
 | 2026-12-27 | The look is approved and the app is to be built | Po | Reason not recorded | Project chat | Yes |
 | 2026-12-27 | Tones are not taught or drilled | Po | "I'm Thai native" | Project chat | Yes |
 | 2026-12-27 | The sound in Thai letters is always shown, everywhere, with no switch | Po | "this is for teaching Thai people who can speak Thai and English to learn Chinese" | Project chat | Yes |
+| 2026-12-27 | The Play buttons stay | Po | "I like it" | Project chat | Yes |
+| 2026-12-27 | Levels 3 to 20 all at once | Po | "Just finish the app" | Project chat | Yes |
 | 2026-12-27 | No listening practice | Po | The computer voice is not good enough | Project chat | Yes |
 
 ## Removed or reverted

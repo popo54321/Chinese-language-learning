@@ -29,7 +29,7 @@
     /* cards: the app's own words and phrases, best checked, always shown first. */
     constructor(cards) {
       this.cards = cards.map((c, i) => ({ c, i, th: terms(c.th || ''), en: terms(c.en), py: plain(c.py) }));
-      this.own = new Set(cards.map((c) => c.zh));
+      this.own = new Map(this.cards.map((x) => [x.c.zh, x]));
       this.rows = [];
       this.thai = new Map();
       this.thaiKeys = [];
@@ -122,7 +122,11 @@
         if (r.key === py) push(r, 88 + common);
         else if (r.low.includes(q)) {
           const s = textScore(terms(r.low.replace(/ \/ /g, ';')), q);
-          if (s) push(r, s - 20 + common);
+          if (!s) continue;
+          push(r, s - 20 + common);
+          // our words also answer to the dictionary's other English: "subway" for metro
+          const mine = own.get(r.zh);
+          if (mine && mine.py === r.key) out.push({ card: mine.c, score: s - 7 + common, order: mine.i });
         } else if (py.length > 2 && r.key.startsWith(py)) push(r, 38 + common);
       }
       return out;

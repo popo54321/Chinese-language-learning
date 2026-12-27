@@ -188,13 +188,23 @@ test('every card is complete', () => {
   }
 });
 
+test('twenty levels of fifty words, none twice', () => {
+  const by = {}, seen = new Set();
+  for (const c of words.cards) { if (!c.level) continue; by[c.level] = (by[c.level] || 0) + 1; assert.ok(!seen.has(c.zh), c.zh); seen.add(c.zh); }
+  assert.deepEqual(by, Object.fromEntries(Array.from({ length: 20 }, (_, i) => [i + 1, 50])));
+});
+test('the pinyin has one syllable for each character', () => {
+  const fits = (zh, py) => assert.equal(syllables(py.replace(/[^\p{L}\p{M}' ]/gu, ' ').trim()).length, zh.replace(/[^\u4e00-\u9fff]/g, '').length, zh + ' ' + py);
+  for (const c of words.cards) { if (!c.zh.includes('/')) fits(c.zh, c.py); if (c.ex) fits(c.ex[0], c.ex[1]); }
+});
+
 const search = new Search(words.cards);
 const lines = fs.readFileSync(path.join(DATA, 'dictionary.txt'), 'utf8').split('\n');
 search.addRows(lines, 0, lines.length);
 search.addThai(fs.readFileSync(path.join(DATA, 'thai.txt'), 'utf8'));
 const FIRST = { toilet: '厕所', 'ห้องน้ำ': '厕所', cesuo: '厕所', 'cè suǒ': '厕所', ce4suo3: '厕所', 厕所: '厕所', 'Where is the toilet?': '厕所', 'ห้องน้ำอยู่ไหน': '厕所',
   hospital: '医院', 'โรงพยาบาล': '医院', umbrella: '雨伞', water: '水', 'น้ำ': '水', 'thank you': '谢谢', 'ขอบคุณ': '谢谢', nihao: '你好', 'พาสปอร์ต': '护照', 'ปวดหัว': '头疼', 'กาแฟ': '咖啡',
-  museum: '博物馆', dentist: '牙医', 'พิพิธภัณฑ์': '博物馆', 'ภูเขา': '山', 大象: '大象', 'ที่ชาร์จ': '充电器', tired: '累' };
+  museum: '博物馆', dentist: '牙医', 'พิพิธภัณฑ์': '博物馆', 'ภูเขา': '山', 大象: '大象', 'ที่ชาร์จ': '充电器', tired: '累', 'happy new year': '新年快乐', police: '警察', 'ยาแก้ปวด': '止痛药', subway: '地铁', cellphone: '手机', pants: '裤子', elevator: '电梯', pharmacy: '药店', movie: '电影', soccer: '足球', candy: '糖', drugstore: '药店', trash: '垃圾', restroom: '厕所', bathroom: '浴室', airplane: '飞机' };
 for (const [q, want] of Object.entries(FIRST)) test('search: ' + q, () => assert.equal(search.find(q)[0].zh, want));
 test('search: odd input is safe', () => {
   for (const q of ['', ' ', '?', '(', '[a', '\\', '*', '%', "'", '1', 'xyzzyq', '็', '<b>', 'a'.repeat(500)]) assert.ok(Array.isArray(search.find(q)));
