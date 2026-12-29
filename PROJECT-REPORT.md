@@ -8,6 +8,17 @@ Everything that has happened in this project: what was asked, decided, added, ch
 
 ## Latest changes
 
+### 2026-12-29: Android app that works with no internet (pull request 1)
+- **Asked for:** "build Android installation APK for me so that I can basically just install the whole thing into my damn phone without needing to use the web or internet." The worry is the website being blocked inside China.
+- **Added:** `android/`, a small Android app around the pages in `docs/`, with all words, recordings and fonts inside. `tools/build-apk.py` builds it. `tools/test-android.js` uses it on emulated phones with the internet off, and `.github/workflows/android.yml` runs that on every pull request that changes the app. One more run-through in `tools/test-app.js`.
+- **Changed:** inside the Android app, Settings says everything is inside and explains how to bring ticks from the web version. Saving a copy opens the phone's own "save" window. Words without a recording use the phone's own Chinese voice, if it has one. The web version looks and works as before.
+- **Removed, and why:** nothing.
+- **Kept as it was:** the web version, the look, all words and recordings.
+- **Decisions:** the app has no internet permission, so Android itself stops it going online. The price is that it can't update itself: a new version is installed over the old one and the ticks stay. The signing key is kept outside this repository, because the repository is public. Phones only accept updates signed with that key.
+- **Checked:** CHECKED
+- **Not checked:** the Android app on a real phone; installing it inside China; the phone's own Chinese voice for words without a recording.
+- **Next:** Po installs it before travelling and moves his ticks over.
+
 ### 2026-12-27: Levels 3 to 20 (pushed without a pull request, as there is no main branch yet)
 - **Asked for:** "Oh no, I like it. Complete all the whole level. Just finish the app." The first part is about the Play buttons.
 - **Added:** 900 words with Thai, English, pinyin and an example phrase each, in `data/level-03.csv` to `data/level-20.csv` and `data/examples.csv`. 1,457 recordings, so every lesson word and example has a Play button that works. Tests that there are twenty levels of fifty with no word twice, that the pinyin has one syllable for each character, and that all twenty level pages lay out properly on a phone.
@@ -92,6 +103,7 @@ Everything that has happened in this project: what was asked, decided, added, ch
 ## Decisions
 | Date | Decision | Who | Why | Source | Still in force? |
 |---|---|---|---|---|---|
+| 2026-12-29 | An Android app to install, with everything inside | Po | The website may be blocked inside China | Project chat | Yes |
 | 2026-12-27 | Mandarin, for family and travel, day-to-day only | Po | "no business, just enough for day to day first" | Project chat | Yes |
 | 2026-12-27 | Reading characters is optional, after speaking | Po | "speaking first" | Project chat | Yes |
 | 2026-12-27 | 5 new words a day | Po | Reason not recorded | Project chat | Yes |

@@ -16,7 +16,7 @@ def main():
     files, sizes = {}, {}
     for path in sorted(DOCS.rglob("*")):
         name = path.relative_to(DOCS).as_posix()
-        if path.is_file() and name != "sw.js" and not name.startswith("."):
+        if path.is_file() and name != "sw.js" and not name.startswith("download/") and not name.startswith("."):
             files[name] = hashlib.sha256(path.read_bytes()).hexdigest()[:12]
             sizes[name] = path.stat().st_size
     text = (DOCS / "sw.js").read_text(encoding="utf-8")

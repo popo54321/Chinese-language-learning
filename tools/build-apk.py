@@ -7,7 +7,8 @@ FOLDER holds speak-chinese.p12 and password.txt. Both are secret: they are kept
 outside this repository, which is public. A phone only accepts an update signed
 with the same key, so never make a new one for a real build.
 
-Before each real build, raise the number in android/version.txt.
+Before each real build, raise the number in android/version.txt. The real one goes to
+docs/download/, so pushing it puts it on the website, always at the same address.
 Needs: apt install aapt apksigner zipalign dalvik-exchange libandroid-23-java, a JDK and Pillow.
 """
 import pathlib
@@ -23,7 +24,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 ANDROID = ROOT / "android"
 JAR = "/usr/lib/android-sdk/platforms/android-23/android.jar"
 # Only for the web version. The app has all its files already.
-WEB_ONLY = {"sw.js", "manifest.webmanifest", ".nojekyll"}
+WEB_ONLY = {"sw.js", "manifest.webmanifest", ".nojekyll", "download"}
 
 
 def run(*command, **more):
@@ -45,7 +46,7 @@ def main():
     if not test and "--key" not in sys.argv:
         sys.exit(__doc__)
     number = (ANDROID / "version.txt").read_text().strip()
-    out = ROOT / "build" / ("speak-chinese-test.apk" if test else f"speak-chinese-{number}.apk")
+    out = ROOT / ("build/speak-chinese-test.apk" if test else "docs/download/speak-chinese.apk")
     out.parent.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory() as folder:
         work = pathlib.Path(folder)
@@ -74,7 +75,7 @@ def main():
             input=password.encode())
         run("apksigner", "verify", "--min-sdk-version", "26", "--print-certs", out)
     packed = {n[len("assets/docs/"):] for n in zipfile.ZipFile(out).namelist() if n.startswith("assets/docs/")}
-    wanted = {p.relative_to(ROOT / "docs").as_posix() for p in (ROOT / "docs").rglob("*") if p.is_file()} - WEB_ONLY
+    wanted = {p.relative_to(ROOT / "docs").as_posix() for p in (ROOT / "docs").rglob("*") if p.is_file() and p.relative_to(ROOT / "docs").parts[0] not in WEB_ONLY}
     if packed != wanted:
         sys.exit(f"Files missing from the app: {sorted(wanted ^ packed)}")
     print(out, round(out.stat().st_size / 1e6, 1), "MB")
