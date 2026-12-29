@@ -8,6 +8,13 @@ Everything that has happened in this project: what was asked, decided, added, ch
 
 ## Latest changes
 
+### 2026-12-29: Technical work never waits for Po
+
+- **Asked for (Po):** AIs should do the coding, merging, building and other production work "right ahead instead of pause and wait for me". He asked for this rule in every project.
+- **Changed:** the block "Po's rules for every AI" in `CLAUDE.md` and `AGENTS.md` is now the newest shared version. It adds this standing permission and a short summary of his design rules.
+- **Kept:** the app and this project's own rules. Money, other people and anything that can't be undone still need his yes.
+- **Checked:** only those two files and this report changed.
+
 ### 2026-12-29: Android app that works with no internet (pull request 1)
 - **Asked for:** "build Android installation APK for me so that I can basically just install the whole thing into my damn phone without needing to use the web or internet." The worry is the website being blocked inside China.
 - **Added:** `android/`, a small Android app around the pages in `docs/`, with all words, recordings and fonts inside. `tools/build-apk.py` builds it. `tools/test-android.js` uses it on emulated phones with the internet off, and `.github/workflows/android.yml` runs that on every pull request that changes the app. One more run-through in `tools/test-app.js`.
