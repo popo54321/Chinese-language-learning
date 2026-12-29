@@ -49,7 +49,9 @@ async function tapWindow(what, match) {
     const node = [...sh('cat /sdcard/window.xml').matchAll(/<node [^>]*>/g)].map((m) => m[0]).find((x) => match.test(x) && !/bounds="\[0,0\]\[0,0\]"/.test(x));
     return node && node.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/).slice(1).map(Number);
   });
-  sh(`input tap ${(spot[0] + spot[2]) >> 1} ${(spot[1] + spot[3]) >> 1}`);
+  // Held for a moment, as a finger is. Android 11's file list ignores an instant tap.
+  const at = `${(spot[0] + spot[2]) >> 1} ${(spot[1] + spot[3]) >> 1}`;
+  sh(`input swipe ${at} ${at} 90`);
 }
 const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chinese-v1') || '{"words":{}}').words).filter((w) => w.say).length`);
 
@@ -114,6 +116,7 @@ const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chi
   for (let i = 0; i < 4 && (await ticks()) !== 3; i++) { // the first tap can land while Android is still drawing the list
     if (/PickActivity/.test(sh('dumpsys activity activities | grep -i resumed'))) await tapWindow('the file from the web version', /text="from-web\.json"/);
     await wait(2500);
+    console.log('     tap ' + (i + 1) + ' on the file, ticks now ' + (await ticks()) + ', on screen: ' + sh('dumpsys activity activities | grep -i resumed | head -1').trim());
   }
   await until('the ticks from the web version', async () => (await ticks()) === 3);
   await wait(500);
