@@ -84,7 +84,7 @@ const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chi
   console.log('ok   a recording plays to its end');
 
   await js(`location.hash = '#/levels/20'`);
-  await until('level 20', () => js(`location.hash === '#/levels/20' && document.querySelectorAll('.row').length >= 50`));
+  await until('level 20', () => js(`location.hash === '#/levels/20' && document.querySelectorAll('.item').length >= 50`));
   shot('level-20');
   sh('input keyevent BACK');
   await until('the back button to go back', () => js(`location.hash !== '#/levels/20'`));
