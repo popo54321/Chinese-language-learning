@@ -16,7 +16,7 @@ async function until(what, fn, ms = 40000) {
   throw new Error('Waited too long for: ' + what + (last ? ' (' + last.message + ')' : ''));
 }
 let n = 0;
-const shot = (name) => fs.writeFileSync(`${SHOTS}/${++n}-${name}.png`, execFileSync('adb', ['exec-out', 'screencap', '-p'], { maxBuffer: 1e8 }));
+const shot = async (name) => (await wait(1500), fs.writeFileSync(`${SHOTS}/${++n}-${name}.png`, execFileSync('adb', ['exec-out', 'screencap', '-p'], { maxBuffer: 1e8 })));
 
 let socket, ask = 0;
 const answers = new Map();
@@ -65,14 +65,14 @@ const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chi
   await start();
   await js(`window.faults = []; addEventListener('error', (e) => faults.push(e.message)); addEventListener('unhandledrejection', (e) => faults.push(String(e.reason)))`);
   await wait(1500);
-  shot('start');
+  await shot('start');
   console.log('ok   opens with no internet, page engine ' + (await js('navigator.userAgent')).match(/Chrome\/\S+/)[0]);
   assert.equal(await js(`document.fonts.ready.then(() => document.fonts.check('16px Nunito'))`), true, 'fonts');
 
   const find = (text) => js(`(() => { const f = document.querySelector('#find'); f.value = ${JSON.stringify(text)}; f.dispatchEvent(new Event('input', { bubbles: true })); })()`);
   await find('ห้องน้ำ');
   await shows('cèsuǒ');
-  shot('search');
+  await shot('search');
   await find('butterfly');
   await shows('蝴蝶');
   console.log('ok   Thai search and the big dictionary');
@@ -85,7 +85,7 @@ const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chi
 
   await js(`location.hash = '#/levels/20'`);
   await until('level 20', () => js(`location.hash === '#/levels/20' && document.querySelectorAll('.item').length >= 50`));
-  shot('level-20');
+  await shot('level-20');
   sh('input keyevent BACK');
   await until('the back button to go back', () => js(`location.hash !== '#/levels/20'`));
   console.log('ok   level 20 opens and the back button goes back');
@@ -93,7 +93,7 @@ const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chi
   await js(`localStorage.setItem('speak-chinese-v1', JSON.stringify({ v: 1, words: { '你好': { say: 1 } } })); location.hash = '#/settings'`);
   await shows('Everything is inside this app');
   await wait(500);
-  shot('settings');
+  await shot('settings');
   await press('Save a copy');
   await tapWindow('the Save button', /text="save"/i);
   await shows('Saved a copy.');
@@ -110,11 +110,14 @@ const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chi
   const at = await js(`(() => { const b = [...document.querySelectorAll('button')].find((x) => x.textContent.trim() === 'Load a copy'); b.scrollIntoView({ block: 'center' }); const r = b.getBoundingClientRect(); return [(r.x + r.width / 2) * devicePixelRatio, (r.y + r.height / 2) * devicePixelRatio]; })()`);
   await tapWindow('Load a copy', /text="Load a copy"/).catch(() => sh(`input tap ${at.map(Math.round).join(' ')}`));
   await wait(2500);
-  shot('choose-file');
-  await tapWindow('the file from the web version', /text="from-web\.json"/);
+  await shot('choose-file');
+  for (let i = 0; i < 4 && (await ticks()) !== 3; i++) { // the first tap can land while Android is still drawing the list
+    if (/PickActivity/.test(sh('dumpsys activity activities | grep -i resumed'))) await tapWindow('the file from the web version', /text="from-web\.json"/);
+    await wait(2500);
+  }
   await until('the ticks from the web version', async () => (await ticks()) === 3);
   await wait(500);
-  shot('ticks-loaded');
+  await shot('ticks-loaded');
   console.log('ok   ticks from the web version load, and the ones already here stay');
   assert.deepEqual(await js('faults'), []);
 
@@ -128,8 +131,8 @@ const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chi
   console.log('ok   ticks stay after closing the app and after installing an update');
   assert.doesNotMatch(adb('logcat', '-d', '-b', 'crash'), new RegExp(APP), 'no crashes');
   process.exit(0);
-})().catch((e) => {
+})().catch(async (e) => {
   console.log('FAIL ' + e.stack);
-  try { shot('failed'); console.log(adb('logcat', '-d', '-t', '300')); } catch (e2) { /* the phone is gone */ }
+  try { await shot('failed'); console.log(adb('logcat', '-d', '-t', '300')); } catch (e2) { /* the phone is gone */ }
   process.exit(1);
 });
