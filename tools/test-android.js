@@ -43,14 +43,14 @@ const press = (name) => js(`(() => { const b = [...document.querySelectorAll('bu
 const start = async () => { sh(`am start -W -n ${APP}/.MainActivity`); await connect(); await shows('Where are you?'); };
 
 /* Android's own windows: read what is on screen, then tap the middle of it. */
-async function tapWindow(what, match) {
+async function tapWindow(what, match, up = 0) {
   const spot = await until(what, () => {
     sh('uiautomator dump /sdcard/window.xml >/dev/null');
     const node = [...sh('cat /sdcard/window.xml').matchAll(/<node [^>]*>/g)].map((m) => m[0]).find((x) => match.test(x) && !/bounds="\[0,0\]\[0,0\]"/.test(x));
     return node && node.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/).slice(1).map(Number);
   });
   // Held for a moment, as a finger is. Android 11's file list ignores an instant tap.
-  const at = `${(spot[0] + spot[2]) >> 1} ${(spot[1] + spot[3]) >> 1}`;
+  const at = `${(spot[0] + spot[2]) >> 1} ${((spot[1] + spot[3]) >> 1) + up}`;
   sh(`input swipe ${at} ${at} 90`);
 }
 const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chinese-v1') || '{"words":{}}').words).filter((w) => w.say).length`);
@@ -113,10 +113,21 @@ const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chi
   await tapWindow('Load a copy', /text="Load a copy"/).catch(() => sh(`input tap ${at.map(Math.round).join(' ')}`));
   await wait(2500);
   await shot('choose-file');
-  for (let i = 0; i < 4 && (await ticks()) !== 3; i++) { // the first tap can land while Android is still drawing the list
-    if (/PickActivity/.test(sh('dumpsys activity activities | grep -i resumed'))) await tapWindow('the file from the web version', /text="from-web\.json"/);
+  // Android 11's file list on an emulator does not answer a tap on the name, so then try the ways a person would next:
+  // the picture above the name, the keyboard, and the same file shown as a list.
+  const picking = () => /PickActivity/.test(sh('dumpsys activity activities | grep -i resumed'));
+  const ways = {
+    'its name': () => tapWindow('the file from the web version', /text="from-web\.json"/),
+    'its picture': () => tapWindow('the file from the web version', /text="from-web\.json"/, -220),
+    'the keyboard': () => { for (const key of ['TAB', 'TAB', 'TAB', 'TAB', 'DPAD_DOWN', 'DPAD_DOWN', 'DPAD_LEFT', 'ENTER']) sh('input keyevent ' + key); },
+    'its name in a list': async () => { await tapWindow('the list button', /content-desc="List view"/); await wait(1000); await tapWindow('the file from the web version', /text="from-web\.json"/); },
+  };
+  for (const [way, choose] of Object.entries(ways)) {
+    if ((await ticks()) === 3 || !picking()) break;
+    await choose();
     await wait(2500);
-    console.log('     tap ' + (i + 1) + ' on the file, ticks now ' + (await ticks()) + ', on screen: ' + sh('dumpsys activity activities | grep -i resumed | head -1').trim());
+    console.log('     chose the file by ' + way + ': ' + (picking() ? 'nothing happened' : 'done'));
+    if (picking()) console.log(sh('cat /sdcard/window.xml').match(/<node [^>]*from-web[^>]*>/g));
   }
   await until('the ticks from the web version', async () => (await ticks()) === 3);
   await wait(500);
