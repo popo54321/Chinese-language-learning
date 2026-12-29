@@ -1,1 +1,6 @@
 __pycache__/
+build/
+*.p12
+*.jks
+*.keystore
+password.txt
