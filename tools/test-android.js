@@ -103,6 +103,7 @@ const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chi
   assert.ok(name, 'the copy is on the phone');
   console.log('ok   saves a copy of the ticks');
 
+  sh('rm -f /sdcard/Download/my-chinese-words-*.json /sdcard/Documents/my-chinese-words-*.json'); // so only one file can be chosen below
   // The same kind of file, as the web version makes it, with two other ticks.
   fs.writeFileSync('build/from-web.json', JSON.stringify({ app: 'speak-chinese', saved: '2026-12-28T00:00:00Z', data: { v: 1, words: { '谢谢': { say: 1 }, '水': { say: 1 } } } }));
   adb('push', 'build/from-web.json', '/sdcard/Download/from-web.json');
@@ -119,15 +120,24 @@ const ticks = () => js(`Object.values(JSON.parse(localStorage.getItem('speak-chi
   const ways = {
     'its name': () => tapWindow('the file from the web version', /text="from-web\.json"/),
     'its picture': () => tapWindow('the file from the web version', /text="from-web\.json"/, -220),
-    'the keyboard': () => { for (const key of ['TAB', 'TAB', 'TAB', 'TAB', 'DPAD_DOWN', 'DPAD_DOWN', 'DPAD_LEFT', 'ENTER']) sh('input keyevent ' + key); },
+    'the keyboard': async () => {
+      // Move until the file itself has the focus, then press Enter.
+      for (let i = 0; i < 15; i++) {
+        sh('input keyevent ' + (i % 3 ? 'DPAD_DOWN' : 'TAB'));
+        sh('uiautomator dump /sdcard/window.xml >/dev/null');
+        const on = (sh('cat /sdcard/window.xml').match(/<node [^>]*focused="true"[^>]*>/g) || []).pop() || '';
+        console.log('     focus: ' + on.slice(0, 420));
+        if (/item_root|dir_list|LinearLayout/.test(on)) break;
+      }
+      sh('input keyevent ENTER');
+    },
     'its name in a list': async () => { await tapWindow('the list button', /content-desc="List view"/); await wait(1000); await tapWindow('the file from the web version', /text="from-web\.json"/); },
   };
   for (const [way, choose] of Object.entries(ways)) {
     if ((await ticks()) === 3 || !picking()) break;
     await choose();
     await wait(2500);
-    console.log('     chose the file by ' + way + ': ' + (picking() ? 'nothing happened' : 'done'));
-    if (picking()) console.log(sh('cat /sdcard/window.xml').match(/<node [^>]*from-web[^>]*>/g));
+    console.log('     chose the file by ' + way + ': ' + (picking() ? 'nothing happened' : 'done') + ', the app says: ' + (await js(`document.querySelector('#say').textContent`)) + ', on screen: ' + sh('dumpsys activity activities | grep -i resumed | head -1').trim());
   }
   await until('the ticks from the web version', async () => (await ticks()) === 3);
   await wait(500);
