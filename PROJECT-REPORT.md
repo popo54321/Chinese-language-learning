@@ -4,7 +4,7 @@ Everything that has happened in this project: what was asked, decided, added, ch
 **Every pull request or push updates this file.** Never guess a reason: write "reason not recorded".
 
 ## Where it stands now
-27 December 2026: the app is finished and live at https://popo54321.github.io/Chinese-language-learning/. It has the offline dictionary, ten groups by situation, all 20 levels (1,000 words, each with an example phrase), daily practice and recorded sound. Every push to the branch updates it. No Mandarin speaker has checked the words or the voice.
+29 December 2026: there is also an Android app that never uses the internet, to download from https://popo54321.github.io/Chinese-language-learning/download/speak-chinese.apk. The app is finished and live at https://popo54321.github.io/Chinese-language-learning/. It has the offline dictionary, ten groups by situation, all 20 levels (1,000 words, each with an example phrase), daily practice and recorded sound. Every push to the branch updates it. No Mandarin speaker has checked the words or the voice.
 
 ## Latest changes
 
@@ -14,8 +14,8 @@ Everything that has happened in this project: what was asked, decided, added, ch
 - **Changed:** inside the Android app, Settings says everything is inside and explains how to bring ticks from the web version. Saving a copy opens the phone's own "save" window. Words without a recording use the phone's own Chinese voice, if it has one. The web version looks and works as before.
 - **Removed, and why:** nothing.
 - **Kept as it was:** the web version, the look, all words and recordings.
-- **Decisions:** the app has no internet permission, so Android itself stops it going online. The price is that it can't update itself: a new version is installed over the old one and the ticks stay. The signing key is kept outside this repository, because the repository is public. Phones only accept updates signed with that key.
-- **Checked:** CHECKED
+- **Decisions:** the app has no internet permission, so Android itself stops it going online. The price is that it can't update itself: a new version is installed over the old one and the ticks stay. The file is on the app's website, always at the same address, because this session could not make a GitHub release. The signing key is kept outside this repository, because the repository is public. Phones only accept updates signed with that key.
+- **Checked:** the app on emulated phones with Android 14 and 16 and the internet switched off: it opens, finds words in Thai and English, plays a recording to its end, opens level 20, goes back with the back button, saves a copy, loads a copy like the web version's without losing ticks, and keeps ticks after closing and after an update. Pictures of the screens were looked at. The same test runs on Android 11, where all but loading a copy had passed when this was written. 87 tests of the words, saving, practice and search, and 11 browser run-throughs of the pages. The published file holds the same pages as the tested one
 - **Not checked:** the Android app on a real phone; installing it inside China; the phone's own Chinese voice for words without a recording.
 - **Next:** Po installs it before travelling and moves his ticks over.
 
