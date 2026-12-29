@@ -71,7 +71,7 @@ def main():
         with zipfile.ZipFile(work / "raw.apk", "a", zipfile.ZIP_DEFLATED) as apk:
             apk.write(work / "classes.dex", "classes.dex")
         run("zipalign", "-f", "4", work / "raw.apk", work / "even.apk")
-        run("apksigner", "sign", "--ks", key, "--ks-pass", "stdin", "--min-sdk-version", "26", "--out", out, work / "even.apk",
+        run("apksigner", "sign", "--ks", key, "--ks-pass", "stdin", "--min-sdk-version", "26", "--v4-signing-enabled", "false", "--out", out, work / "even.apk",
             input=password.encode())
         run("apksigner", "verify", "--min-sdk-version", "26", "--print-certs", out)
     packed = {n[len("assets/docs/"):] for n in zipfile.ZipFile(out).namelist() if n.startswith("assets/docs/")}
