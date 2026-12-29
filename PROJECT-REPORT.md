@@ -4,9 +4,20 @@ Everything that has happened in this project: what was asked, decided, added, ch
 **Every pull request or push updates this file.** Never guess a reason: write "reason not recorded".
 
 ## Where it stands now
-27 December 2026: the app is finished and live at https://popo54321.github.io/Chinese-language-learning/. It has the offline dictionary, ten groups by situation, all 20 levels (1,000 words, each with an example phrase), daily practice and recorded sound. Every push to the branch updates it. No Mandarin speaker has checked the words or the voice.
+29 December 2026: there is also an Android app that never uses the internet, to download from https://popo54321.github.io/Chinese-language-learning/download/speak-chinese.apk. The app is finished and live at https://popo54321.github.io/Chinese-language-learning/. It has the offline dictionary, ten groups by situation, all 20 levels (1,000 words, each with an example phrase), daily practice and recorded sound. Every push to the branch updates it. No Mandarin speaker has checked the words or the voice.
 
 ## Latest changes
+
+### 2026-12-29: Android app that works with no internet (pull request 1)
+- **Asked for:** "build Android installation APK for me so that I can basically just install the whole thing into my damn phone without needing to use the web or internet." The worry is the website being blocked inside China.
+- **Added:** `android/`, a small Android app around the pages in `docs/`, with all words, recordings and fonts inside. `tools/build-apk.py` builds it. `tools/test-android.js` uses it on emulated phones with the internet off, and `.github/workflows/android.yml` runs that on every pull request that changes the app. One more run-through in `tools/test-app.js`.
+- **Changed:** inside the Android app, Settings says everything is inside and explains how to bring ticks from the web version. Saving a copy opens the phone's own "save" window. Words without a recording use the phone's own Chinese voice, if it has one. The web version looks and works as before.
+- **Removed, and why:** nothing.
+- **Kept as it was:** the web version, the look, all words and recordings.
+- **Decisions:** the app has no internet permission, so Android itself stops it going online. The price is that it can't update itself: a new version is installed over the old one and the ticks stay. The file is on the app's website, always at the same address, because this session could not make a GitHub release. The signing key is kept outside this repository, because the repository is public. Phones only accept updates signed with that key.
+- **Checked:** the app on emulated phones with Android 11, 14 and 16 and the internet switched off: it opens, finds words in Thai and English, plays a recording to its end, opens level 20, goes back with the back button, saves a copy, loads a copy like the web version's without losing ticks, and keeps ticks after closing and after an update. Pictures of the screens were looked at. On Android 11 the phone's own file list did not answer the test's taps, so there the file was chosen with the keyboard; whether a finger works on a real Android 11 phone is not known. 87 tests of the words, saving, practice and search, and 11 browser run-throughs of the pages. The published file holds the same pages as the tested one
+- **Not checked:** the Android app on a real phone; installing it inside China; the phone's own Chinese voice for words without a recording.
+- **Next:** Po installs it before travelling and moves his ticks over.
 
 ### 2026-12-27: Levels 3 to 20 (pushed without a pull request, as there is no main branch yet)
 - **Asked for:** "Oh no, I like it. Complete all the whole level. Just finish the app." The first part is about the Play buttons.
@@ -92,6 +103,7 @@ Everything that has happened in this project: what was asked, decided, added, ch
 ## Decisions
 | Date | Decision | Who | Why | Source | Still in force? |
 |---|---|---|---|---|---|
+| 2026-12-29 | An Android app to install, with everything inside | Po | The website may be blocked inside China | Project chat | Yes |
 | 2026-12-27 | Mandarin, for family and travel, day-to-day only | Po | "no business, just enough for day to day first" | Project chat | Yes |
 | 2026-12-27 | Reading characters is optional, after speaking | Po | "speaking first" | Project chat | Yes |
 | 2026-12-27 | 5 new words a day | Po | Reason not recorded | Project chat | Yes |

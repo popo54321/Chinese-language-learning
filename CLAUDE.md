@@ -8,6 +8,7 @@ A free web app that teaches spoken Chinese words to someone who knows Thai and E
 - `docs/` is the app. Its word, sound and font files are made by the scripts in `tools/`, so change `data/` and rebuild, never the made files.
 - After changing `data/`: `python3 tools/build-words.py`, then `tools/make-recordings.py` for anything new. It takes its tones from the pinyin column, so correct pinyin matters there too. After changing anything in `docs/`: `python3 tools/build-offline.py`, or phones will not get the update.
 - Before pushing: `node --test tools/test-logic.js` and `node tools/test-app.js`.
+- `android/` is the Android app: the pages in `docs/` packed so it never needs the internet. It does not update itself. For a new version, raise the number in `android/version.txt`, build with `tools/build-apk.py` and push the file it puts in `docs/download/`, which is where people download it. The signing key is in the project's private files, never here.
 - Ticks are saved under the Chinese text of the word. Changing that text in a lesson loses its ticks, unless `docs/store.js` moves them.
 - This repository is public. Keep personal details out of it.
 

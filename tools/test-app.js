@@ -313,6 +313,40 @@ const parts = {
     await b.page.waitForFunction(() => document.querySelector('.stats b').textContent === '1');
     await context.close(); await b.context.close();
   },
+  // The same pages inside the Android app. tools/test-android.js tries the app itself.
+  async 'inside the Android app'(s, faults) {
+    const context = await browser.newContext(PHONE);
+    await context.addInitScript(() => {
+      window.asked = [];
+      window.Phone = { save: (name, text) => window.asked.push(['save', name, text]), speak: (text, slow) => window.asked.push(['speak', text, slow]) };
+    });
+    const page = await context.newPage();
+    watch(page, s, faults);
+    await page.goto(s.url);
+    await page.waitForFunction(() => document.documentElement.dataset.offline === 'inside');
+    assert.equal(await page.locator('#saving').isVisible(), false, 'no saving bar');
+    await page.goto(s.url + '#/settings');
+    await has(page, 'Everything is inside this app. It never uses the internet.');
+    await has(page, 'To bring your ticks from the web version');
+    await layout(page, 'settings in the Android app');
+    await tap(page, 'Save a copy');
+    const [what, name, text] = (await page.evaluate(() => window.asked))[0];
+    assert.equal(what, 'save');
+    assert.match(name, /^my-chinese-words-.*\.json$/);
+    assert.equal(JSON.parse(text).app, 'speak-chinese');
+    await page.evaluate(() => dispatchEvent(new CustomEvent('phone-saved', { detail: true })));
+    await page.locator('#say').getByText('Saved a copy.').waitFor();
+    await page.goto(s.url + '#/');
+    await page.fill('#find', '蝴蝶');
+    await has(page, 'butterfly');
+    await page.locator('.row .round').first().click();
+    await page.waitForFunction(() => window.asked.length === 2);
+    assert.deepEqual((await page.evaluate(() => window.asked))[1], ['speak', '蝴蝶', false]);
+    await page.evaluate(() => dispatchEvent(new CustomEvent('phone-spoke', { detail: false })));
+    await page.locator('#say').getByText('this phone has no Chinese voice').waitFor();
+    assert.equal(await page.evaluate(async () => (await navigator.serviceWorker.getRegistrations()).length), 0, 'no web helper');
+    await context.close();
+  },
   async 'computer'(s, faults) {
     const { context, page } = await open(s, COMPUTER, faults);
     await ready(page);

@@ -1,0 +1,55 @@
+# Builds a test copy of the Android app and uses it on emulated phones with the internet off.
+name: Android app
+on:
+  pull_request:
+    paths: ['docs/**', 'android/**', 'tools/build-apk.py', 'tools/test-android.js', '.github/workflows/android.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  phone:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      ANDROID_AVD_HOME: /home/runner/avd # the tool that makes the phone and the one that starts it look in different places
+    strategy:
+      fail-fast: false
+      matrix:
+        android: [30, 34, 36]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Build
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -yq aapt apksigner zipalign dalvik-exchange libandroid-23-java python3-pil
+          /usr/bin/python3 tools/build-apk.py --test
+      - name: Start a phone
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          SDK="$ANDROID_HOME/cmdline-tools/latest/bin"
+          IMAGE="system-images;android-${{ matrix.android }};google_apis;x86_64"
+          yes | "$SDK/sdkmanager" --licenses >/dev/null || true
+          "$SDK/sdkmanager" emulator platform-tools "$IMAGE" >/dev/null
+          mkdir -p "$ANDROID_AVD_HOME"
+          echo no | "$SDK/avdmanager" create avd -n phone -k "$IMAGE" -d pixel_6
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          nohup "$ANDROID_HOME/emulator/emulator" -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 3072 > emulator.log 2>&1 &
+          PHONE=$!
+          for i in $(seq 150); do
+            [ "$(timeout 5 "$ANDROID_HOME/platform-tools/adb" shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break
+            kill -0 $PHONE || { cat emulator.log; exit 1; }
+            [ "$i" = 150 ] && { tail -50 emulator.log; exit 1; }
+            sleep 2
+          done
+          sleep 10
+          "$ANDROID_HOME/platform-tools/adb" shell input keyevent 82
+      - name: Use the app with no internet
+        run: node tools/test-android.js build/speak-chinese-test.apk
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pictures-android-${{ matrix.android }}
+          path: build/shots

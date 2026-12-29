@@ -4,6 +4,7 @@
   const app = document.getElementById('app'), toast = document.getElementById('say');
   const wide = matchMedia('(min-width: 900px)');
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const phone = window.Phone; // only in the Android app, where every file is already inside (android/)
   const load = async (path) => {
     const r = await fetch(path);
     if (!r.ok) throw new Error(path);
@@ -47,10 +48,12 @@
   let clips = null, places = null, waiting = null, playing = '', link = '';
   player.addEventListener('ended', () => { playing = ''; draw(); });
   player.addEventListener('error', () => { if (playing) { playing = ''; draw(); } });
+  const noVoice = () => tell(`There is no recording for this word, and this ${phone ? 'phone' : 'device'} has no Chinese voice. Use “Show it to someone”.`);
   function voice(text, slow) {
+    if (phone) return phone.speak(text, !!slow);
     const s = window.speechSynthesis;
     const v = s && s.getVoices().find((x) => /^(zh|cmn)/i.test(x.lang) && !/HK|TW|yue/i.test(x.lang));
-    if (!v) return tell('There is no recording for this word, and this device has no Chinese voice. Use “Show it to someone”.');
+    if (!v) return noVoice();
     s.cancel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = v.lang; u.voice = v; u.rate = slow ? 0.55 : 0.9;
@@ -83,7 +86,7 @@
     toastTimer = setTimeout(() => { toast.hidden = true; }, 4500);
   }
   function changed() {
-    if (store.failed) tell('This browser is not letting the app save. Your ticks will be lost when you close it.');
+    if (store.failed) tell((phone ? 'This phone' : 'This browser') + ' is not letting the app save. Your ticks will be lost when you close it.');
     else if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   }
 
@@ -257,10 +260,10 @@
   function settingsPart(d) {
     const flip = (k, name, about) => `<div class="opt"><div><b>${name}</b><p>${about}</p></div><button class="switch" role="switch" aria-checked="${!!d.set[k]}" aria-label="${name}" ${attr('switch', k)}></button></div>`;
     const bar = ['saving', 'stopped'].includes(ui.offline) ? meter() : '';
-    const net = { stopped: `Saving stopped at ${percent()}%. It needs internet to finish.`, ready: 'Everything is saved on this device. The app opens without internet.', saving: 'Saving the app on this device: ' + percent() + '%. Stay online until it is finished.', none: 'This browser can’t keep the app for use without internet.', '': 'Checking…' }[ui.offline];
+    const net = { stopped: `Saving stopped at ${percent()}%. It needs internet to finish.`, ready: 'Everything is saved on this device. The app opens without internet.', saving: 'Saving the app on this device: ' + percent() + '%. Stay online until it is finished.', none: 'This browser can’t keep the app for use without internet.', inside: 'Everything is inside this app. It never uses the internet.', '': 'Checking…' }[ui.offline];
     return `<div class="opt col"><b>New words a day</b><div class="chips" role="group" aria-label="New words a day">${[3, 5, 10].map((n) => `<button class="chip big" ${attr('per', n)} aria-pressed="${d.set.per === n}">${n}</button>`).join('')}</div></div>${flip('read', 'Read characters', 'An extra part of each day. Speaking still comes first.')}
       <div class="opt col"><b>Use without internet</b><p>${net}</p>${bar}${ui.offline === 'stopped' ? `<button class="alt low" ${attr('retry')}>Try again</button>` : ''}${ui.install ? `<button class="alt low" ${attr('install')}>Put it on my home screen</button>` : ''}</div>
-      <div class="opt col"><b>Your ticks</b><p>They stay on this device. Save a copy to keep them safe or move them to another device.</p><div class="chips"><button class="alt" ${attr('save')}>Save a copy</button><button class="alt" ${attr('load')}>Load a copy</button></div></div>
+      <div class="opt col"><b>Your ticks</b><p>They stay on this device. Save a copy to keep them safe or move them to another device.${phone ? ' To bring your ticks from the web version: open it in your browser, tap Save a copy in its Settings, then tap Load a copy here and choose that file.' : ''}</p><div class="chips"><button class="alt" ${attr('save')}>Save a copy</button><button class="alt" ${attr('load')}>Load a copy</button></div></div>
       <p style="font-size:15px"><a href="credits.html">Who made the words, voice and letters</a></p>`;
   }
 
@@ -423,9 +426,11 @@
       onward();
     },
     save: () => {
+      const name = 'my-chinese-words-' + new Date().toISOString().slice(0, 10) + '.json';
+      if (phone) return phone.save(name, store.copyOut());
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([store.copyOut()], { type: 'application/json' }));
-      a.download = 'my-chinese-words-' + new Date().toISOString().slice(0, 10) + '.json';
+      a.download = name;
       a.click();
       setTimeout(() => URL.revokeObjectURL(a.href), 6e4);
       tell('Saved a copy to your downloads.');
@@ -488,6 +493,8 @@
     if (['word', 'show'].includes(route.page)) doing.close();
     else if (['learn', 'end'].includes(route.page)) leave('#/practise');
   });
+  addEventListener('phone-saved', (e) => tell(e.detail ? 'Saved a copy.' : 'The copy could not be saved. Try another folder.'));
+  addEventListener('phone-spoke', noVoice);
   addEventListener('hashchange', arrive);
   addEventListener('storage', () => draw());
   wide.addEventListener('change', () => draw());
@@ -532,7 +539,7 @@
   }
   /* Asks the helper which files are not on the device yet. */
   function whatIsMissing() {
-    const sw = navigator.serviceWorker && navigator.serviceWorker.controller;
+    const sw = !phone && navigator.serviceWorker && navigator.serviceWorker.controller;
     if (!sw) return Promise.resolve(null);
     return new Promise((done) => {
       const { port1, port2 } = new MessageChannel();
@@ -576,6 +583,7 @@
     saving = false;
   }
   function keepOnDevice() {
+    if (phone) return setOffline('inside');
     if (!('serviceWorker' in navigator)) return setOffline('none');
     let due = 0;
     navigator.serviceWorker.addEventListener('message', (e) => {
@@ -602,7 +610,7 @@
      the helper is in charge, so the large files are saved as they load. */
   async function startHelper() {
     const sw = navigator.serviceWorker;
-    if (!sw || ui.offline === 'none') return;
+    if (phone || !sw || ui.offline === 'none') return;
     if (!sw.controller) setOffline('saving');
     try {
       const watch = (w) => w && w.addEventListener('statechange', () => { if (w.state === 'installed' && sw.controller) useWaiting(); });
